@@ -1,0 +1,243 @@
+{
+  "report_date": "2026-12-01",
+  "us_session_covered": "2026-11-30（月）",
+  "summary": {
+    "headline": "AI・半導体株が反発し米株高、日経平均は6万円台を回復。金利は高止まり",
+    "recent_moves": [
+      "米国株は11月末の取引日に3指数がそろって上昇。ナスダック総合は+1.45%の24,479.21、S&P500は+0.65%の7,344.73、NYダウは+0.10%の50,823.73。売られていた半導体（メモリ関連）に買い戻しが入り、ハイテクが指数を押し上げた。",
+      "ソフトウェア株は、Anthropic CEOが「第三者ソフトへの依存を社内製に置き換える」と述べたことで売られ、半導体との明暗が分かれた。",
+      "セクター別では半導体（SMH）が+2.08%、コミュニケーションが+1.62%と強く、生活必需品が-1.64%、不動産が-1.02%と弱かった。ディフェンシブから成長株への資金移動が目立った。",
+      "日経平均は+2.32%の60,070.75円と3営業日続伸し、6万円台を回復。アドバンテスト、東京エレクトロン、ソフトバンクグループなどAI関連が指数を押し上げた。",
+      "ビットコインは58,652.4ドル（-2.18%）と下落が続き、金（3,627.3ドル、-0.72%）、プラチナ（1,312.7ドル、-1.23%）も軟調。FRBの追加利上げ観測とドル高が重しとみられる。"
+    ],
+    "outlook": [
+      "米国時間12/1（火）は10月JOLTS求人件数が発表される。12月FOMCの利上げ観測が強い中で、雇用の強弱が金利と株価のどちらを動かすかに注意。",
+      "マーベル・テクノロジーが12/1（火）の引け後に決算を発表する。カスタムAIチップの見通しが半導体株の反発が続くかを左右する可能性がある。",
+      "12/2（水）にADP雇用統計とセールスフォースの決算、12/4（金）に11月雇用統計がある。ソフトウェア株の戻りの強さを測る材料になる。",
+      "ジェンスン・フアンCEOの議会での証言（今週）で、AI向け半導体の対中輸出規制の議論が強まるかどうかが、エヌビディアと半導体全体の不透明要因。",
+      "米10年金利は4.95%と高水準。利上げ観測が一段と強まれば、グロース株の反発が崩れやすい点に注意。"
+    ],
+    "watch_points": [
+      "S&P500は200日移動平均線の付近まで戻しており、ここを維持できるかが短期の焦点（チャートより）。",
+      "日経平均は50日・200日線のいずれも下で、反発が続くかどうかは米半導体株次第。"
+    ],
+    "events": [
+      {"time_jst": "12/2 0:00", "event": "10月JOLTS求人件数", "importance": "中"},
+      {"time_jst": "12/2 早朝", "event": "マーベル・テクノロジー決算（米国時間の引け後）", "importance": "高"},
+      {"time_jst": "12/2 22:15", "event": "ADP民間雇用統計", "importance": "中"},
+      {"time_jst": "12/3 早朝", "event": "セールスフォース決算（米国時間の引け後）", "importance": "高"},
+      {"time_jst": "今週", "event": "フアンCEOの米議会証言（対中輸出規制）", "importance": "高"},
+      {"time_jst": "12/4 22:30", "event": "11月雇用統計", "importance": "高"}
+    ],
+    "overview_message": "AI・半導体株の反発で米日の株式が上昇した一方、金・暗号資産・ソフトウェア株は軟調だった。"
+  },
+  "instruments": {
+    "nikkei225": {
+      "headline": "AI・半導体株の買い戻しで3営業日続伸し、6万円台を回復した。",
+      "analysis": "終値は60,070.75円（+2.32%）。アドバンテスト、東京エレクトロン、ソフトバンクグループなどが指数を押し上げ、キオクシアの上昇も目立った。チャートでは6月の高値から大きく下がった後、200日線付近の下値圏から切り返した形で、50日・200日線はなお上にあり、トレンド転換とまでは言えない。",
+      "us_impact_level": "小",
+      "us_impact": "日経平均の上昇は米国のAI・半導体株の反発を映したもので、逆に米株を動かす力は小さい。米国株への影響は限定的で、半導体株の連動性を確認する材料にとどまる。",
+      "sources": [
+        {"title": "Japan's Nikkei 225 Reclaims 60,000 (FNN)", "url": "https://en.fnnews.com/news/202611301604268449"},
+        {"title": "Nikkei 225 Closes 2.32% Higher as AI Shares Rebound", "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-2-32-prozent-higher-as-ai-shares-rebound/70569149"}
+      ]
+    },
+    "jpx400": {
+      "headline": "JPX日経400も上昇し、内需・景気敏感株にも買いが広がった。",
+      "analysis": "終値は35,367.94（+1.61%）。日経平均よりは上げ幅が小さく、半導体関連の寄与が大きかった日経平均に比べ、広い銘柄への買いは限定的だった。チャートでは50日線・200日線付近の揉み合いが続いている。",
+      "us_impact_level": "なし",
+      "us_impact": "JPX日経400は日本株の広がりを見る指標で、米国株への直接的な影響はほとんどない。米国株への影響は限定的。",
+      "sources": [
+        {"title": "Japan's Nikkei closes at 2-week high as AI, domestic-demand plays rally", "url": "https://www.marketscreener.com/news/japan-s-nikkei-closes-at-2-week-high-as-ai-domestic-demand-plays-rally-ce7851deda8df527"},
+        {"title": "Japan's Nikkei 225 Reclaims 60,000 (FNN)", "url": "https://en.fnnews.com/news/202611301604268449"}
+      ]
+    },
+    "growth250": {
+      "headline": "グロース250は小幅安で、大型AI株の反発に取り残された。",
+      "analysis": "終値は673.46（-1.02%）で、日経平均の上昇とは逆の動き。1ヶ月では大きく下げており、50日・200日線をいずれも下回ったまま。金利の高止まりが小型グロースの重しになっているとみられる。",
+      "us_impact_level": "なし",
+      "us_impact": "日本の新興株の動きが米国株に波及することはほぼない。米国株への影響は限定的。",
+      "sources": [
+        {"title": "Nikkei 225 Closes 2.32% Higher as AI Shares Rebound", "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-2-32-prozent-higher-as-ai-shares-rebound/70569149"},
+        {"title": "Japan's Nikkei closes at 2-week high as AI, domestic-demand plays rally", "url": "https://www.marketscreener.com/news/japan-s-nikkei-closes-at-2-week-high-as-ai-domestic-demand-plays-rally-ce7851deda8df527"}
+      ]
+    },
+    "nk_futures": {
+      "headline": "先物は現物の上昇後にやや売られ、現物の上げに慎重な見方もある。",
+      "analysis": "日経225先物は60,010（-0.37%）。現物が6万円台を回復した一方、「AI株の反発と呼ぶのは早い」との声もあり、上値には慎重さが残る。",
+      "us_impact_level": "小",
+      "us_impact": "先物の動きは米株の夜間取引に左右される面が大きく、米国株への影響は限定的。むしろ米国の半導体株の動きを日本が追う構図。",
+      "sources": [
+        {"title": "Japan's Nikkei 225 Reclaims 60,000 (FNN)", "url": "https://en.fnnews.com/news/202611301604268449"},
+        {"title": "Nikkei 225 Closes 2.32% Higher as AI Shares Rebound", "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-2-32-prozent-higher-as-ai-shares-rebound/70569149"}
+      ]
+    },
+    "nikkei_vi": {
+      "headline": "日経VIは28.76と高めの水準で、小幅低下にとどまった。",
+      "analysis": "日経VIは28.76で前日からわずかに低下（-0.52%）。株価が戻っても警戒感は解けておらず、下落時の振れが大きい局面が続いている。",
+      "us_impact_level": "小",
+      "us_impact": "日本の恐怖指数は米VIXと連動しやすい。米国株への影響は限定的だが、VIXが下がったことと合わせて、リスク回避が一服したことを示す。",
+      "sources": [
+        {"title": "Stock market today: Dow, S&P 500, Nasdaq rally (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"},
+        {"title": "Japan's Nikkei closes at 2-week high as AI, domestic-demand plays rally", "url": "https://www.marketscreener.com/news/japan-s-nikkei-closes-at-2-week-high-as-ai-domestic-demand-plays-rally-ce7851deda8df527"}
+      ]
+    },
+    "usdjpy": {
+      "headline": "ドル円は159.60円で横ばい。160円手前で上値が重い。",
+      "analysis": "終値は159.60円（+0.02%）。植田日銀総裁の発言で一時円高に振れたが、本人が12月利上げを示唆する意図はないと説明し、動きは限られた。チャートでは直近の高値圏にある。",
+      "us_impact_level": "小",
+      "us_impact": "急な円高は日本株安を通じて米株にも波及しうるが、今回は小幅な動き。米国株への影響は限定的。",
+      "sources": [
+        {"title": "JGB yields rise after BOJ chief signals December rate hike", "url": "https://rallies.ai/news/jgb-yields-rise-after-boj-chief-signals-december-rate-hike-075073bc1805ebf7"},
+        {"title": "Bank of Japan Rate Hike Bets Cool as Ueda Clarifies", "url": "https://www.tradingandinvestmentnews.co.uk/bank-of-japan-rate-hike-bond-yields/"}
+      ]
+    },
+    "dow": {
+      "headline": "ダウは小幅高。ハイテク主導の反発に比べて上げは限定的。",
+      "analysis": "終値は50,823.73ドル（+0.10%）。ハイテクの比重が低いため、半導体の反発の恩恵は小さく、生活必需品などディフェンシブの下落が重しになった。11月は3指数とも下落して終わった。",
+      "us_impact_level": "大",
+      "us_impact": "米国株そのものの動き。ハイテク主導の反発が景気敏感株やバリュー株に広がるかが、年末にかけての焦点になる。",
+      "sources": [
+        {"title": "Stock market today: Dow, S&P 500, Nasdaq rally (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"},
+        {"title": "Stocks Close Out Volatile November With a Win (Kiplinger)", "url": "https://www.kiplinger.com/investing/stocks/stocks-close-out-volatile-november-with-a-win-stock-market-today"}
+      ]
+    },
+    "nasdaq": {
+      "headline": "ナスダックは+1.45%と主要3指数で最大の上昇率。AI・半導体が反発を主導した。",
+      "analysis": "終値は24,479.21（+1.45%）。メモリ関連（マイクロン、SKハイニックスなど）とブロードコムが上げ、半導体は直近で数十年ぶりの大きな週間下落を経ていたため買い戻しが入った。アルファベットなどAI関連大型株の戻りも寄与した。チャートでは50日線を下回ったまま、直近安値から戻した段階。",
+      "us_impact_level": "大",
+      "us_impact": "米国株そのものの動き。反発が持続するかは、マーベルとセールスフォースの決算、金利の動き次第。",
+      "sources": [
+        {"title": "Stock market today: Dow, S&P 500, Nasdaq rally (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"},
+        {"title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks (Reuters via MarketScreener)", "url": "https://www.marketscreener.com/news/wall-street-ends-up-led-by-rebounding-alphabet-other-ai-stocks-ce7851ded08aff24"}
+      ]
+    },
+    "sp500": {
+      "headline": "S&P500は+0.65%の7,344.73。200日線付近まで戻した。",
+      "analysis": "ハイテクとコミュニケーションが指数を押し上げ、生活必需品・不動産が下げた。11月の月間では下落で終わり、2008年以来の弱い11月と報じられた。チャートでは200日線の水準を回復しつつあるが、50日線を超えるには至っていない。",
+      "us_impact_level": "大",
+      "us_impact": "米国株そのものの動き。モルガン・スタンレーのウィルソン氏は「金融政策の不透明感が晴れるのを待たずに買うべき」と述べ、年末の戻り期待が出ている。",
+      "sources": [
+        {"title": "Stock market today: Dow, S&P 500, Nasdaq rally (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"},
+        {"title": "Stocks Close Out Volatile November With a Win (Kiplinger)", "url": "https://www.kiplinger.com/investing/stocks/stocks-close-out-volatile-november-with-a-win-stock-market-today"}
+      ]
+    },
+    "btc": {
+      "headline": "ビットコインは月間で記録的な下落となり、2022年6月以来の悪い月となった。",
+      "analysis": "終値は58,652.4ドル（-2.18%）。ETFからの資金流出が過去最大となったことや、大手取引所のハッキング、利上げ観測が重なったと報じられた。チャートでは主要な移動平均線をすべて下回り、1年の安値圏にある。",
+      "us_impact_level": "小",
+      "us_impact": "暗号資産関連株（取引所やマイニング、ビットコインを大量保有する企業）には逆風。ただ指数全体への影響は限定的で、リスク回避の目安として見られる。",
+      "sources": [
+        {"title": "Live updates: Bitcoin closes out November near the lows (CoinDesk)", "url": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000"},
+        {"title": "Bitcoin crashes, Gold posts third monthly loss as markets brace for December Fed showdown (FXStreet)", "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-crashes-25-gold-posts-third-monthly-loss-as-markets-brace-for-december-fed-showdown-202611301948"}
+      ]
+    },
+    "wti": {
+      "headline": "原油は小幅安。ホルムズ海峡の緊張とOPEC+の据え置きが拮抗した。",
+      "analysis": "WTIは82.67ドル（-0.49%）。ホルムズ海峡付近でタンカーへの攻撃が報じられる一方、OPEC+は目立った増産を決めず、方向感を欠いた。11月は大きく下げたが、チャートでは200日線を下回っている。",
+      "us_impact_level": "中",
+      "us_impact": "原油の下落はインフレ圧力を和らげ、利上げ観測を弱める方向に働く。エネルギー株には重しだが、他業種のコスト低下につながる。",
+      "sources": [
+        {"title": "WTI Oil looking for direction around $83.00 despite attacks in Hormuz (FXStreet)", "url": "https://www.fxstreet.com/news/wti-oil-is-looking-for-direction-around-8300-despite-ongoing-attacks-in-hormuz-202611301240"},
+        {"title": "WTI crude oil settles (investingLive)", "url": "https://investinglive.com/commodities/wti-crude-oil-settles-at-82-40-sellers-lean-against-the-100-bar-ma-on-the-4-hour-chart/"}
+      ]
+    },
+    "gold": {
+      "headline": "金は軟調。ドル高と利上げ観測で3か月連続の月間下落となった。",
+      "analysis": "金は3,627.3ドル（-0.72%）。FRBが12月に追加利上げするとの見方が強く、ドルの強さが重しになった。チャートでは50日・200日線を大きく下回り、下落基調が続く。",
+      "us_impact_level": "小",
+      "us_impact": "金は利上げと実質金利を映す指標で、下落はFRBのタカ派姿勢の織り込みを示す。金鉱株には逆風だが、米株全体への影響は限定的。",
+      "sources": [
+        {"title": "Gold price heads for third monthly drop on higher dollar and rate-hike bets (Mining.com)", "url": "https://mining.com/web/gold-price-heads-for-third-monthly-drop-on-higher-dollar-and-rate-hike-bets"},
+        {"title": "Bitcoin crashes, Gold posts third monthly loss (FXStreet)", "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-crashes-25-gold-posts-third-monthly-loss-as-markets-brace-for-december-fed-showdown-202611301948"}
+      ]
+    },
+    "platinum": {
+      "headline": "プラチナも下落し、年初来の下落幅が大きい。",
+      "analysis": "プラチナは1,312.7ドル（-1.23%）。金と同じくドル高と利上げ観測に押され、工業需要への懸念も重なった可能性がある。チャートでは長期の移動平均線を割り込んでいる。",
+      "us_impact_level": "なし",
+      "us_impact": "プラチナ市場の動きが米国株に与える影響はほぼない。米国株への影響は限定的で、素材株の一部に関係する程度。",
+      "sources": [
+        {"title": "Gold (XAUUSD), Silver, Platinum Forecasts (FXEmpire)", "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-retreats-as-dollar-tests-yearly-highs-2-1648621"},
+        {"title": "Gold Falls as Fed Tightening Expectations Pressure Metals (Yahoo Finance UK)", "url": "https://uk.finance.yahoo.com/news/gold-falls-3-522-68-100004206.html"}
+      ]
+    },
+    "jgb10y": {
+      "headline": "日本の10年金利は2.644%でほぼ横ばい。日銀の12月利上げ観測が焦点。",
+      "analysis": "10年利回りは2.644%（+0.7bp）。植田総裁の発言で一時上昇したが、本人が利上げを示唆する意図はないと説明し、上げは戻った。政策金利の引き上げ観測は残っている。",
+      "us_impact_level": "小",
+      "us_impact": "日本の金利上昇は円高を通じて世界の株式に影響しうるが、今回は小幅。米国株への影響は限定的。",
+      "sources": [
+        {"title": "JGB yields rise after BOJ chief signals December rate hike", "url": "https://rallies.ai/news/jgb-yields-rise-after-boj-chief-signals-december-rate-hike-075073bc1805ebf7"},
+        {"title": "Bank of Japan Rate Hike Bets Cool as Ueda Clarifies", "url": "https://www.tradingandinvestmentnews.co.uk/bank-of-japan-rate-hike-bond-yields/"}
+      ]
+    },
+    "ust10y": {
+      "headline": "米10年金利は4.95%と高水準。12月の利上げがほぼ織り込まれている。",
+      "analysis": "米10年利回りは4.95%（+1.4bp）。市場では12月FOMCでの追加利上げをほぼ織り込み、今週の雇用関連指標が1月以降の利上げ観測を左右する。",
+      "us_impact_level": "大",
+      "us_impact": "金利の高止まりは高バリュエーションのグロース株や不動産、公益など金利敏感株の重しになる。今週の雇用統計で上振れすれば、ハイテク反発の持続力が試される。",
+      "sources": [
+        {"title": "US Dollar: Jobs data to sustain Fed hike bets - ING (FXStreet)", "url": "https://www.fxstreet.com/news/us-dollar-jobs-data-to-sustain-fed-hike-bets-ing-202611301223"},
+        {"title": "The Week Ahead: Jobs Report Tests S&P 500 Index Rebound (FXEmpire)", "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021"}
+      ]
+    }
+  },
+  "sectors": {
+    "headline": "半導体・ハイテク・コミュニケーションが上昇し、生活必需品・不動産が売られた。",
+    "analysis": "上位は半導体（SMH）+2.08%、コミュニケーション+1.62%、情報技術+1.06%。メモリ関連とブロードコムが戻りを主導した。下位は生活必需品-1.64%、不動産-1.02%、素材-0.65%、金融-0.59%。生活必需品はウォルマートなどが下げ、ハイテクへの資金移動と金利上昇が重しになったと報じられた。ソフトウェア株はAnthropicの発言で売られ、情報技術の中でも明暗が分かれた。",
+    "rotation": "資金はディフェンシブ（生活必需品・不動産・公益）から、グロース（半導体・コミュニケーション）へ向かった。1週間ではコミュニケーションが+5.72%と強いが、1ヶ月では半導体が-15.65%、情報技術が-11.13%と大きく下げており、今回は急落後の戻りという性格が強い。流れが変わったと言うには、金利が下がらない中での持続力を見極める必要がある。",
+    "outlook": "マーベル（12/1引け後）とセールスフォース（12/2引け後）の決算が、半導体とソフトウェアの方向を左右する。金融は雇用統計と利上げ観測、エネルギーは原油とホルムズ海峡の動きが材料。フアンCEOの議会証言も半導体全体の不透明要因。",
+    "sources": [
+      {"title": "Stock market today: Dow, S&P 500, Nasdaq rally (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"},
+      {"title": "Micron Stock Rises as Chipmakers Rebound Ahead of Key December Earnings (Benzinga)", "url": "https://www.benzinga.com/markets/tech/26/11/63695652/micron-stock-rises-4-as-chipmakers-rebound-ahead-of-key-december-earnings"},
+      {"title": "Why Is Walmart Stock Falling on Monday? (Benzinga)", "url": "https://www.benzinga.com/trading-ideas/movers/26/11/63717022/why-is-walmart-stock-falling-on-monday"}
+    ]
+  },
+  "top_news": {
+    "headline": "AI半導体は輸出規制の議論、ソフトウェアはAI企業の内製化、AI関連の需給が焦点に",
+    "items": [
+      {
+        "title": "フアンCEOの議会証言と対中輸出規制",
+        "type": "政策・規制",
+        "tickers": ["NVDA"],
+        "what": "エヌビディアは11/30に、チップの転用を防ぐ追跡ツールの利用を非米系クラウド事業者に求めるなど、輸出管理の強化を発表した。フアンCEOは今週、中国へのAIチップ流出を巡り議会で証言する。年末の国防権限法にAIチップ輸出規制を加える動きもある。",
+        "why": "エヌビディアは時価総額が大きく、指数への寄与が大きい。規制が強まれば、半導体製造装置・メモリ・クラウド事業者など関連業種に波及する。トランプ政権と議会の対立が表面化する可能性もある。",
+        "watch": "証言の内容と、国防権限法案への輸出規制の盛り込み。規制強化が出れば半導体株の反発が止まりうる。",
+        "impact_level": "大",
+        "sources": [
+          {"title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress (CNBC)", "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"},
+          {"title": "Nvidia expands chip export controls and tracking (CBS News)", "url": "https://www.cbsnews.com/news/nvidia-expands-chip-export-controls-tracking/"}
+        ]
+      },
+      {
+        "title": "Anthropicの発言でソフトウェア株が下落",
+        "type": "業界",
+        "tickers": ["CRM", "NOW", "ADBE", "WDAY", "INTU"],
+        "what": "Anthropicのアモデイ氏が、第三者ソフトへの依存を社内製に置き換えていると述べた。セールスフォース、サービスナウ、アドビ、ワークデイ、イントゥイットなどが下落した。同社は次期モデルの事前学習を少なくとも6週間遅らせるとも述べ、同社株は上昇した。",
+        "why": "AIが業務ソフトの置き換え要因になるという懸念が再燃した。企業向けソフト大手は指数への寄与が大きく、半導体の上昇と対照的な動きとなった。",
+        "watch": "12/2引け後のセールスフォース決算で、受注残の伸びとAIの影響についての説明。",
+        "impact_level": "中",
+        "sources": [
+          {"title": "Software Stocks Fall After Anthropic Says It's Trying To Replace 3rd Party Dependencies (OfficeChai)", "url": "https://officechai.com/ai/software-stocks-fall-after-anthropic-says-its-trying-to-replace-as-much-3rd-party-dependencies-as-possible-with-internal-versions/"},
+          {"title": "Why Anthropic Stock Is Up Today (Motley Fool)", "url": "https://www.fool.com/investing/2026/11/30/why-anthropic-stock-is-up-today/"}
+        ]
+      },
+      {
+        "title": "メモリ・半導体株の急反発とマーベル決算",
+        "type": "業界",
+        "tickers": ["MU", "AVGO", "MRVL"],
+        "what": "直近で急落していた半導体のうち、マイクロンやSKハイニックスなどメモリ関連とブロードコムが大きく反発した。モルガン・スタンレーはブロードコムとアルファベットを買い候補に挙げた。マーベルは12/1の引け後に決算を発表する。",
+        "why": "半導体は指数への寄与が大きく、直近の下落からの戻りで米株全体を押し上げた。マーベルのカスタムAIチップ見通しは、AI設備投資の持続性を測る材料になる。",
+        "watch": "マーベルの決算とガイダンス。AI向け売上の見通しが弱ければ、反発は短命に終わる可能性がある。",
+        "impact_level": "大",
+        "sources": [
+          {"title": "Micron Stock Rises as Chipmakers Rebound Ahead of Key December Earnings (Benzinga)", "url": "https://www.benzinga.com/markets/tech/26/11/63695652/micron-stock-rises-4-as-chipmakers-rebound-ahead-of-key-december-earnings"},
+          {"title": "What To Expect In Markets This Week: MRVL, OKTA, MDB, CRM (TradingView News)", "url": "https://www.tradingview.com/news/stocktwits:49617f208094b:0-what-to-expect-in-markets-this-week-mrvl-okta-mdb-crm-ai-earnings-jobs-report-and-more/"}
+        ]
+      }
+    ]
+  },
+  "external_facts": [],
+  "x_sentiment": ""
+}

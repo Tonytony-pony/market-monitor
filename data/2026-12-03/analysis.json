@@ -1,0 +1,409 @@
+{
+ "report_date": "2026-12-03",
+ "us_session_covered": "2026-12-02（水）",
+ "summary": {
+  "headline": "ダウ7日続伸もナスダック下落。エヌビディア安で守りの業種へ資金が移動",
+  "recent_moves": [
+   "米国株は12/2（水）にダウ平均が51,257.32ドル（+0.63%）で7日続伸、S&P500は-0.04%、ナスダックは-0.45%で3日続伸が止まった。",
+   "エヌビディアが司法省の召喚状（証人扱い）と議会での証言を巡る報道で下落し、半導体株（SMH -2.51%）が指数の重しとなった。",
+   "ヘルスケア（+1.65%）、公益（+1.39%）、生活必需品（+1.27%）、エネルギー（+0.84%）が上昇し、ハイテク（-0.89%）から守りの業種へ資金が移動した。",
+   "米10年債利回りは5.078%まで上昇。民間雇用の指標が予想を下回ったが、来週の利上げ観測は弱まらなかったと報じられている。",
+   "東京は日経平均が60,632.73円（+0.46%）で5日続伸。ドル円は160.83円と160円台を維持した。"
+  ],
+  "outlook": [
+   "12/3（木）に予定されているエヌビディアのファン氏の公開証言（上院）の内容次第で、半導体株の動きが大きく変わる可能性がある。",
+   "12/4（金）の11月雇用統計が、来週のFOMCの利上げ幅を左右する最大の材料。強ければ長期金利が再上昇し、ハイテクに逆風になりやすい。",
+   "S&P500は200日線の上に戻ったが、50日線（7,575付近）と一目均衡表の雲が上値の壁。ハイテクが崩れたままだと戻りが止まる可能性がある。",
+   "ドル円が160円台で、円高方向への介入や日銀の12月利上げの観測が出ると、円キャリーの巻き戻しに注意が必要。"
+  ],
+  "watch_points": [
+   "S&P500: 200日線（7,362付近）を維持できるか。割ると下値の節目が意識される",
+   "米10年債利回り: 5%台を維持するか（10月高値圏への接近）",
+   "半導体: SMH が12/2の下げを取り戻せるか"
+  ],
+  "events": [
+   {
+    "time_jst": "12/3（木）",
+    "event": "エヌビディアのファン氏、米上院で公開証言（予定）",
+    "importance": "高"
+   },
+   {
+    "time_jst": "12/4（金）22:30",
+    "event": "11月雇用統計（非農業部門雇用者数）",
+    "importance": "高"
+   },
+   {
+    "time_jst": "12/4（金）",
+    "event": "ロケット・カンパニーズがS&P500に採用（寄り付き前）",
+    "importance": "低"
+   },
+   {
+    "time_jst": "来週",
+    "event": "FOMC（利上げが広く予想されている）",
+    "importance": "高"
+   },
+   {
+    "time_jst": "12/10頃",
+    "event": "ラトニック商務長官の上院証言（予定）",
+    "importance": "中"
+   }
+  ],
+  "overview_message": "米国株はハイテク安をディフェンシブが支え、ダウは7日続伸。金利は5%台で、利上げ観測が相場の重しになっている。"
+ },
+ "instruments": {
+  "nikkei225": {
+   "headline": "日経平均は5日続伸、ただし1ヶ月では下落が残る",
+   "analysis": "12/2の日経平均は60,632.73円（+0.46%）で5日続伸。1週間は+3.85%だが1ヶ月は-3.72%で、50日線（63,270円付近）と200日線（62,454円付近）はまだ上にある。本人のチャートは今朝の撮影に失敗したため、位置は先物チャートと数値から判断した。AI・半導体株の利益確定売りをこなして小幅高になったと報じられている。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。日本株の反発は米国の半導体株安・利上げ観測の逆風を和らげるが、米株の方向を決める材料ではない。",
+   "sources": [
+    {
+     "title": "Nikkei Extends Rally to Five Days on Wednesday (News on Japan)",
+     "url": "https://newsonjapan.com/article/151615.php"
+    },
+    {
+     "title": "Japan's Nikkei ekes out gain even after traders book profit from AI, chip stock moves (MarketScreener)",
+     "url": "https://www.marketscreener.com/news/japan-s-nikkei-ekes-out-gain-even-after-traders-book-profit-from-ai-chip-stock-moves-ce7851dcdb89f127"
+    }
+   ]
+  },
+  "jpx400": {
+   "headline": "JPX日経400も小幅高、日経平均より動きは穏やか",
+   "analysis": "JPX日経400は35,719.47（+0.30%）。1週間は+4.55%、1ヶ月は-0.03%とほぼ横ばいで、50日線（35,956円付近）の手前、200日線（35,424円付近）の上で推移している。半導体色の強い日経平均より下落が小さい。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。内需・バリュー寄りの指数で、米国のハイテク株との連動は弱い。",
+   "sources": [
+    {
+     "title": "Nikkei Extends Rally to Five Days on Wednesday (News on Japan)",
+     "url": "https://newsonjapan.com/article/151615.php"
+    },
+    {
+     "title": "Japan's Nikkei ekes out gain even after traders book profit from AI, chip stock moves (MarketScreener)",
+     "url": "https://www.marketscreener.com/news/japan-s-nikkei-ekes-out-gain-even-after-traders-book-profit-from-ai-chip-stock-moves-ce7851dcdb89f127"
+    }
+   ]
+  },
+  "growth250": {
+   "headline": "グロース250は+1.79%と反発、ただし1ヶ月は大幅安のまま",
+   "analysis": "東証グロース250は689.31（+1.79%）で、1週間は+5.98%の反発。1ヶ月は-10.80%と下落が大きく、50日線・200日線（いずれも751.6付近）を下回ったままで戻りの途中とみられる。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。日本の小型グロースは米国の金利動向に敏感だが、米株側への波及は小さい。",
+   "sources": [
+    {
+     "title": "Nikkei Extends Rally to Five Days on Wednesday (News on Japan)",
+     "url": "https://newsonjapan.com/article/151615.php"
+    },
+    {
+     "title": "Japan's Nikkei ekes out gain even after traders book profit from AI, chip stock moves (MarketScreener)",
+     "url": "https://www.marketscreener.com/news/japan-s-nikkei-ekes-out-gain-even-after-traders-book-profit-from-ai-chip-stock-moves-ce7851dcdb89f127"
+    }
+   ]
+  },
+  "nk_futures": {
+   "headline": "日経先物は61,140円と上昇、200日線の下で戻りを試す",
+   "analysis": "日経225先物は61,140円（+0.64%）。1週間は+7.91%の戻りだが、チャートでは200日線（62,560円付近）の下にあり、11月下旬の安値からのリバウンドの途中。1ヶ月は-3.14%。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。米国の半導体株安が日本の寄り付きに及ぶかが、今朝の先物の見どころ。",
+   "sources": [
+    {
+     "title": "Nikkei Extends Rally to Five Days on Wednesday (News on Japan)",
+     "url": "https://newsonjapan.com/article/151615.php"
+    },
+    {
+     "title": "Japan's Nikkei ekes out gain even after traders book profit from AI, chip stock moves (MarketScreener)",
+     "url": "https://www.marketscreener.com/news/japan-s-nikkei-ekes-out-gain-even-after-traders-book-profit-from-ai-chip-stock-moves-ce7851dcdb89f127"
+    }
+   ]
+  },
+  "nikkei_vi": {
+   "headline": "日経VIは31.25に低下したが、なお高い水準",
+   "analysis": "日経VIは31.25（-5.59%、12/2時点）で、前日より低下した。ただし水準自体は平常時より高く、警戒感が残っている。チャートが無いため1年の位置は、検索結果の報道（一部は上昇と報じるが、日経公式値と食い違う）を踏まえ断定しない。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。日本の恐怖指数は米VIX（4営業日連続低下）と同じ方向で、リスク回避が和らいだ形。",
+   "sources": [
+    {
+     "title": "Japan stocks higher at close of trade; Nikkei 225 up 0.62% (urgent.news)",
+     "url": "https://urgent.news/2026/12/02/japan-stocks-higher-at-close-of-trade-nikkei-225-up-0-62"
+    },
+    {
+     "title": "Nikkei Extends Rally to Five Days on Wednesday (News on Japan)",
+     "url": "https://newsonjapan.com/article/151615.php"
+    }
+   ]
+  },
+  "usdjpy": {
+   "headline": "ドル円は160円台で横ばい、介入警戒が残る",
+   "analysis": "ドル円は160.83円でほぼ変わらず。1週間は+0.99%、1ヶ月は+2.07%と円安基調で、50日線（158.46円付近）・200日線（159.04円付近）の上、RSIも67と買われやすい水準。円が160円を超えて弱くなった局面で、日本当局の介入が意識される。",
+   "us_impact_level": "中",
+   "us_impact": "米国株への影響は中程度。急な円高（介入）が起きれば、円キャリー巻き戻しで米株のリスク資産が一時的に売られる可能性がある。",
+   "sources": [
+    {
+     "title": "Nikkei Extends Rally to Five Days on Wednesday (News on Japan)",
+     "url": "https://newsonjapan.com/article/151615.php"
+    },
+    {
+     "title": "Japan stocks higher at close of trade (urgent.news)",
+     "url": "https://urgent.news/2026/12/02/japan-stocks-higher-at-close-of-trade-nikkei-225-up-0-62"
+    }
+   ]
+  },
+  "dow": {
+   "headline": "ダウは7日続伸、ディフェンシブ主導",
+   "analysis": "ダウ平均は51,257.32ドル（+0.63%）で7営業日連続高。ハイテクの比率が低く、ヘルスケアや生活必需品への資金流入が効いた。1ヶ月は-1.44%で、50日線（51,510ドル付近）にあと一歩、200日線（50,798ドル付近）の上を回復している。",
+   "us_impact_level": "大",
+   "us_impact": "ダウの強さは、ハイテク株が崩れても資金が他業種へ回っていることを示し、指数全体の下支えになる。ただしハイテク抜きの上昇で、持続性は半導体の落ち着きに左右される。",
+   "sources": [
+    {
+     "title": "Stock market today: Dow, S&P 500 rise, Nasdaq falls as Nvidia shares sink (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+    },
+    {
+     "title": "Much of Wall Street rises, but Nvidia's drop helps keep US stock market mixed (Korea Times)",
+     "url": "https://www.koreatimes.co.kr/world/20261203/much-of-wall-street-rises-but-nvidias-drop-helps-keep-us-stock-market-mixed"
+    }
+   ]
+  },
+  "nasdaq": {
+   "headline": "ナスダックは3日続伸が止まり、エヌビディア安で下落",
+   "analysis": "ナスダック総合は24,689.01（-0.45%）。エヌビディアや半導体株の下落が重しとなり、3日続伸が止まった。チャートでは200日線（25,204ドル付近）の下、11月下旬の安値から反発した位置で、1ヶ月は-3.56%。1週間は+7.58%と戻りが大きく、短期の調整が入りやすい。",
+   "us_impact_level": "大",
+   "us_impact": "ナスダックは米国株全体の方向を左右する。半導体の下落が続くかが、S&P500の上値を決める。",
+   "sources": [
+    {
+     "title": "Stock market today: Dow, S&P 500 rise, Nasdaq falls as Nvidia shares sink (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+    },
+    {
+     "title": "Much of Wall Street rises, but Nvidia's drop helps keep US stock market mixed (Korea Times)",
+     "url": "https://www.koreatimes.co.kr/world/20261203/much-of-wall-street-rises-but-nvidias-drop-helps-keep-us-stock-market-mixed"
+    }
+   ]
+  },
+  "sp500": {
+   "headline": "S&P500は7,401.26でほぼ横ばい、ハイテク安をディフェンシブが相殺",
+   "analysis": "S&P500は7,401.26（-0.04%）と、3日続伸が止まった。ハイテクの下げをヘルスケア・生活必需品・公益・エネルギーの上げが吸収した。チャートでは200日線（7,362付近）の上に戻り、50日線（7,575付近）・一目均衡表の雲が上値の壁。1週間は+4.83%、1ヶ月は-2.75%。",
+   "us_impact_level": "大",
+   "us_impact": "指数は踏みとどまったが、中身はハイテクから守りの業種への資金移動。利上げ観測が強いなか、雲の下限を上抜けるまでは戻り局面とみられる。",
+   "sources": [
+    {
+     "title": "Stock market today: Dow, S&P 500 rise, Nasdaq falls as Nvidia shares sink (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+    },
+    {
+     "title": "Much of Wall Street rises, but Nvidia's drop helps keep US stock market mixed (Korea Times)",
+     "url": "https://www.koreatimes.co.kr/world/20261203/much-of-wall-street-rises-but-nvidias-drop-helps-keep-us-stock-market-mixed"
+    }
+   ]
+  },
+  "btc": {
+   "headline": "ビットコインは59,402ドル、下落トレンドが続く",
+   "analysis": "ビットコインは59,401.8ドル（-0.37%）。1ヶ月は-24.08%、年初来は-32.11%で、50日線・200日線（いずれも7万ドル超）を大きく下回る。RSIは28と売られすぎの水準だが、チャートは安値圏でのもみ合いにとどまり、反転の兆しは確認できない。",
+   "us_impact_level": "中",
+   "us_impact": "暗号資産の下落は、リスク資産全体の弱さの表れ。ただし米株への直接の影響は限定的で、ハイテク・暗号資産関連株の重しにはなりうる。",
+   "sources": [
+    {
+     "title": "Bitcoin price coverage (CoinDesk Crypto Markets Today)",
+     "url": "https://www.coindesk.com/tag/crypto-markets-today/3"
+    },
+    {
+     "title": "BTC USD (Yahoo Finance)",
+     "url": "https://uk.finance.yahoo.com/quote/BTC-USD/"
+    }
+   ]
+  },
+  "wti": {
+   "headline": "WTIは87.40ドルへ上昇、1ヶ月では下落のまま",
+   "analysis": "WTI原油は87.40ドル（+1.15%）。エネルギー株が上昇した。1週間は+7.00%の反発だが1ヶ月は-14.64%で、50日線（91.5ドル付近）の下。年初来は+52.24%と、年の前半に急騰した水準にいる。",
+   "us_impact_level": "中",
+   "us_impact": "原油高はエネルギー株には追い風だが、インフレ懸念から利上げ観測を強め、ハイテクなど金利に敏感な業種には逆風。",
+   "sources": [
+    {
+     "title": "Stock market today (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+    },
+    {
+     "title": "Much of Wall Street rises (Korea Times)",
+     "url": "https://www.koreatimes.co.kr/world/20261203/much-of-wall-street-rises-but-nvidias-drop-helps-keep-us-stock-market-mixed"
+    }
+   ]
+  },
+  "gold": {
+   "headline": "金は3,658ドルへ反発、戻り売りの壁が厚い",
+   "analysis": "金は3,657.98ドル（+1.42%）で反発。ただし1ヶ月は-5.58%、年初来は-15.29%で、50日線（3,991ドル付近）、200日線（4,373ドル付近）を大きく下回る。チャートでは下落トレンドの中の自律反発。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。金の反発は株式市場の方向とは別の動きで、米株の判断材料にはなりにくい。",
+   "sources": [
+    {
+     "title": "Commodities Roundup: Oil Prices Rise, Gold Trims Gains, Copper Advances (Tiger Brokers)",
+     "url": "https://www-web.itiger.com/news/1192825048"
+    },
+    {
+     "title": "Kitco WTI & gold news",
+     "url": "https://www.kitco.com/news/tag/us-wti-crude"
+    }
+   ]
+  },
+  "platinum": {
+   "headline": "プラチナは+2.29%と反発、中期の弱さは残る",
+   "analysis": "プラチナは1,335.48ドル（+2.29%）。1週間は+4.85%と戻したが、1ヶ月は-6.79%、年初来は-36.20%。50日線・200日線（1,544ドル・1,791ドル付近）を大きく割り込んでいる。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。産業用金属としての需要見通しを映すが、米株への波及は小さい。",
+   "sources": [
+    {
+     "title": "Commodities Wrap: Crude Retreats, Copper Climbs, Gold Rebounds (Tiger Brokers)",
+     "url": "https://www.itiger.com/news/1164235879"
+    },
+    {
+     "title": "Kitco WTI news",
+     "url": "https://www.kitco.com/news/tag/wti-crude"
+    }
+   ]
+  },
+  "jgb10y": {
+   "headline": "日本の10年債利回りは2.72%へ上昇",
+   "analysis": "日本の10年債利回りは2.719%で、前日から+4.7bp上昇。1ヶ月では-1.7%ほど低下したが、年初来では大きく上がっている。日銀が12月の追加利上げの可能性を示したと報じられている。",
+   "us_impact_level": "中",
+   "us_impact": "日本の金利上昇は円高方向に働き、円キャリーの巻き戻し経由で米株に影響しうる。ただし米国の金利上昇のほうが影響は大きい。",
+   "sources": [
+    {
+     "title": "Nikkei Extends Rally to Five Days on Wednesday (News on Japan)",
+     "url": "https://newsonjapan.com/article/151615.php"
+    },
+    {
+     "title": "USDJPY breakdown ahead of Dec BoJ meeting (TradingView)",
+     "url": "https://my.tradingview.com/chart/USDJPY/IlqEqnyu-USDJPY-breakdown-deepens-ahead-of-Dec-BoJ-meeting"
+    }
+   ]
+  },
+  "ust10y": {
+   "headline": "米10年債利回りは5.08%、再び5%台で利上げ観測が強まる",
+   "analysis": "米10年債利回りは5.078%で、前日から+1.2bp上昇。年初来は大きく上昇し、チャートでも10月の高値圏に近い。報道では、来週のFOMCで利上げがほぼ織り込まれ、50bpを予想する向きもあると伝えられている。",
+   "us_impact_level": "大",
+   "us_impact": "金利上昇はグロース株・半導体株のバリュエーションの重しで、今朝のハイテク安の背景の一つ。12/4の雇用統計と来週のFOMCが最大の注目点。",
+   "sources": [
+    {
+     "title": "Stock market today: Dow, S&P 500 rise, Nasdaq falls as Nvidia shares sink (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+    },
+    {
+     "title": "Much of Wall Street rises, but Nvidia's drop helps keep US stock market mixed (Korea Times)",
+     "url": "https://www.koreatimes.co.kr/world/20261203/much-of-wall-street-rises-but-nvidias-drop-helps-keep-us-stock-market-mixed"
+    }
+   ]
+  }
+ },
+ "sectors": {
+  "headline": "半導体とハイテクが売られ、ヘルスケア・公益・生活必需品が買われた守りの展開",
+  "analysis": "上位はヘルスケア（+1.65%）、公益（+1.39%）、生活必需品（+1.27%）、エネルギー（+0.84%）で、下位は半導体SMH（-2.51%）と情報技術（-0.89%）。半導体は、エヌビディアの司法省の召喚状（証人扱いと報じられた）と議会証言を巡る報道が重しになった。ヘルスケアはモデルナ、イーライリリー、メルクなどが上昇したと伝えられている。エネルギーは原油の上昇（WTI +1.15%）が支えた。",
+  "rotation": "グロースから、ヘルスケア・生活必需品・公益といったディフェンシブへの資金移動が目立った。ただし1週間では情報技術（+8.76%）や半導体（+13.10%）が大きく戻していた反動で、1ヶ月ではまだ半導体は-13.92%、情報技術は-9.05%と下落が残る。流れが変わったというより、急な戻りに対する調整とみられるが、金利上昇が続けば逆転しにくい。",
+  "outlook": "12/3のファン氏の公開証言で半導体が落ち着くかが焦点。12/4の雇用統計では、強ければ金利上昇でグロースに逆風、弱ければディフェンシブがさらに選ばれやすい。エネルギーは原油の動き次第。",
+  "sources": [
+   {
+    "title": "Stock market today: Dow, S&P 500 rise, Nasdaq falls as Nvidia shares sink (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+   },
+   {
+    "title": "Much of Wall Street rises, but Nvidia's drop helps keep US stock market mixed (Korea Times)",
+    "url": "https://www.koreatimes.co.kr/world/20261203/much-of-wall-street-rises-but-nvidias-drop-helps-keep-us-stock-market-mixed"
+   },
+   {
+    "title": "Nvidia Slides 3% on Subpoenas, Health Care Rallies (Benzinga)",
+    "url": "https://www.benzinga.com/markets/equities/26/12/63803392/stock-market-today-nvidia-subpoenas-health-care-rally-amgen"
+   }
+  ]
+ },
+ "top_news": {
+  "headline": "エヌビディアを巡る規制・司法リスクが、半導体と指数全体の重しになった",
+  "items": [
+   {
+    "title": "エヌビディア、司法省の召喚状と議会証言",
+    "type": "銘柄",
+    "tickers": [
+     "NVDA",
+     "SMH"
+    ],
+    "what": "エヌビディアが中国向けの半導体の不正流通を巡る司法省の捜査で召喚状を受け取ったと報じられた（証人扱いで、捜査対象ではないとされる）。ファン氏は長時間の非公開証言を行い、下院外交委員長は国家安全保障への姿勢を批判した。",
+    "why": "時価総額が大きく、指数への寄与が大きい。半導体株全体（SMH）の下げにつながり、ナスダックの重しとなった。",
+    "watch": "12/3（木）の上院での公開証言と、12/10頃のラトニック商務長官の証言。輸出規制の強化の有無。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "Stock market today: Nasdaq breaks three-day rally as Nvidia shares sink (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+     },
+     {
+      "title": "Prosecutor warns pleading the Fifth could devastate Nvidia in Jensen Huang testimony probe",
+      "url": "https://wjla.com/news/nation-world/prosecutor-warns-pleading-the-fifth-could-devastate-nvidia-in-jensen-huang-testimony-probe-jonathan-fahey-democrats-republicans-house-china-artificial-intelligence-chinese-spy-doj-sec-investigation"
+     },
+     {
+      "title": "Nvidia Erases 2026 Gains as Republicans Threaten Jensen Huang With Subpoena (Decrypt)",
+      "url": "https://decrypt.co/382974/nvidia-erases-2026-gains-republicans-threaten-ceo-subpoena"
+     }
+    ]
+   },
+   {
+    "title": "利上げ観測と米長期金利の上昇",
+    "type": "政策・規制",
+    "tickers": [
+     "SPY",
+     "QQQ"
+    ],
+    "what": "来週のFOMCで利上げがほぼ織り込まれ、50bpを予想する向きもあると報じられた。民間雇用の指標は予想を下回った。",
+    "why": "長期金利が5%台に乗っており、グロース株・半導体株のバリュエーションに圧力。景気敏感株よりディフェンシブが選ばれる背景。",
+    "watch": "12/4の11月雇用統計と、来週のFOMCの声明・見通し。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "Stock market today: Dow, S&P 500 rise, Nasdaq falls as Nvidia shares sink (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+     },
+     {
+      "title": "Much of Wall Street rises, but Nvidia's drop helps keep US stock market mixed (Korea Times)",
+      "url": "https://www.koreatimes.co.kr/world/20261203/much-of-wall-street-rises-but-nvidias-drop-helps-keep-us-stock-market-mixed"
+     }
+    ]
+   },
+   {
+    "title": "マーベル、ルメンタム買収（約1,150億ドル規模）への懸念",
+    "type": "業界",
+    "tickers": [
+     "MRVL",
+     "LITE"
+    ],
+    "what": "マーベルがルメンタムを全額株式で買収する大型案件を巡り、マーベル株が懸念から下落したと報じられた。完了は2028年前半の見込み。",
+    "why": "AI向け光通信・接続分野の再編で、半導体・AI関連株の評価に影響。全額株式のため、買い手の株価下落が取引の条件に響く。",
+    "watch": "両社の株主承認、規制当局の審査の進展。",
+    "impact_level": "中",
+    "sources": [
+     {
+      "title": "Marvell to buy Nvidia-backed Lumentum in a $115bn all-stock deal (TNW)",
+      "url": "https://thenextweb.com/news/marvell-lumentum-acquisition-115bn-all-stock"
+     },
+     {
+      "title": "Marvell strikes $115B deal for Lumentum (Light Reading)",
+      "url": "https://lightreading.com/ai-machine-learning/marvell-strikes-115b-deal-for-lumentum"
+     }
+    ]
+   }
+  ]
+ },
+ "external_facts": [
+  {
+   "label": "マーベル・ルメンタム買収の規模（企業価値、ドル）",
+   "value": "115 billion",
+   "sources": [
+    "https://thenextweb.com/news/marvell-lumentum-acquisition-115bn-all-stock",
+    "https://lightreading.com/ai-machine-learning/marvell-strikes-115b-deal-for-lumentum"
+   ]
+  },
+  {
+   "label": "ルメンタム株1株あたりの対価（マーベル株）",
+   "value": "4.5株",
+   "sources": [
+    "https://thenextweb.com/news/marvell-lumentum-acquisition-115bn-all-stock",
+    "https://lightreading.com/ai-machine-learning/marvell-strikes-115b-deal-for-lumentum"
+   ]
+  }
+ ],
+ "x_sentiment": "X・SNSの反応は今回の検索では取得できなかったため省略する。"
+}

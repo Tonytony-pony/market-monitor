@@ -1,0 +1,399 @@
+{
+ "report_date": "2026-12-04",
+ "us_session_covered": "2026-12-03（木）",
+ "summary": {
+  "headline": "S&P500は小幅高。エヌビディアが乱高下し、ビットコインは2年ぶり安値",
+  "recent_moves": [
+   "米国株は12/3（木）にS&P500が+0.06%、ナスダックが+0.34%と小幅高。ダウは-0.20%で7日続伸が止まった。",
+   "エヌビディアは議会の調査を巡って朝に大きく下げ、その後に下げを縮めた。半導体（SMH +3.02%）は前日の下落から反発した。",
+   "米10年債利回りは5.093%（+2.5bp）。原油安で一時低下したが、強めの経済指標で上昇に転じたと報じられた。",
+   "ビットコインが-9.69%の53,160.64ドルまで急落し、2年ぶり安値圏となった。リスク資産の弱さが意識された。",
+   "東京は日経平均が61,609.9円（+1.61%）で反発。日経VIは22.07に低下した。"
+  ],
+  "outlook": [
+   "12/4（金）22:30の11月雇用統計が最大の焦点。強ければ利上げ観測と長期金利を押し上げ、ハイテクに逆風になりやすい。",
+   "エヌビディアの公聴会の内容次第で、半導体株の変動が大きくなる可能性がある。",
+   "ビットコインの急落が止まらなければ、暗号資産関連株やハイテクの投資家心理に波及する可能性がある。",
+   "来週のFOMCで利上げが見込まれており、結果とその後の見通しが相場の方向を決めやすい。"
+  ],
+  "watch_points": [
+   "S&P500: 200日線（7,365付近）の維持。割ると11月の安値圏が意識される",
+   "米10年債利回り: 5%台の維持と52週高値（5.365%）への接近",
+   "ビットコイン: 50,713ドルの安値を割るか"
+  ],
+  "events": [
+   {
+    "time_jst": "12/4（金）22:30",
+    "event": "11月雇用統計（非農業部門雇用者数・失業率）",
+    "importance": "高"
+   },
+   {
+    "time_jst": "12/9（水）まで",
+    "event": "FOMC（12/8〜9。利上げが見込まれている）",
+    "importance": "高"
+   },
+   {
+    "time_jst": "今週〜来週",
+    "event": "エヌビディアCEOの議会対応（上院公聴会の後続）",
+    "importance": "高"
+   },
+   {
+    "time_jst": "12/10頃",
+    "event": "ラトニック商務長官の上院証言（予定）",
+    "importance": "中"
+   }
+  ],
+  "overview_message": "S&P500は小動きだが、半導体の反発と暗号資産の急落が混在し、雇用統計とFOMCを前に慎重な地合い。"
+ },
+ "instruments": {
+  "nikkei225": {
+   "headline": "日経平均は反発して61,609.9円。ただし50日線・200日線の手前",
+   "analysis": "日経平均は61,609.9円（+1.61%）で、1週間は+7.28%と戻したが1ヶ月は-2.16%。チャートでは6月高値から下落した後、直近安値圏から切り返した形で、200日線（62,493円付近）に近づいている。半導体株の買い戻しが指数を押し上げたとみられる。",
+   "us_impact_level": "小",
+   "us_impact": "日本株の上昇は米国の半導体株高（SMH +3.02%）と同じ方向で、米株を動かす材料というより米株に連動した動き。米株への影響は限定的。",
+   "sources": [
+    {
+     "title": "日経平均 大引け 4日続伸（みんかぶ）",
+     "url": "https://s.minkabu.jp/news/4676460"
+    },
+    {
+     "title": "日経平均の終値（NHK）",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84265"
+    }
+   ]
+  },
+  "jpx400": {
+   "headline": "JPX日経400は+1.54%の36,268.9円と堅調",
+   "analysis": "JPX日経400は36,268.86円（+1.54%）。1ヶ月は+1.51%と日経平均より底堅く、50日線・200日線の上を維持している。半導体以外の大型株にも買いが広がったとみられる。",
+   "us_impact_level": "小",
+   "us_impact": "日本の内需・大型株の動きで、米国株への直接の影響は限定的。",
+   "sources": [
+    {
+     "title": "日経平均 大引け（みんかぶ）",
+     "url": "https://s.minkabu.jp/news/4676460"
+    },
+    {
+     "title": "東京株式 終値（NHK）",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84265"
+    }
+   ]
+  },
+  "growth250": {
+   "headline": "グロース250は+3.85%と大きく反発",
+   "analysis": "東証グロース250は715.82（+3.85%）。1週間は+10.9%と戻した一方、1ヶ月は-7.37%で50日線・200日線（750付近）の下にある。個人投資家のリスク選好が戻った動きとみられるが、戻り局面にとどまる。",
+   "us_impact_level": "なし",
+   "us_impact": "新興株の動きで、米国株への影響は限定的。リスク選好の度合いを測る参考程度。",
+   "sources": [
+    {
+     "title": "日経平均 大引け（みんかぶ）",
+     "url": "https://s.minkabu.jp/news/4676460"
+    },
+    {
+     "title": "東京株式 終値（NHK）",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84265"
+    }
+   ]
+  },
+  "nk_futures": {
+   "headline": "日経先物は61,800円で朝を迎えた",
+   "analysis": "日経225先物は61,800円（+0.08%）。現物の終値を上回る水準で、1週間は+7.50%、1ヶ月は-2.09%。米国株が小幅高にとどまったため、朝の動きは小さい。",
+   "us_impact_level": "小",
+   "us_impact": "先物は米国株の引け後の水準を映すもので、米株への影響は限定的。",
+   "sources": [
+    {
+     "title": "日経平均 大引け（みんかぶ）",
+     "url": "https://s.minkabu.jp/news/4676460"
+    },
+    {
+     "title": "東京株式 終値（NHK）",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84265"
+    }
+   ]
+  },
+  "nikkei_vi": {
+   "headline": "日経VIは22.07へ急低下、警戒感が後退",
+   "analysis": "日経VIは22.07（-29.38%）で、前日の31台から大きく下がった。株価の反発で警戒感が和らいだ形。ただし52週では66.65が高値、18.77が安値で、中位より低い水準に戻った段階。水準の評価は検索では補えず、チャートも無いため断定は避ける。",
+   "us_impact_level": "小",
+   "us_impact": "日本の恐怖指数の低下は米国のリスク選好の改善と整合的だが、米株への影響は限定的。",
+   "sources": [
+    {
+     "title": "日経平均 大引け（みんかぶ）",
+     "url": "https://s.minkabu.jp/news/4676460"
+    },
+    {
+     "title": "東京株式 終値（NHK）",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261201de84265"
+    }
+   ]
+  },
+  "usdjpy": {
+   "headline": "ドル円は160.86円と高止まり",
+   "analysis": "ドル円は160.86円（+0.02%）。50日線・200日線（159円前後）の上で、RSIは67と買われ過ぎに近い。米長期金利が5%台で高止まりしていることが支えとみられる。160円台では円買い介入や日銀の利上げ観測が意識されやすい。",
+   "us_impact_level": "中",
+   "us_impact": "円安が急に巻き戻ると、円キャリー取引の解消を通じて米ハイテク株に売りが出る可能性。今は高止まりで、直接の影響は中程度。",
+   "sources": [
+    {
+     "title": "Stock market news for Dec. 3, 2026 (CNBC)",
+     "url": "https://cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock (AP/BNN Bloomberg)",
+     "url": "https://www.bnnbloomberg.ca/markets/2026/12/03/world-stocks-are-mostly-higher-as-the-nvidia-inquiry-widens-in-the-us/"
+    }
+   ]
+  },
+  "dow": {
+   "headline": "ダウは7日続伸が止まり-0.20%",
+   "analysis": "NYダウは51,156.87ドル（-0.20%）で、連続上昇が7日で止まった。1週間は+3.41%、1ヶ月は-1.49%。50日線（51,503付近）の手前で、200日線の上にある。",
+   "us_impact_level": "中",
+   "us_impact": "ダウの小反落は、前日まで買われたディフェンシブの一服を映したとみられる。指数全体の方向感はまだ乏しい。",
+   "sources": [
+    {
+     "title": "Stock market news for Dec. 3, 2026 (CNBC)",
+     "url": "https://cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves (AP/PBS)",
+     "url": "https://www.pbs.org/newshour/economy/bitcoin-falls-sharply-while-u-s-stocks-swing-in-the-wake-of-nvidias-moves"
+    }
+   ]
+  },
+  "nasdaq": {
+   "headline": "ナスダックは+0.34%、エヌビディアの乱高下の中で小幅高",
+   "analysis": "ナスダックは24,773.02（+0.34%）。エヌビディアが公聴会を前に一時大きく下げたが、引けにかけて下げを縮めたと報じられた。1週間は+7.95%、1ヶ月は-1.88%で、50日線・200日線の下にある。",
+   "us_impact_level": "大",
+   "us_impact": "エヌビディアなど半導体の値動きが指数を左右する構図が続く。公聴会の中身次第で再び揺れる可能性。",
+   "sources": [
+    {
+     "title": "Stock market news for Dec. 3, 2026 (CNBC)",
+     "url": "https://cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves (AP/PBS)",
+     "url": "https://www.pbs.org/newshour/economy/bitcoin-falls-sharply-while-u-s-stocks-swing-in-the-wake-of-nvidias-moves"
+    }
+   ]
+  },
+  "sp500": {
+   "headline": "S&P500は+0.06%の7,405.98。200日線の上で踏みとどまる",
+   "analysis": "S&P500は7,405.98（+0.06%）。チャートでは11月の急落後に切り返し、200日線（7,365付近）の上に戻ったが、50日線（7,569付近）と一目均衡表の雲が上値の壁。1週間は+4.90%、1ヶ月は-1.95%。",
+   "us_impact_level": "大",
+   "us_impact": "指数は小動きでも、内訳は半導体の反発と金融・通信の下落に分かれた。雇用統計と来週のFOMCを前に方向感が出にくい。",
+   "sources": [
+    {
+     "title": "Stock market news for Dec. 3, 2026 (CNBC)",
+     "url": "https://cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves (AP/PBS)",
+     "url": "https://www.pbs.org/newshour/economy/bitcoin-falls-sharply-while-u-s-stocks-swing-in-the-wake-of-nvidias-moves"
+    }
+   ]
+  },
+  "btc": {
+   "headline": "ビットコインは-9.69%の53,160.64ドルで2年ぶり安値圏",
+   "analysis": "ビットコインは53,160.64ドル（-9.69%）で、安値は50,713ドルまで下げた。1ヶ月は-30.67%、年初来は-39.24%、RSIは18と極端な売られ過ぎ。報道ではAI関連の警戒やリスク資産全体の弱さが背景として挙がるが、当日の個別の引き金は確認できていない。",
+   "us_impact_level": "中",
+   "us_impact": "暗号資産の急落はリスク回避の表れで、暗号資産関連株や高バリュエーションのハイテクの重しになりうる。米株全体への影響は中程度で、指数は小幅高にとどまった。",
+   "sources": [
+    {
+     "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock (AP/BNN Bloomberg)",
+     "url": "https://www.bnnbloomberg.ca/markets/2026/12/03/world-stocks-are-mostly-higher-as-the-nvidia-inquiry-widens-in-the-us/"
+    },
+    {
+     "title": "Bitcoin falls to two-year low as AI valuation fears spill into crypto (Crypto Briefing)",
+     "url": "https://cryptobriefing.com/bitcoin-falls-two-year-low-ai-fears/"
+    }
+   ]
+  },
+  "wti": {
+   "headline": "WTIは-3.17%の84.23ドル、1ヶ月で下落基調",
+   "analysis": "WTIは84.23ドル（-3.17%）。1ヶ月は-12.53%で50日線（91ドル付近）を下回る一方、年初来は+46.72%と高い。原油安が長期金利の上昇を一時的に和らげたと報じられている。",
+   "us_impact_level": "中",
+   "us_impact": "原油安はインフレ懸念を和らげ、金利低下を通じて株に追い風。一方エネルギー株（XLE -1.29%）には逆風。",
+   "sources": [
+    {
+     "title": "Stock market news for Dec. 3, 2026 (CNBC)",
+     "url": "https://cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves (AP/PBS)",
+     "url": "https://www.pbs.org/newshour/economy/bitcoin-falls-sharply-while-u-s-stocks-swing-in-the-wake-of-nvidias-moves"
+    }
+   ]
+  },
+  "gold": {
+   "headline": "金は+2.11%の3,737.65ドル、年初来は-13.45%",
+   "analysis": "金は3,737.65ドル（+2.11%）。1週間は+4.81%と戻したが、50日線・200日線（4,367ドル付近）を下回り、年初来は-13.45%。リスク回避の買いが入った可能性があるが、トレンドは下向き。",
+   "us_impact_level": "小",
+   "us_impact": "金の上昇は安全資産需要の表れとみられるが、米株への影響は限定的。",
+   "sources": [
+    {
+     "title": "Stock market news for Dec. 3, 2026 (CNBC)",
+     "url": "https://cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves (AP/PBS)",
+     "url": "https://www.pbs.org/newshour/economy/bitcoin-falls-sharply-while-u-s-stocks-swing-in-the-wake-of-nvidias-moves"
+    }
+   ]
+  },
+  "platinum": {
+   "headline": "プラチナは+2.21%の1,363.7ドル",
+   "analysis": "プラチナは1,363.7ドル（+2.21%）。1ヶ月は-5.63%、年初来は-34.85%と弱く、50日線・200日線を大きく下回る。金につられた戻りとみられ、反転とは言えない。",
+   "us_impact_level": "なし",
+   "us_impact": "貴金属の動きで、米国株への影響は限定的。素材株の一部に連動する程度。",
+   "sources": [
+    {
+     "title": "Stock market news for Dec. 3, 2026 (CNBC)",
+     "url": "https://cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves (AP/PBS)",
+     "url": "https://www.pbs.org/newshour/economy/bitcoin-falls-sharply-while-u-s-stocks-swing-in-the-wake-of-nvidias-moves"
+    }
+   ]
+  },
+  "jgb10y": {
+   "headline": "日本の10年債利回りは2.735%、+1.6bp",
+   "analysis": "日本の10年債利回りは2.735%で、前日比+1.6bp。年初来の上昇率は大きく、利回りは52週高値（3.135%）の下にある。日銀の追加利上げ観測が下支えとみられる。",
+   "us_impact_level": "中",
+   "us_impact": "日本の金利上昇が続くと円高・円キャリー解消の連想が働き、米ハイテクの重しになりうる。今は小幅で影響は中程度。",
+   "sources": [
+    {
+     "title": "日経平均 大引け（みんかぶ）",
+     "url": "https://s.minkabu.jp/news/4676460"
+    },
+    {
+     "title": "Stock market news for Dec. 3, 2026 (CNBC)",
+     "url": "https://cnbc.com/2026/12/02/stock-market-today-live-updates.html"
+    }
+   ]
+  },
+  "ust10y": {
+   "headline": "米10年債利回りは5.093%、+2.5bp。5%台で高止まり",
+   "analysis": "米10年債利回りは5.093%（+2.5bp）で、52週高値（5.365%）に近い高水準。報道では、原油安で朝は5.01%近辺まで下げたが、強めの米経済指標で上昇に転じた。FOMCで利上げが見込まれるとの観測が背景にある。",
+   "us_impact_level": "大",
+   "us_impact": "5%台の長期金利はグロース株・半導体株の評価の重しで、米株の最大の逆風。雇用統計が強ければ再上昇しやすい。",
+   "sources": [
+    {
+     "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock (AP/BNN Bloomberg)",
+     "url": "https://www.bnnbloomberg.ca/markets/2026/12/03/world-stocks-are-mostly-higher-as-the-nvidia-inquiry-widens-in-the-us/"
+    },
+    {
+     "title": "Odds of a December Rate Hike Jump to 77% After a Blowout Jobs Report (24/7 Wall St.)",
+     "url": "https://247wallst.com/investing/2026/11/07/odds-of-a-december-rate-hike-jump-to-77-after-a-blowout-jobs-report/"
+    }
+   ]
+  }
+ },
+ "sectors": {
+  "headline": "半導体・IT・素材が主導、通信・金融・エネルギーは下落",
+  "analysis": "上位は半導体（SMH +3.02%）、情報技術（+1.84%）、素材（+1.24%）、資本財（+0.83%）。下位はコミュニケーション（-1.75%）、エネルギー（-1.29%）、金融（-1.07%）、ヘルスケア（-0.72%）。半導体は前日のエヌビディア安からの買い戻しが中心とみられる。エネルギーは原油安（WTI -3.17%）が重しとなった。通信と金融の下落理由は検索では特定できなかった。",
+  "rotation": "前日のディフェンシブ中心から、半導体・IT・景気敏感の一部へ資金が戻った。1週間ではSMH +16.51%、IT +10.76%、資本財 +8.75%と景気敏感・グロース優位だが、1ヶ月ではSMH -9.89%、IT -4.63%と下げており、1ヶ月ではコミュニケーション（+8.10%）やディフェンシブが強い。流れが完全に変わったとは言えず、戻り局面の可能性が高い。",
+  "outlook": "雇用統計と来週のFOMCを前に、金利に敏感な半導体・ITの値動きが大きくなりやすい。エヌビディアの公聴会の内容もSMHを左右する。金融は利上げ観測の中で下落しており、金利の動きとの関係を確認したい。",
+  "sources": [
+   {
+    "title": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves (AP/PBS)",
+    "url": "https://www.pbs.org/newshour/economy/bitcoin-falls-sharply-while-u-s-stocks-swing-in-the-wake-of-nvidias-moves"
+   },
+   {
+    "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock (AP/BNN Bloomberg)",
+    "url": "https://www.bnnbloomberg.ca/markets/2026/12/03/world-stocks-are-mostly-higher-as-the-nvidia-inquiry-widens-in-the-us/"
+   }
+  ]
+ },
+ "top_news": {
+  "headline": "エヌビディアを巡る議会の調査と、利上げ観測の金利高が相場の焦点",
+  "items": [
+   {
+    "title": "エヌビディアCEOの議会対応が拡大",
+    "type": "政策・規制",
+    "tickers": [
+     "NVDA",
+     "SMH"
+    ],
+    "what": "ファン氏は今週、下院の非公開聴取を受け、12/3（木）には上院銀行委員会の公開公聴会に出る予定と報じられた。中国向け半導体の輸出管理や不正流通の疑いが調査の対象とされる。株価は朝に大きく下げたが、引けにかけて下げを縮めた。",
+    "why": "時価総額が大きく、指数と半導体株全体への寄与が大きい。輸出規制の強化やライセンスの見直しにつながれば、AI関連の同業にも波及する。",
+    "watch": "公聴会の発言内容と、12/10頃のラトニック商務長官の上院証言（前日の分析時点の予定）。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves (AP/PBS)",
+      "url": "https://www.pbs.org/newshour/economy/bitcoin-falls-sharply-while-u-s-stocks-swing-in-the-wake-of-nvidias-moves"
+     },
+     {
+      "title": "Jensen Huang faces Congress for the first time since his return to Nvidia (TNW)",
+      "url": "https://thenextweb.com/news/jensen-huang-congress-closed-door-interview-trump-nvidia-ties"
+     },
+     {
+      "title": "Fortune: Jensen Huang Congress hearings",
+      "url": "https://fortune.com/2026/12/01/jensen-huang-congress-hearings-lawmakers-questions/"
+     }
+    ]
+   },
+   {
+    "title": "利上げ観測と5%台の米長期金利",
+    "type": "政策・規制",
+    "tickers": [
+     "SPY",
+     "QQQ"
+    ],
+    "what": "米10年債利回りは朝に5.01%付近まで下げた後、強めの経済指標で上昇に転じたと報じられた。12/8〜9のFOMCで利上げが見込まれている。",
+    "why": "長期金利が高いほどグロース株・半導体の評価が重くなる。原油安は金利の上昇を和らげる要因。",
+    "watch": "12/4（金）22:30の雇用統計と、FOMCの声明・見通し。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock (AP/BNN Bloomberg)",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/03/world-stocks-are-mostly-higher-as-the-nvidia-inquiry-widens-in-the-us/"
+     },
+     {
+      "title": "Odds of a December Rate Hike Jump to 77% After a Blowout Jobs Report (24/7 Wall St.)",
+      "url": "https://247wallst.com/investing/2026/11/07/odds-of-a-december-rate-hike-jump-to-77-after-a-blowout-jobs-report/"
+     }
+    ]
+   },
+   {
+    "title": "ビットコインが2年ぶり安値、AI警戒がリスク資産に波及",
+    "type": "業界",
+    "tickers": [
+     "BTC",
+     "COIN"
+    ],
+    "what": "ビットコインは2年ぶりの安値まで下落したと報じられた。報道ではAI関連の評価への警戒や、米政府のAI関連のサイバー脅威への警告が背景として挙げられている。",
+    "why": "暗号資産とAI・ハイテクは同じ『リスク資産』として連動しやすく、下落が続けば暗号資産関連株やハイテクの投資家心理を冷やす。",
+    "watch": "ビットコインの下落が株に波及するかどうか。ハイテクと暗号資産の連動の強まり。",
+    "impact_level": "中",
+    "sources": [
+     {
+      "title": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia's stock (AP/BNN Bloomberg)",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/03/world-stocks-are-mostly-higher-as-the-nvidia-inquiry-widens-in-the-us/"
+     },
+     {
+      "title": "Bitcoin falls to two-year low as AI valuation fears spill into crypto (Crypto Briefing)",
+      "url": "https://cryptobriefing.com/bitcoin-falls-two-year-low-ai-fears/"
+     }
+    ]
+   }
+  ]
+ },
+ "external_facts": [
+  {
+   "label": "12月FOMC開催日",
+   "value": "12/8〜9",
+   "sources": [
+    "https://247wallst.com/investing/2026/11/07/odds-of-a-december-rate-hike-jump-to-77-after-a-blowout-jobs-report/",
+    "https://www.axios.com/2026/11/30/november-jobs-economic-data-preview"
+   ]
+  },
+  {
+   "label": "11月雇用統計の発表日",
+   "value": "12/4",
+   "sources": [
+    "https://247wallst.com/investing/2026/11/07/odds-of-a-december-rate-hike-jump-to-77-after-a-blowout-jobs-report/",
+    "https://www.axios.com/2026/11/30/november-jobs-economic-data-preview"
+   ]
+  }
+ ]
+}

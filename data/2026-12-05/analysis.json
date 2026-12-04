@@ -1,0 +1,400 @@
+{
+ "report_date": "2026-12-05",
+ "us_session_covered": "2026-12-04（金）",
+ "summary": {
+  "headline": "AI関連株が急落し米株安。弱い雇用統計も重なり、半導体-6%",
+  "recent_moves": [
+   "米国株は12/4（金）に全面安。S&P500は-1.47%、ナスダックは-2.37%、ダウは-0.77%となった。",
+   "報道では、弱い11月雇用統計とOpenAIの収益を巡る報道が重なり、AI関連株の売りが強まった。半導体（SMH）は-6.05%、情報技術（XLK）は-3.79%。",
+   "一方でヘルスケア（XLV +1.56%）、不動産（XLRE +1.07%）、生活必需品（XLP +1.00%）が上昇し、ディフェンシブに資金が向かった。",
+   "米10年債利回りは5.016%（-7.7bp）に低下。金は+1.35%、ビットコインは-8.43%の48,434.12ドルと大きく崩れた。",
+   "日経平均は12/4に-2.70%の59,944.73円。日経VIは26.98へ急上昇した。"
+  ],
+  "outlook": [
+   "来週のFOMCで利上げが見込まれているとの報道があり、雇用が弱くても決定を止めるとは限らないとの見方がある。結果と見通しが最大の焦点。",
+   "半導体・AI関連が続落するか反発するか。S&P500の200日線（7,367.26）を回復できるかが、センチメントの目安になりやすい。",
+   "ビットコインのRSIが14.4と極端に低く、反発もあり得る一方、下げが続けば暗号資産関連株や投資家心理の重しになる可能性がある。",
+   "週明けの日本株は、米ハイテク安を受けて波乱含み。ドル円160円台の水準と介入警戒にも注意。"
+  ],
+  "watch_points": [
+   "S&P500の200日線 7,367.26",
+   "ナスダックの200日線 25,221.81",
+   "米10年債利回り 5%台の定着"
+  ],
+  "events": [
+   {
+    "time_jst": "来週",
+    "event": "FOMC（利上げの有無と見通し）",
+    "importance": "高"
+   },
+   {
+    "time_jst": "来週",
+    "event": "11月CPI（消費者物価）",
+    "importance": "高"
+   },
+   {
+    "time_jst": "12/7（月）",
+    "event": "週明けの日本株・AI関連株の反応",
+    "importance": "中"
+   }
+  ],
+  "overview_message": "弱い雇用統計とAI関連株安で米株が下落し、ディフェンシブとの明暗が分かれた。"
+ },
+ "instruments": {
+  "nikkei225": {
+   "headline": "AI・半導体株安を受けて大幅安。1年のレンジ下方へ",
+   "analysis": "日経平均は59,944.73円（-2.70%）。50日線（63,139.82円）と200日線（62,521.56円）をともに下回り、チャート上は10月高値圏からの調整が続く。直近1ヶ月は-4.81%。",
+   "us_impact_level": "中",
+   "us_impact": "日本株は米ハイテク株の下落に連動した面が強く、米国株への逆影響は限定的。ただ半導体関連の売りが続けば、米半導体の重しとして意識されやすい。",
+   "sources": [
+    {
+     "title": "Wall Street opens lower after weak November payrolls",
+     "url": "https://ucapital.com/en/news/markets/wall-street-opens-lower-weak-november-payrolls-ai-worries-6b12d252c884248cf7d02130"
+    },
+    {
+     "title": "Nasdaq Falls 2.2% as Weak Jobs Report and OpenAI Revenue Miss Trigger AI Sell-Off",
+     "url": "https://tldrdailynews.com/news/top-news/markets/nasdaq-falls-22percent-as-weak-jobs-report-and-openai-revenue-miss-trigger-ai-sell-off-u5x27ymwxy"
+    }
+   ]
+  },
+  "jpx400": {
+   "headline": "日経平均より下げは小さい",
+   "analysis": "JPX日経400は35,724.98円（-1.50%）。50日線を下回ったが、1ヶ月騰落率は-0.03%とほぼ横ばいで、ハイテク偏重の指数より底堅い。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。ハイテク比率の低い日本株の底堅さは、世界的にAI関連から資金が移っている構図と整合的。",
+   "sources": [
+    {
+     "title": "Wall Street opens lower after weak November payrolls",
+     "url": "https://ucapital.com/en/news/markets/wall-street-opens-lower-weak-november-payrolls-ai-worries-6b12d252c884248cf7d02130"
+    },
+    {
+     "title": "Nasdaq Falls 2.2% as Weak Jobs Report and OpenAI Revenue Miss Trigger AI Sell-Off",
+     "url": "https://tldrdailynews.com/news/top-news/markets/nasdaq-falls-22percent-as-weak-jobs-report-and-openai-revenue-miss-trigger-ai-sell-off-u5x27ymwxy"
+    }
+   ]
+  },
+  "growth250": {
+   "headline": "新興株は-2.76%と下げが大きい",
+   "analysis": "グロース250は696.08（-2.76%）。1ヶ月は-9.91%で、50日線（748.63）・200日線（751.50）を割り込んでいる。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。リスク選好の後退を映す参考指標にとどまる。",
+   "sources": [
+    {
+     "title": "Wall Street opens lower after weak November payrolls",
+     "url": "https://ucapital.com/en/news/markets/wall-street-opens-lower-weak-november-payrolls-ai-worries-6b12d252c884248cf7d02130"
+    },
+    {
+     "title": "Nasdaq Falls 2.2% as Weak Jobs Report and OpenAI Revenue Miss Trigger AI Sell-Off",
+     "url": "https://tldrdailynews.com/news/top-news/markets/nasdaq-falls-22percent-as-weak-jobs-report-and-openai-revenue-miss-trigger-ai-sell-off-u5x27ymwxy"
+    }
+   ]
+  },
+  "nk_futures": {
+   "headline": "日経先物は60,150円で小幅安",
+   "analysis": "日経平均先物は60,150円（-0.17%）。現物が大きく下げた後の水準で、50日線（63,185.8円）を下回っている。",
+   "us_impact_level": "小",
+   "us_impact": "先物自体の米国株への影響は限定的。週明けの日本市場が米株安をどこまで織り込むかの目安として見られやすい。",
+   "sources": [
+    {
+     "title": "Wall Street opens lower after weak November payrolls",
+     "url": "https://ucapital.com/en/news/markets/wall-street-opens-lower-weak-november-payrolls-ai-worries-6b12d252c884248cf7d02130"
+    },
+    {
+     "title": "Nasdaq Falls 2.2% as Weak Jobs Report and OpenAI Revenue Miss Trigger AI Sell-Off",
+     "url": "https://tldrdailynews.com/news/top-news/markets/nasdaq-falls-22percent-as-weak-jobs-report-and-openai-revenue-miss-trigger-ai-sell-off-u5x27ymwxy"
+    }
+   ]
+  },
+  "nikkei_vi": {
+   "headline": "日経VIが26.98に急上昇し警戒感が高まる",
+   "analysis": "日経VIは26.98（+4.91、+22.25%）と跳ね上がった。株価の急落で先行きの変動を警戒する動きが強まった。水準の評価は市場データのみで、外部の裏付けは取れていない。",
+   "us_impact_level": "小",
+   "us_impact": "日本の恐怖指数は米国株への直接の影響は小さいが、世界的なリスク回避が強まっていることを示す。",
+   "sources": [
+    {
+     "title": "Wall Street opens lower after weak November payrolls",
+     "url": "https://ucapital.com/en/news/markets/wall-street-opens-lower-weak-november-payrolls-ai-worries-6b12d252c884248cf7d02130"
+    },
+    {
+     "title": "Nasdaq Falls 2.2% as Weak Jobs Report and OpenAI Revenue Miss Trigger AI Sell-Off",
+     "url": "https://tldrdailynews.com/news/top-news/markets/nasdaq-falls-22percent-as-weak-jobs-report-and-openai-revenue-miss-trigger-ai-sell-off-u5x27ymwxy"
+    }
+   ]
+  },
+  "usdjpy": {
+   "headline": "ドル円は160円台でやや円高",
+   "analysis": "ドル円は160.694円（-0.10%）。1週間は+0.93%、1ヶ月は+1.27%と円安基調が続き、水準は50日線（158.57円）より上。",
+   "us_impact_level": "中",
+   "us_impact": "160円台の円安は日本当局の介入警戒を呼びやすく、急な円高が起きれば円キャリー巻き戻しとして米株の変動要因になりうる。",
+   "sources": [
+    {
+     "title": "Wall Street opens lower after weak November payrolls",
+     "url": "https://ucapital.com/en/news/markets/wall-street-opens-lower-weak-november-payrolls-ai-worries-6b12d252c884248cf7d02130"
+    },
+    {
+     "title": "Nasdaq Falls 2.2% as Weak Jobs Report and OpenAI Revenue Miss Trigger AI Sell-Off",
+     "url": "https://tldrdailynews.com/news/top-news/markets/nasdaq-falls-22percent-as-weak-jobs-report-and-openai-revenue-miss-trigger-ai-sell-off-u5x27ymwxy"
+    }
+   ]
+  },
+  "dow": {
+   "headline": "ダウは-0.77%と、ナスダックより下げは小さい",
+   "analysis": "ダウは50,760.79ドル（-0.77%）。200日線（50,812.11ドル）付近で、50日線（51,491.60ドル）は下回る。ハイテク比率が低く下げ幅は限られた。",
+   "us_impact_level": "大",
+   "us_impact": "指数の下げが小さいのは、ヘルスケアや生活必需品などディフェンシブが買われたため。ハイテク一極の売りという構図が読み取れる。",
+   "sources": [
+    {
+     "title": "Wall Street falls as AI stocks slide and U.S. hiring weakens",
+     "url": "https://thebusinessjournal.com/wall-street-ai-stocks-slide-weak-us-jobs-report/"
+    },
+    {
+     "title": "MARKETS LIVE: Wall Street tumbles as AI sell-off and weak jobs data rattle investors",
+     "url": "https://www.proactiveinvestors.com/companies/news/1102960/markets-live-wall-street-technology-stocks-tumble-as-nvidia-filing-delay-and-openai-revenue-miss-rattle-investors-1102960.html"
+    }
+   ]
+  },
+  "nasdaq": {
+   "headline": "ナスダックは-2.37%。200日線を割り込んで反発が失速",
+   "analysis": "ナスダック総合は24,186.78（-2.37%）。チャートでは直近の反発の戻りが売られ、200日線（25,221.81）を下回って推移。1ヶ月は-5.71%。報道ではAI関連株の売りと弱い雇用統計が重なったとされる。",
+   "us_impact_level": "大",
+   "us_impact": "AI・半導体の下げが最大の逆風。来週のFOMCを前に、ハイテクの下値模索が続くかが焦点になりやすい。",
+   "sources": [
+    {
+     "title": "Wall Street opens lower after weak November payrolls",
+     "url": "https://ucapital.com/en/news/markets/wall-street-opens-lower-weak-november-payrolls-ai-worries-6b12d252c884248cf7d02130"
+    },
+    {
+     "title": "Nasdaq Falls 2.2% as Weak Jobs Report and OpenAI Revenue Miss Trigger AI Sell-Off",
+     "url": "https://tldrdailynews.com/news/top-news/markets/nasdaq-falls-22percent-as-weak-jobs-report-and-openai-revenue-miss-trigger-ai-sell-off-u5x27ymwxy"
+    },
+    {
+     "title": "Wall Street falls as AI stocks slide and U.S. hiring weakens",
+     "url": "https://thebusinessjournal.com/wall-street-ai-stocks-slide-weak-us-jobs-report/"
+    },
+    {
+     "title": "MARKETS LIVE: Wall Street tumbles as AI sell-off and weak jobs data rattle investors",
+     "url": "https://www.proactiveinvestors.com/companies/news/1102960/markets-live-wall-street-technology-stocks-tumble-as-nvidia-filing-delay-and-openai-revenue-miss-rattle-investors-1102960.html"
+    }
+   ]
+  },
+  "sp500": {
+   "headline": "S&P500は-1.47%の7,297.07",
+   "analysis": "S&P500は7,297.07（-1.47%）。200日線（7,367.26）を割り、50日線（7,560.99）も下回る。1ヶ月は-4.44%。",
+   "us_impact_level": "大",
+   "us_impact": "情報技術と半導体が指数を押し下げた一方、ヘルスケアなどが支え、下げは限定された。200日線の回復が当面の焦点になりやすい。",
+   "sources": [
+    {
+     "title": "Wall Street opens lower after weak November payrolls",
+     "url": "https://ucapital.com/en/news/markets/wall-street-opens-lower-weak-november-payrolls-ai-worries-6b12d252c884248cf7d02130"
+    },
+    {
+     "title": "Nasdaq Falls 2.2% as Weak Jobs Report and OpenAI Revenue Miss Trigger AI Sell-Off",
+     "url": "https://tldrdailynews.com/news/top-news/markets/nasdaq-falls-22percent-as-weak-jobs-report-and-openai-revenue-miss-trigger-ai-sell-off-u5x27ymwxy"
+    },
+    {
+     "title": "Wall Street falls as AI stocks slide and U.S. hiring weakens",
+     "url": "https://thebusinessjournal.com/wall-street-ai-stocks-slide-weak-us-jobs-report/"
+    },
+    {
+     "title": "MARKETS LIVE: Wall Street tumbles as AI sell-off and weak jobs data rattle investors",
+     "url": "https://www.proactiveinvestors.com/companies/news/1102960/markets-live-wall-street-technology-stocks-tumble-as-nvidia-filing-delay-and-openai-revenue-miss-rattle-investors-1102960.html"
+    }
+   ]
+  },
+  "btc": {
+   "headline": "ビットコインは48,434ドルへ急落、RSIは過熱売られすぎの水準",
+   "analysis": "ビットコインは48,434.12ドル（-8.43%）。1週間は-19.91%、年初来は-44.64%、RSIは14.4と極端に低い。50日線（70,663ドル）から大きく下に離れている。",
+   "us_impact_level": "中",
+   "us_impact": "暗号資産の急落はリスク資産全般の投資家心理悪化を映す。暗号資産関連株への波及が意識されやすい。",
+   "sources": [
+    {
+     "title": "Is Bitcoin Heading for $50,000? (Motley Fool, 2026-11-23)",
+     "url": "https://www.fool.com/investing/2026/11/23/is-bitcoin-heading-for-50-000/"
+    },
+    {
+     "title": "Could BTC Fall Below $50K Before the End of 2026?",
+     "url": "https://coinpaper.com/39667/bitcoin-price-prediction-could-btc-fall-below-50-k-before-the-end-of-2026"
+    }
+   ]
+  },
+  "wti": {
+   "headline": "原油は83.12ドルで小幅安",
+   "analysis": "WTIは83.12ドル（-1.47%）。1ヶ月は-14.14%と下落が続くが、年初来は+44.78%と高水準。50日線（91.14ドル）を下回る。",
+   "us_impact_level": "中",
+   "us_impact": "原油安は金利・インフレ懸念をやわらげる一方、エネルギー株には逆風。中東情勢の材料があるため振れやすい。",
+   "sources": [
+    {
+     "title": "Stock market news Dec 1 2026 (search summary: Hormuz shipping attacks)",
+     "url": "https://finviz.com/news/428862/tech-rally-drives-dow-to-6th-straight-win"
+    },
+    {
+     "title": "Markets wrap: stocks and Treasuries decline as Brent tops $102",
+     "url": "https://www.swissinfo.ch/eng/stocks-and-treasuries-decline-as-brent-tops-$102:-markets-wrap/92183542"
+    }
+   ]
+  },
+  "gold": {
+   "headline": "金は3,784.17ドルで1週間+6.11%と反発",
+   "analysis": "金は3,784.17ドル（+1.35%）。50日線（3,969.92ドル）、200日線（4,361.06ドル）をともに下回るが、1週間は+6.11%と戻している。年初来は-12.37%。",
+   "us_impact_level": "中",
+   "us_impact": "株安局面で金が買われ、安全資産への資金の動きがうかがえる。ただ中期の流れはまだ弱い。",
+   "sources": [
+    {
+     "title": "Wall Street opens lower after weak November payrolls",
+     "url": "https://ucapital.com/en/news/markets/wall-street-opens-lower-weak-november-payrolls-ai-worries-6b12d252c884248cf7d02130"
+    },
+    {
+     "title": "Nasdaq Falls 2.2% as Weak Jobs Report and OpenAI Revenue Miss Trigger AI Sell-Off",
+     "url": "https://tldrdailynews.com/news/top-news/markets/nasdaq-falls-22percent-as-weak-jobs-report-and-openai-revenue-miss-trigger-ai-sell-off-u5x27ymwxy"
+    }
+   ]
+  },
+  "platinum": {
+   "headline": "プラチナも反発",
+   "analysis": "プラチナは1,379.5ドル（+1.23%）。1週間は+7.20%と戻したが、年初来は-34.10%で、200日線（1,783.48ドル）を大きく下回る。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。貴金属全般の戻りを示す動き。",
+   "sources": [
+    {
+     "title": "Wall Street opens lower after weak November payrolls",
+     "url": "https://ucapital.com/en/news/markets/wall-street-opens-lower-weak-november-payrolls-ai-worries-6b12d252c884248cf7d02130"
+    },
+    {
+     "title": "Nasdaq Falls 2.2% as Weak Jobs Report and OpenAI Revenue Miss Trigger AI Sell-Off",
+     "url": "https://tldrdailynews.com/news/top-news/markets/nasdaq-falls-22percent-as-weak-jobs-report-and-openai-revenue-miss-trigger-ai-sell-off-u5x27ymwxy"
+    }
+   ]
+  },
+  "jgb10y": {
+   "headline": "日本の10年債利回りは2.746%",
+   "analysis": "日本の10年債利回りは2.746%（+1.1bp）。1週間で上昇傾向が続き、年初来の上昇幅も大きい。",
+   "us_impact_level": "小",
+   "us_impact": "日本の金利上昇は円高要因となり得るが、今日の米国株への影響は限定的。日銀の政策への見方に注意。",
+   "sources": [
+    {
+     "title": "Wall Street opens lower after weak November payrolls",
+     "url": "https://ucapital.com/en/news/markets/wall-street-opens-lower-weak-november-payrolls-ai-worries-6b12d252c884248cf7d02130"
+    },
+    {
+     "title": "Nasdaq Falls 2.2% as Weak Jobs Report and OpenAI Revenue Miss Trigger AI Sell-Off",
+     "url": "https://tldrdailynews.com/news/top-news/markets/nasdaq-falls-22percent-as-weak-jobs-report-and-openai-revenue-miss-trigger-ai-sell-off-u5x27ymwxy"
+    }
+   ]
+  },
+  "ust10y": {
+   "headline": "米10年債利回りは5.016%に低下",
+   "analysis": "米10年債利回りは5.016%（-7.7bp）。弱い雇用統計で低下したが、水準は依然5%台で、ハイテクの割引率として重しになる。年初来は上昇している。",
+   "us_impact_level": "大",
+   "us_impact": "利回り低下はハイテクに本来追い風だが、利上げ観測が残るため株安を止めるには至らなかった。来週のFOMCが次の焦点。",
+   "sources": [
+    {
+     "title": "Wall Street opens lower after weak November payrolls",
+     "url": "https://ucapital.com/en/news/markets/wall-street-opens-lower-weak-november-payrolls-ai-worries-6b12d252c884248cf7d02130"
+    },
+    {
+     "title": "Nasdaq Falls 2.2% as Weak Jobs Report and OpenAI Revenue Miss Trigger AI Sell-Off",
+     "url": "https://tldrdailynews.com/news/top-news/markets/nasdaq-falls-22percent-as-weak-jobs-report-and-openai-revenue-miss-trigger-ai-sell-off-u5x27ymwxy"
+    }
+   ]
+  }
+ },
+ "sectors": {
+  "headline": "半導体・情報技術が急落し、ヘルスケアなどディフェンシブが上昇",
+  "analysis": "半導体（SMH -6.05%）と情報技術（XLK -3.79%）が最大の下げ。報道ではAI関連の収益懸念と弱い雇用統計が重なったとされ、半導体大手が大きく売られた。上位はヘルスケア（+1.56%）、不動産（+1.07%）、生活必需品（+1.00%）、素材（+0.75%）。エネルギーは+0.11%と横ばい。",
+  "rotation": "景気敏感よりディフェンシブ、グロースよりバリューへの回転が鮮明。1週間では情報技術は+1.10%を保っていたが1ヶ月は-9.01%、半導体は-13.77%と調整が深まっており、一時的でなく流れが変わりつつある可能性がある。生活必需品は1ヶ月+2.32%と堅調。",
+  "outlook": "来週のFOMCとCPIで金利見通しが動けば、長期金利に敏感な不動産・公益や、ハイテクの反応が試される。半導体が下げ止まるか、ディフェンシブへの資金流入が続くかが注目点。",
+  "sources": [
+   {
+    "title": "Wall Street falls as AI stocks slide and U.S. hiring weakens",
+    "url": "https://thebusinessjournal.com/wall-street-ai-stocks-slide-weak-us-jobs-report/"
+   },
+   {
+    "title": "MARKETS LIVE: Wall Street tumbles as AI sell-off and weak jobs data rattle investors",
+    "url": "https://www.proactiveinvestors.com/companies/news/1102960/markets-live-wall-street-technology-stocks-tumble-as-nvidia-filing-delay-and-openai-revenue-miss-rattle-investors-1102960.html"
+   },
+   {
+    "title": "Wall Street opens lower after weak November payrolls",
+    "url": "https://ucapital.com/en/news/markets/wall-street-opens-lower-weak-november-payrolls-ai-worries-6b12d252c884248cf7d02130"
+   },
+   {
+    "title": "Nasdaq Falls 2.2% as Weak Jobs Report and OpenAI Revenue Miss Trigger AI Sell-Off",
+    "url": "https://tldrdailynews.com/news/top-news/markets/nasdaq-falls-22percent-as-weak-jobs-report-and-openai-revenue-miss-trigger-ai-sell-off-u5x27ymwxy"
+   }
+  ]
+ },
+ "top_news": {
+  "headline": "AIの収益性への疑問が半導体とAI関連株の重しに",
+  "items": [
+   {
+    "title": "OpenAIの収益を巡る報道でAI株売り",
+    "type": "業界",
+    "tickers": [
+     "NVDA",
+     "AMD",
+     "AVGO"
+    ],
+    "what": "報道によると、OpenAIの年換算収益が社内目標を下回ったとされ、12/4にNvidia、Broadcom、AMDなどが大きく売られた。",
+    "why": "AI設備投資の採算への疑問が、半導体大手の業績見通しに直結する。指数への寄与が大きく、半導体ETF（SMH）は-6.05%となった。",
+    "watch": "OpenAIや大手クラウドの設備投資計画、次の半導体決算でAI需要が維持されるか。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "Wall Street falls as AI stocks slide and U.S. hiring weakens",
+      "url": "https://thebusinessjournal.com/wall-street-ai-stocks-slide-weak-us-jobs-report/"
+     },
+     {
+      "title": "MARKETS LIVE: Wall Street tumbles as AI sell-off and weak jobs data rattle investors",
+      "url": "https://www.proactiveinvestors.com/companies/news/1102960/markets-live-wall-street-technology-stocks-tumble-as-nvidia-filing-delay-and-openai-revenue-miss-rattle-investors-1102960.html"
+     },
+     {
+      "title": "Nasdaq Falls 2.2% as Weak Jobs Report and OpenAI Revenue Miss",
+      "url": "https://tldrdailynews.com/news/top-news/markets/nasdaq-falls-22percent-as-weak-jobs-report-and-openai-revenue-miss-trigger-ai-sell-off-u5x27ymwxy"
+     }
+    ]
+   },
+   {
+    "title": "弱い11月雇用統計とFRBの次の一手",
+    "type": "政策・規制",
+    "tickers": [],
+    "what": "報道では、11月の非農業部門雇用者数が市場予想に反して減少したとされる（詳細は下記の出典を参照）。",
+    "why": "景気減速懸念が高まる一方、物価高の中で来週のFOMCでの利上げ観測が残り、株には二重の逆風。長期金利は低下した。",
+    "watch": "来週のFOMCの声明と見通し、11月CPI。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "Wall Street opens lower after weak November payrolls",
+      "url": "https://ucapital.com/en/news/markets/wall-street-opens-lower-weak-november-payrolls-ai-worries-6b12d252c884248cf7d02130"
+     },
+     {
+      "title": "Nasdaq Falls 2.2% as Weak Jobs Report and OpenAI Revenue Miss Trigger AI Sell-Off",
+      "url": "https://tldrdailynews.com/news/top-news/markets/nasdaq-falls-22percent-as-weak-jobs-report-and-openai-revenue-miss-trigger-ai-sell-off-u5x27ymwxy"
+     }
+    ]
+   },
+   {
+    "title": "ビットコイン急落とリスク資産の弱さ",
+    "type": "業界",
+    "tickers": [
+     "COIN",
+     "MSTR"
+    ],
+    "what": "ビットコインは12/4に-8.43%の48,434.12ドルまで下げ、50日線から大きく離れた。",
+    "why": "暗号資産関連株への売りや投資家心理の悪化を通じ、グロース株全般の重しになり得る。",
+    "watch": "節目の5万ドル近辺を回復できるか、暗号資産関連株の動き。",
+    "impact_level": "中",
+    "sources": [
+     {
+      "title": "Is Bitcoin Heading for $50,000?",
+      "url": "https://www.fool.com/investing/2026/11/23/is-bitcoin-heading-for-50-000/"
+     },
+     {
+      "title": "Could BTC Fall Below $50K Before the End of 2026?",
+      "url": "https://coinpaper.com/39667/bitcoin-price-prediction-could-btc-fall-below-50-k-before-the-end-of-2026"
+     }
+    ]
+   }
+  ]
+ },
+ "external_facts": [],
+ "x_sentiment": ""
+}

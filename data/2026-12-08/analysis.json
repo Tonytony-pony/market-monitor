@@ -1,0 +1,387 @@
+{
+ "report_date": "2026-12-08",
+ "us_session_covered": "2026-12-07（月）",
+ "summary": {
+  "headline": "エヌビディア問題で半導体が急落、米株安と日経VI急騰",
+  "recent_moves": [
+   "米国株は半導体主導で下落し、S&P500は7,222.54で-1.02%、ナスダックは-1.49%、ダウは-0.67%。",
+   "エヌビディアは決算書類の提出遅延と内部統制の不備開示を受けて約7%下落し、半導体株全体が売られた。",
+   "テスラはスペースXとの統合協議打ち切りで大幅安。一方、メタなど一部の大型株は上昇した。",
+   "日本株は日経平均が-0.54%、日経VIは36.23と前日比+34.28%で警戒感が急拡大した。",
+   "ビットコインは週末の安値から戻り47,530.71ドル（+2.42%）。"
+  ],
+  "outlook": [
+   "今週のFRB会合で、利上げの有無と来年の金利見通しが焦点になる見込み。",
+   "エヌビディアは書類の提出期限の延長期間内（今週半ばとの報道）に10-Qを出せるかが注目点。",
+   "半導体の下げが続くか、メタなど一部の戻りがナスダックを支えるかを見極める局面。",
+   "米10年債利回りが5%台を保つ中、成長株のバリュエーション圧力が続く可能性。"
+  ],
+  "watch_points": [
+   "S&P500が200日線を回復できるか",
+   "日経VIの高止まりが続くか"
+  ],
+  "events": [
+   {
+    "time_jst": "12/9（水）〜12/10 早朝",
+    "event": "FOMC（会合は米時間火曜に開始、政策決定は水曜の見込み）",
+    "importance": "高"
+   },
+   {
+    "time_jst": "12/10（木）前後",
+    "event": "エヌビディアの10-Q提出期限（延長期間）",
+    "importance": "高"
+   },
+   {
+    "time_jst": "12/10（木）早朝",
+    "event": "アドビ・ブロードコム等の決算（報道ベース、日程は要確認）",
+    "importance": "中"
+   }
+  ],
+  "overview_message": "エヌビディア問題とFRB会合前の警戒で、米ハイテクが売られた一日だった。"
+ },
+ "instruments": {
+  "nikkei225": {
+   "headline": "日経平均は下落し、米ハイテク安への警戒が重しに",
+   "analysis": "終値は59,623円で-0.54%。チャートでは200日線付近までの戻りが上値で抑えられ、高値から下げたレンジの中にある。12月の米株安・半導体売りが日本のAI関連にも波及しやすい地合い。",
+   "us_impact_level": "小",
+   "us_impact": "日本株自体が米国株を動かす力は限定的で、米国株への影響は限定的。ただし半導体関連の売りが重なれば心理面で連動しやすい。",
+   "sources": [
+    {
+     "title": "Stock Market Today (Yahoo Finance, 12/7)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-133644209.html"
+    },
+    {
+     "title": "Nvidia acknowledges material weaknesses (Axios)",
+     "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+    }
+   ]
+  },
+  "jpx400": {
+   "headline": "JPX400も小幅安、大型株主導の調整",
+   "analysis": "終値は35,506円で-0.61%。日経平均とほぼ同じ下げ幅で、全面安ではなく調整の範囲。",
+   "us_impact_level": "なし",
+   "us_impact": "米国株への影響は限定的。内需・バリュー寄りの指数で、米国市場との連動は弱い。",
+   "sources": [
+    {
+     "title": "Stock Market Today (Yahoo Finance, 12/7)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-133644209.html"
+    },
+    {
+     "title": "Nvidia acknowledges material weaknesses (Axios)",
+     "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+    }
+   ]
+  },
+  "growth250": {
+   "headline": "グロース250は下げ幅が大きく、小型成長株が売られた",
+   "analysis": "終値は687.09で-1.29%。米ナスダック安とリスク回避の流れを受けた動きで、50日線・200日線を下回る位置にある。",
+   "us_impact_level": "なし",
+   "us_impact": "米国株への影響は限定的。日本の小型株で、米株への波及経路は乏しい。",
+   "sources": [
+    {
+     "title": "Stock Market Today (Yahoo Finance, 12/7)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-133644209.html"
+    },
+    {
+     "title": "Nvidia acknowledges material weaknesses (Axios)",
+     "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+    }
+   ]
+  },
+  "nk_futures": {
+   "headline": "日経先物は夜間も弱く、下値警戒が続く",
+   "analysis": "価格は59,060円で-0.84%。現物より下げが大きく、米ハイテク安を織り込む形。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的だが、翌日の日本の寄り付きの地合いを映す。",
+   "sources": [
+    {
+     "title": "Stock Market Today (Yahoo Finance, 12/7)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-133644209.html"
+    },
+    {
+     "title": "Nvidia acknowledges material weaknesses (Axios)",
+     "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+    }
+   ]
+  },
+  "nikkei_vi": {
+   "headline": "日経VIが急上昇し、警戒感が一気に強まった",
+   "analysis": "日経VIは36.23で、前日比+34.28%。株価の下落局面で急上昇する性質があり、水準の高さは短期的な不安の強さを示す（過去には20〜30台に戻る傾向との記述あり）。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。ただ日本の恐怖指数の上昇は世界的なリスク回避の目安にはなる。",
+   "sources": [
+    {
+     "title": "日経平均VIは大幅に上昇（みんかぶ）",
+     "url": "https://s.minkabu.jp/news/4669734"
+    },
+    {
+     "title": "Nvidia acknowledges material weaknesses (Axios)",
+     "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+    }
+   ]
+  },
+  "usdjpy": {
+   "headline": "ドル円は160円台でやや円高に振れた",
+   "analysis": "160.39円で-0.19%。160円台は円安水準で、日米金利差とFRB会合前のポジション調整が意識される。",
+   "us_impact_level": "小",
+   "us_impact": "為替の動き自体は小さく、米国株への影響は限定的。円高が急速に進めば日本株とハイテクの重しになる可能性。",
+   "sources": [
+    {
+     "title": "Stock Market Today (Yahoo Finance, 12/7)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-133644209.html"
+    },
+    {
+     "title": "Nvidia acknowledges material weaknesses (Axios)",
+     "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+    }
+   ]
+  },
+  "dow": {
+   "headline": "ダウは下落したが、ナスダックよりは底堅かった",
+   "analysis": "終値は50,420.61ドルで-0.67%。ハイテクより景気敏感・ディフェンシブに分散した構成で、下げは相対的に小さい。",
+   "us_impact_level": "大",
+   "us_impact": "指数としての米国株そのものの動き。エヌビディアの比重が小さいため、ナスダックより下げが浅い。",
+   "sources": [
+    {
+     "title": "Stock Market Today (Yahoo Finance, 12/7)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-133644209.html"
+    },
+    {
+     "title": "Nvidia misses 10-Q deadline (The National)",
+     "url": "https://www.thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec/"
+    }
+   ]
+  },
+  "nasdaq": {
+   "headline": "ナスダックはエヌビディアやテスラ売りで-1.49%",
+   "analysis": "終値は23,826.04で-1.49%。エヌビディアの決算書類遅延・内部統制の不備開示を受けた売りが続き、半導体株が主導した。チャート上は50日線・200日線を下回り、軟調な局面。",
+   "us_impact_level": "大",
+   "us_impact": "米国株の中心的な動き。半導体の下げが指数を押し下げ、メタなどは上昇して下げを和らげた。",
+   "sources": [
+    {
+     "title": "Stock Market Today (Yahoo Finance, 12/7)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-133644209.html"
+    },
+    {
+     "title": "Nasdaq 100 falls as Tesla sinks and Nvidia extends slide",
+     "url": "https://stockanalysis.com/news/nasdaq-100-falls-tesla-nvidia-ai-doubts/"
+    }
+   ]
+  },
+  "sp500": {
+   "headline": "S&P500は-1.02%、半導体主導で下落",
+   "analysis": "終値は7,222.54で-1.02%。チャートでは11月安値からの戻りが200日線付近で止まり、高値から下げた調整局面にある。",
+   "us_impact_level": "大",
+   "us_impact": "米国株全体の指標。エヌビディア問題とFRB会合前の警戒が重なった。",
+   "sources": [
+    {
+     "title": "Stock Market Today (Yahoo Finance, 12/7)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-133644209.html"
+    },
+    {
+     "title": "Nvidia delays 10-Q (StockAnalysis)",
+     "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+    }
+   ]
+  },
+  "btc": {
+   "headline": "ビットコインは反発したが、1ヶ月では大幅安のまま",
+   "analysis": "47,530.71ドルで+2.42%。週末にかけて約3年ぶりの安値圏まで下げた後の戻りで、1週間では-20.69%と下落が目立つ。",
+   "us_impact_level": "中",
+   "us_impact": "リスク資産全体の地合いを映す。暗号資産の下落が続けば、関連株や投資家心理の重しになる可能性。",
+   "sources": [
+    {
+     "title": "Stock Market Today (Yahoo Finance, 12/7)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-133644209.html"
+    },
+    {
+     "title": "Axios: Nvidia scandal",
+     "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+    }
+   ]
+  },
+  "wti": {
+   "headline": "原油は下落し、エネルギー株の重しに",
+   "analysis": "WTIは81.31ドルで-2.21%。景気減速観測とリスク回避が背景とみられる。チャート上は高値圏から調整中。",
+   "us_impact_level": "中",
+   "us_impact": "原油安はインフレ圧力の緩和材料になりうる一方、エネルギー株には逆風。",
+   "sources": [
+    {
+     "title": "Stock Market Today (Yahoo Finance, 12/7)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-133644209.html"
+    },
+    {
+     "title": "Nvidia acknowledges material weaknesses (Axios)",
+     "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+    }
+   ]
+  },
+  "gold": {
+   "headline": "金は小幅安で、高値圏から調整が続く",
+   "analysis": "3,778.14ドルで-0.45%。FRB会合を前に様子見の動き。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。リスク回避の度合いを測る材料。",
+   "sources": [
+    {
+     "title": "Stock Market Today (Yahoo Finance, 12/7)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-133644209.html"
+    },
+    {
+     "title": "Nvidia acknowledges material weaknesses (Axios)",
+     "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+    }
+   ]
+  },
+  "platinum": {
+   "headline": "プラチナはほぼ横ばい",
+   "analysis": "1,373ドルで-0.01%。ほぼ動かず、方向感に欠けた。",
+   "us_impact_level": "なし",
+   "us_impact": "米国株への影響は限定的。",
+   "sources": [
+    {
+     "title": "Stock Market Today (Yahoo Finance, 12/7)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-133644209.html"
+    },
+    {
+     "title": "Nvidia acknowledges material weaknesses (Axios)",
+     "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+    }
+   ]
+  },
+  "jgb10y": {
+   "headline": "日本の10年債利回りは小幅低下",
+   "analysis": "利回りは2.735%で-1.1bp。日銀の追加利上げ観測が下支えするものの、株安で小幅に低下。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。急上昇すれば円高経由でハイテクに響く可能性。",
+   "sources": [
+    {
+     "title": "Stock Market Today (Yahoo Finance, 12/7)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-133644209.html"
+    },
+    {
+     "title": "Nvidia acknowledges material weaknesses (Axios)",
+     "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+    }
+   ]
+  },
+  "ust10y": {
+   "headline": "米10年債利回りは5%台で小幅低下",
+   "analysis": "利回りは5.004%で-1.2bp。高水準を保ち、FRB会合を前に動意は限られた。5%台の利回りはバリュエーションの重しになりやすい。",
+   "us_impact_level": "大",
+   "us_impact": "高い長期金利は成長株の割引率を押し上げ、ハイテク株の重しになりやすい。",
+   "sources": [
+    {
+     "title": "Stock Market Today (Yahoo Finance, 12/7)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-133644209.html"
+    },
+    {
+     "title": "Nvidia acknowledges material weaknesses (Axios)",
+     "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+    }
+   ]
+  }
+ },
+ "sectors": {
+  "headline": "半導体と情報技術が主導して下落し、通信だけが逆行高",
+  "analysis": "半導体（SMH）が-3.96%、情報技術が-2.23%、資本財が-2.19%、一般消費財が-2.18%と下落した。エヌビディアの決算書類の遅延と内部統制不備、マイクロンなど半導体全般の売りが主因。通信は+1.74%と上昇し、メタなどの上昇が支えとなった。",
+  "rotation": "景気敏感・成長株が売られ、ヘルスケア（-0.02%）や生活必需品（-0.18%）などディフェンシブの下げは小さかった。1ヶ月では半導体が-10.58%と調整が続き、通信は+6.35%と資金の逃避先になっている。一時的ではなく流れとして守りに傾きつつある可能性。",
+  "outlook": "FRB会合と半導体大手の動向が焦点。金利が高止まりすれば成長株の重しが続く可能性がある一方、通信やディフェンシブへの資金流入が続くかも注目。",
+  "sources": [
+   {
+    "title": "Stock Market Today (Yahoo Finance, 12/7)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-133644209.html"
+   },
+   {
+    "title": "Nvidia acknowledges material weaknesses (Axios)",
+    "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+   }
+  ]
+ },
+ "top_news": {
+  "headline": "エヌビディアの内部統制問題とテスラのスペースX協議打ち切りが、米株の主役を揺らした",
+  "items": [
+   {
+    "title": "エヌビディアが10-Q遅延と内部統制不備を開示",
+    "type": "銘柄",
+    "tickers": [
+     "NVDA"
+    ],
+    "what": "エヌビディアは12/4に、四半期報告書（10-Q）の提出が遅れると通知し、財務報告に係る内部統制に重大な不備があると開示した。CEOと元幹部の関係をめぐる取締役会の調査が背景とされる。",
+    "why": "時価総額が大きく、S&P500の主要構成銘柄のため指数への寄与が大きい。半導体・AI関連全体に売りが波及した。",
+    "watch": "延長期間内（今週半ばとの報道）に10-Qを提出できるか、追加の情報が出るかを確認したい。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "Nvidia acknowledges material weaknesses (Axios)",
+      "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+     },
+     {
+      "title": "Nvidia misses 10-Q deadline (The National)",
+      "url": "https://www.thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec/"
+     }
+    ]
+   },
+   {
+    "title": "テスラとスペースXが統合協議を打ち切り",
+    "type": "銘柄",
+    "tickers": [
+     "TSLA"
+    ],
+    "what": "テスラは提出書類で、スペースXとの事業統合の協議を終了したと明らかにした。バリュエーションが争点だったと報じられている。",
+    "why": "時価総額の大きいテスラの下げは一般消費財セクターと指数を押し下げた。",
+    "watch": "今後の資金調達や戦略の変更、スペースX関連の続報に注意。",
+    "impact_level": "中",
+    "sources": [
+     {
+      "title": "Stock Market Today (Yahoo Finance, 12/7)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-133644209.html"
+     },
+     {
+      "title": "Nasdaq 100 falls as Tesla sinks and Nvidia extends slide",
+      "url": "https://stockanalysis.com/news/nasdaq-100-falls-tesla-nvidia-ai-doubts/"
+     }
+    ]
+   },
+   {
+    "title": "FRB会合を前に成長株の割引率への警戒",
+    "type": "政策・規制",
+    "tickers": [
+     "SPY"
+    ],
+    "what": "FRBは今週会合を開き、市場では利上げ観測があると報じられている。米10年債利回りは5%台を保つ。",
+    "why": "高い金利は成長株やハイテクの割引率を押し上げ、半導体売りの追い風になる。",
+    "watch": "声明と来年の金利見通し、パウエル議長（または議長）の発言のトーン。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "Stock Market Today (Yahoo Finance, 12/7)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-133644209.html"
+     },
+     {
+      "title": "Axios: Nvidia scandal",
+      "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+     }
+    ]
+   }
+  ]
+ },
+ "external_facts": [
+  {
+   "label": "エヌビディア 12/7 騰落率",
+   "value": "約-7%",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-133644209.html",
+    "https://stockanalysis.com/news/nasdaq-100-falls-tesla-nvidia-ai-doubts/"
+   ]
+  },
+  {
+   "label": "エヌビディア 12/4 騰落率",
+   "value": "約-8%",
+   "sources": [
+    "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q",
+    "https://www.thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec/"
+   ]
+  }
+ ],
+ "x_sentiment": "取得できなかったため省略。"
+}

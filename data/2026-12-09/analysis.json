@@ -1,0 +1,397 @@
+{
+ "report_date": "2026-12-09",
+ "us_session_covered": "2026-12-08（火）",
+ "summary": {
+  "headline": "FOMC初日にナスダックが反発、ソフトウェア買い・半導体売り",
+  "recent_moves": [
+   "米国株は3指数がそろって反発。ナスダックは+0.84%、S&P500は+0.48%、NYダウは+0.63%。FOMC初日で、ソフトウェアが買われ半導体が重しになった。",
+   "米10年債利回りは5.024%（+2.4bp）と5%台で高止まり。利上げは確実視されており、市場は声明と今後の見通しを待っている。",
+   "ビットコインは47,503ドルと1週間で-20.2%の急落後、下げ止まりの動き。AI・量子コンピューターによる暗号解読への警戒が売りの材料と報じられた。",
+   "日本株は日経平均が+0.65%の60,012.33円で反発したが、50日線・200日線の下。ドル円は160.77円で円安基調。"
+  ],
+  "outlook": [
+   "12/10（木）早朝のFOMC結果と発表後の会見が最大の焦点。利上げ自体は織り込み済みで、今後の姿勢が相場を左右しやすい。",
+   "米10年債利回りが5%を明確に上回って定着するかどうか。上回れば、ナスダックの戻りは重くなる可能性がある。",
+   "半導体からソフトウェアへのシフトが続くか。半導体は直近1週間で下落が大きく、反発の持続力が試される。",
+   "ビットコインの動向と暗号資産関連株への波及。量子・AI関連の悪材料が続くか、下げ止まるかを見る。"
+  ],
+  "watch_points": [
+   "S&P500の200日線（7,371）の回復の回復と、11月の安値圏の維持",
+   "ナスダックの200日線（25,234）付近の戻り売り",
+   "日経平均の50日線（62,921.87円）・200日線（62,549.66円）の回復"
+  ],
+  "events": [
+   {
+    "time_jst": "12/10（木）04:00",
+    "event": "FOMC政策金利の発表（利上げ予想）とその後の会見",
+    "importance": "高"
+   },
+   {
+    "time_jst": "今週",
+    "event": "主要企業の決算と半導体株の動向",
+    "importance": "中"
+   }
+  ],
+  "overview_message": "FOMCを控え、ナスダックが反発する一方で半導体株と暗号資産は不安定な展開。"
+ },
+ "instruments": {
+  "nikkei225": {
+   "headline": "60,012.33円で反発、高値圏からは調整が続く",
+   "analysis": "12/8の日経平均は+0.65%の上昇で引けた。ただし50日線(62,921.87円)と200日線(62,549.66円)をいずれも下回り、52週高値(72,831.73円)からは調整局面が続く。RSIは48で中立圏。",
+   "us_impact_level": "小",
+   "us_impact": "日本株の反発は前日の米国株安のあとの戻りとみられるが、米国株への波及は限定的。米国株への影響は限定的で、むしろ米国のFOMCと半導体株の動きが日本株の方向を決めやすい。",
+   "sources": [
+    {
+     "title": "Yahoo Finance 12/8 市況ライブ",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+    },
+    {
+     "title": "US Stocks Edge Higher Ahead of Fed Meeting",
+     "url": "https://www.iux24.com/news/us-stocks-edge-higher-as-tech-leads-recovery-ahead-of-federal-reserve-meeting-20261208/"
+    }
+   ]
+  },
+  "jpx400": {
+   "headline": "JPX日経400は-0.10%の小幅安",
+   "analysis": "終値35,469.63は200日線(35,463)のほぼ真上で、方向感に乏しいレンジ。1週間は+0.62%と底堅い。",
+   "us_impact_level": "なし",
+   "us_impact": "米国株への影響は限定的。国内の大型・高ROE株の指数で、米国株との連動は日経平均より弱い。",
+   "sources": [
+    {
+     "title": "Yahoo Finance 12/8 市況ライブ",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+    },
+    {
+     "title": "US Stocks Edge Higher Ahead of Fed Meeting",
+     "url": "https://www.iux24.com/news/us-stocks-edge-higher-as-tech-leads-recovery-ahead-of-federal-reserve-meeting-20261208/"
+    }
+   ]
+  },
+  "growth250": {
+   "headline": "グロース250は-0.36%、1ヶ月では-6.98%と弱い",
+   "analysis": "50日線・200日線の下で推移し、新興株の戻りは鈍い。金利高が成長株の重しになっている可能性がある。",
+   "us_impact_level": "なし",
+   "us_impact": "米国株への影響は限定的。国内新興株で、米国市場との直接的な関係は薄い。",
+   "sources": [
+    {
+     "title": "Yahoo Finance 12/8 市況ライブ",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+    },
+    {
+     "title": "US Stocks Edge Higher Ahead of Fed Meeting",
+     "url": "https://www.iux24.com/news/us-stocks-edge-higher-as-tech-leads-recovery-ahead-of-federal-reserve-meeting-20261208/"
+    }
+   ]
+  },
+  "nk_futures": {
+   "headline": "日経225先物は-0.55%の59,600円",
+   "analysis": "12/8の日中は反発した現物に対し、先物は夜間にかけて売られて59,600円。米FOMCを控えた様子見と半導体株の弱さが意識された可能性がある。",
+   "us_impact_level": "小",
+   "us_impact": "先物の弱さは米国のハイテク・半導体の不安を映す面があるが、米国株への影響は限定的。",
+   "sources": [
+    {
+     "title": "Yahoo Finance 12/8 市況ライブ",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+    },
+    {
+     "title": "Futures rebound as two-day Fed meeting begins",
+     "url": "https://seekingalpha.com/news/4680236-sp-500-dow-jones-nasdaq-stock-market"
+    }
+   ]
+  },
+  "nikkei_vi": {
+   "headline": "日経VIは34.99に低下したが、なお高水準",
+   "analysis": "12/8の日経VIは-3.42%で34.99。52週の安値18.77・高値66.65のなかでは中位で、市場の警戒感は残る。水準の評価は検索で補えていない。",
+   "us_impact_level": "小",
+   "us_impact": "日本の変動率指数で、米国株への直接の影響は小さい。米国のVIXも低下しており、リスク回避は一服した。",
+   "sources": [
+    {
+     "title": "Yahoo Finance 12/8 市況ライブ",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+    },
+    {
+     "title": "Futures rebound as two-day Fed meeting begins",
+     "url": "https://seekingalpha.com/news/4680236-sp-500-dow-jones-nasdaq-stock-market"
+    }
+   ]
+  },
+  "usdjpy": {
+   "headline": "ドル円は160.77円で上昇、160円台を維持",
+   "analysis": "+0.26%の上昇。米10年債利回りが5%台で高止まりするなか、日米金利差が意識されやすい。チャートでは200日線(159円)を上回り、52週高値(163.99円)に向けた戻りの途中。",
+   "us_impact_level": "小",
+   "us_impact": "円安は日本の輸出企業には追い風だが、米国株への影響は限定的。むしろ米国の利上げ観測がドル高を支える側面が大きい。",
+   "sources": [
+    {
+     "title": "US Stocks Edge Higher Ahead of Fed Meeting",
+     "url": "https://www.iux24.com/news/us-stocks-edge-higher-as-tech-leads-recovery-ahead-of-federal-reserve-meeting-20261208/"
+    },
+    {
+     "title": "Futures rebound as two-day Fed meeting begins",
+     "url": "https://seekingalpha.com/news/4680236-sp-500-dow-jones-nasdaq-stock-market"
+    }
+   ]
+  },
+  "dow": {
+   "headline": "NYダウは+0.63%で反発し50,738.80ドル",
+   "analysis": "FOMC初日に反発。1週間は-0.06%、1ヶ月は-0.67%とほぼ横ばいで、200日線(50,826)の手前。ハイテクより景気敏感株が相対的に堅い。",
+   "us_impact_level": "中",
+   "us_impact": "指数のけん引役は一部の大型株で、全面高ではなかった。FOMC結果で金利観測が動けば再び振れやすい。",
+   "sources": [
+    {
+     "title": "Yahoo Finance 12/8 市況ライブ",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+    },
+    {
+     "title": "US Stocks Edge Higher Ahead of Fed Meeting",
+     "url": "https://www.iux24.com/news/us-stocks-edge-higher-as-tech-leads-recovery-ahead-of-federal-reserve-meeting-20261208/"
+    }
+   ]
+  },
+  "nasdaq": {
+   "headline": "ナスダックは+0.84%で2営業日の下げに歯止め",
+   "analysis": "ソフトウェア株が反発を主導し、半導体株が重しになった。1週間は-2.20%、1ヶ月は-2.34%と調整が続き、チャートでは200日線(25,234)の下で戻りを試す形。",
+   "us_impact_level": "大",
+   "us_impact": "AIインフラ(半導体)からソフトウェアへの物色シフトが続くかが焦点。上値は200日線付近が重く、下は1年の安値圏が支えになる。",
+   "sources": [
+    {
+     "title": "Yahoo Finance 12/8 市況ライブ",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+    },
+    {
+     "title": "Nasdaq Rises as Chip Stocks Rebound and Fed Meeting Begins",
+     "url": "https://hdfcsky.com/news/nasdaq-composite-rises-0-37percent-to-23913-82-as-chip-stocks-rebound-and-fed-meeting-begins"
+    },
+    {
+     "title": "Nasdaq Rises After Two Days of AI-Driven Selling",
+     "url": "https://www.memesita.com/nasdaq-rises-0-8-after-two-days-of-ai-driven-selling-as-fed-decision-looms/"
+    }
+   ]
+  },
+  "sp500": {
+   "headline": "S&P500は+0.48%の7,257.08",
+   "analysis": "3日ぶりの反発とみられる。200日線(7,371)を下回る一方、11月の安値圏からは戻している。1週間-1.51%、1ヶ月-1.63%。",
+   "us_impact_level": "大",
+   "us_impact": "FOMCの利上げ観測を織り込みつつ、ソフトウェアなど大型株の戻りで持ち直した。結果とFRBの発信次第で方向が変わりやすい。",
+   "sources": [
+    {
+     "title": "Yahoo Finance 12/8 市況ライブ",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+    },
+    {
+     "title": "US Stocks Edge Higher Ahead of Fed Meeting",
+     "url": "https://www.iux24.com/news/us-stocks-edge-higher-as-tech-leads-recovery-ahead-of-federal-reserve-meeting-20261208/"
+    }
+   ]
+  },
+  "btc": {
+   "headline": "ビットコインは47,503ドルで下げ止まりの様子",
+   "analysis": "1週間-20.2%、1ヶ月-37.3%と急落後。AIによる暗号解読や量子コンピューターへの警戒、先物の強制清算が重なって売られたと報じられている。RSIは26で売られすぎ圏。",
+   "us_impact_level": "中",
+   "us_impact": "暗号資産関連株やリスク資産全体のセンチメントに影響する。ただ米国株全体への波及は限定的で、関連銘柄に集中しやすい。",
+   "sources": [
+    {
+     "title": "Bitcoin Rout Deepens as AI, Quantum Fears Shake Crypto",
+     "url": "https://news.bgov.com/crypto/bitcoin-rout-deepens-as-ai-quantum-fears-shake-crypto"
+    },
+    {
+     "title": "Bitcoin Tumbles on AI-Driven Encryption Fears",
+     "url": "https://news.bloombergtax.com/financial-accounting/bitcoin-tumbles-below-42-000-on-ai-driven-encryption-fears"
+    },
+    {
+     "title": "Bitcoin price drop December 2026 (Babypips)",
+     "url": "https://www.babypips.com/news/headline-bitcoin-price-drop-december-2026-quantum-encryption-liquidations"
+    }
+   ]
+  },
+  "wti": {
+   "headline": "WTIは82.23ドルで小反発",
+   "analysis": "+0.78%の上昇。ただ直近は4営業日続落したとの報道があり、1ヶ月では-9.84%と下落基調。供給の増加観測と中東の輸送リスクが綱引きになっている。",
+   "us_impact_level": "中",
+   "us_impact": "原油安は物価の安定には追い風だが、エネルギー株には逆風。利上げ局面ではインフレ指標との関係が注目される。",
+   "sources": [
+    {
+     "title": "Yahoo Finance 12/8 市況ライブ",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+    },
+    {
+     "title": "US Stocks Edge Higher Ahead of Fed Meeting",
+     "url": "https://www.iux24.com/news/us-stocks-edge-higher-as-tech-leads-recovery-ahead-of-federal-reserve-meeting-20261208/"
+    }
+   ]
+  },
+  "gold": {
+   "headline": "金は3,758.33ドルで-0.58%",
+   "analysis": "利上げ観測によるドル高・金利高が上値を抑えているとみられる。1週間は+3.61%だが、1ヶ月は-8.07%、年初来も-12.97%と弱い。",
+   "us_impact_level": "小",
+   "us_impact": "金の下落はインフレ・金融不安のヘッジ需要の後退を示す面があるが、米国株への影響は限定的。",
+   "sources": [
+    {
+     "title": "Futures rebound as two-day Fed meeting begins",
+     "url": "https://seekingalpha.com/news/4680236-sp-500-dow-jones-nasdaq-stock-market"
+    },
+    {
+     "title": "US Stocks Edge Higher Ahead of Fed Meeting",
+     "url": "https://www.iux24.com/news/us-stocks-edge-higher-as-tech-leads-recovery-ahead-of-federal-reserve-meeting-20261208/"
+    }
+   ]
+  },
+  "platinum": {
+   "headline": "プラチナは1,347.00ドルで-1.92%",
+   "analysis": "金に連れ安。年初来-35.65%で、52週安値圏に近い。工業需要の見通しの弱さが重しとみられる。",
+   "us_impact_level": "なし",
+   "us_impact": "米国株への影響は限定的。自動車触媒など一部業種の収益に関わる程度。",
+   "sources": [
+    {
+     "title": "Futures rebound as two-day Fed meeting begins",
+     "url": "https://seekingalpha.com/news/4680236-sp-500-dow-jones-nasdaq-stock-market"
+    },
+    {
+     "title": "US Stocks Edge Higher Ahead of Fed Meeting",
+     "url": "https://www.iux24.com/news/us-stocks-edge-higher-as-tech-leads-recovery-ahead-of-federal-reserve-meeting-20261208/"
+    }
+   ]
+  },
+  "jgb10y": {
+   "headline": "日本10年債利回りは2.686%に低下",
+   "analysis": "12/8は-4.8bpの低下。1週間では+1.4%の上昇と高めの水準にあり、日銀の追加利上げ観測が下支えしている可能性がある。",
+   "us_impact_level": "小",
+   "us_impact": "日本の金利低下はドル円の円高要因になりうるが、米国株への影響は限定的。",
+   "sources": [
+    {
+     "title": "US Stocks Edge Higher Ahead of Fed Meeting",
+     "url": "https://www.iux24.com/news/us-stocks-edge-higher-as-tech-leads-recovery-ahead-of-federal-reserve-meeting-20261208/"
+    },
+    {
+     "title": "Futures rebound as two-day Fed meeting begins",
+     "url": "https://seekingalpha.com/news/4680236-sp-500-dow-jones-nasdaq-stock-market"
+    }
+   ]
+  },
+  "ust10y": {
+   "headline": "米10年債利回りは5.024%、+2.4bpで5%台を維持",
+   "analysis": "5%という心理的な節目の上で推移しており、株式の評価の重しになっている。1ヶ月で+3.9%上昇。FOMCの利上げと将来の見通しが次の材料。",
+   "us_impact_level": "大",
+   "us_impact": "利回りが5%を超えて定着すれば、グロース株やハイテクの評価に逆風となる。FOMC後の水準が注目される。",
+   "sources": [
+    {
+     "title": "Yahoo Finance 12/8 市況ライブ",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+    },
+    {
+     "title": "US Stocks Edge Higher Ahead of Fed Meeting",
+     "url": "https://www.iux24.com/news/us-stocks-edge-higher-as-tech-leads-recovery-ahead-of-federal-reserve-meeting-20261208/"
+    },
+    {
+     "title": "KPMG: October 2026 FOMC meeting",
+     "url": "https://kpmg.com/us/en/articles/2026/october-2026-fomc-meeting.html"
+    }
+   ]
+  }
+ },
+ "sectors": {
+  "headline": "通信・情報技術が主導し、素材・公益・生活必需品が売られた",
+  "analysis": "上位は通信(+1.69%)と情報技術(+1.48%)で、ソフトウェア株の反発が主導した。半導体(SMH)は-0.10%と下がり、情報技術の中でも内部で明暗が分かれた。下位は素材(-1.14%)、公益(-1.00%)、生活必需品(-0.51%)で、金利5%台が重しとみられる。",
+  "rotation": "グロース寄りの通信・情報技術が買われ、公益・生活必需品といったディフェンシブも売られた。週間では通信(+2.31%)が強く、半導体は-7.85%と弱い。半導体からソフトウェアへのシフトが続いている形で、一時的な戻りか流れの変化かは見極めが必要。",
+  "outlook": "FOMC後の金利動向で、ハイテク・通信の勢いが続くかを確認したい。半導体関連の動向や、金利に敏感な公益・不動産の動きにも注目。",
+  "sources": [
+   {
+    "title": "Yahoo Finance 12/8 市況ライブ",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+   },
+   {
+    "title": "US Stocks Edge Higher Ahead of Fed Meeting",
+    "url": "https://www.iux24.com/news/us-stocks-edge-higher-as-tech-leads-recovery-ahead-of-federal-reserve-meeting-20261208/"
+   },
+   {
+    "title": "Nasdaq Rises as Chip Stocks Rebound and Fed Meeting Begins",
+    "url": "https://hdfcsky.com/news/nasdaq-composite-rises-0-37percent-to-23913-82-as-chip-stocks-rebound-and-fed-meeting-begins"
+   }
+  ]
+ },
+ "top_news": {
+  "headline": "AIの物色が半導体からソフトウェアへ移り、金利とFOMCが重しに",
+  "items": [
+   {
+    "title": "ソフトウェア株が反発、半導体は重し",
+    "type": "業界",
+    "tickers": [
+     "MSFT",
+     "NVDA",
+     "AVGO"
+    ],
+    "what": "12/8の米国市場で、マイクロソフトなどソフトウェア株が大幅高となり、ナスダックを押し上げた。一方で、エヌビディアなど半導体株は2日続きの売りの流れから戻りきれなかった。",
+    "why": "時価総額の大きいマイクロソフトの上昇は指数への寄与が大きい。半導体の下落はAI投資の採算への警戒が背景とみられ、関連銘柄全体に波及しやすい。",
+    "watch": "半導体の売りが一巡するか、ソフトウェアの上昇が続くかを確認したい。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "Yahoo Finance 12/8 市況ライブ",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+     },
+     {
+      "title": "Nasdaq Rises as Chip Stocks Rebound and Fed Meeting Begins",
+      "url": "https://hdfcsky.com/news/nasdaq-composite-rises-0-37percent-to-23913-82-as-chip-stocks-rebound-and-fed-meeting-begins"
+     },
+     {
+      "title": "Nasdaq Rises After Two Days of AI-Driven Selling",
+      "url": "https://www.memesita.com/nasdaq-rises-0-8-after-two-days-of-ai-driven-selling-as-fed-decision-looms/"
+     }
+    ]
+   },
+   {
+    "title": "FOMCは利上げ観測、声明と会見に注目",
+    "type": "政策・規制",
+    "tickers": [
+     "SPY",
+     "QQQ"
+    ],
+    "what": "FOMCは12/8から2日間の日程で始まり、結果は12/10早朝に出る。利上げが広く予想されている。",
+    "why": "利上げ自体は織り込み済みで、今後の利上げの道筋の示し方が株式・金利・ドルに影響する。",
+    "watch": "声明の文言、経済見通し、会見でのインフレへの認識。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "Futures rebound as two-day Fed meeting begins",
+      "url": "https://seekingalpha.com/news/4680236-sp-500-dow-jones-nasdaq-stock-market"
+     },
+     {
+      "title": "US Stocks Edge Higher Ahead of Fed Meeting",
+      "url": "https://www.iux24.com/news/us-stocks-edge-higher-as-tech-leads-recovery-ahead-of-federal-reserve-meeting-20261208/"
+     },
+     {
+      "title": "KPMG: October 2026 FOMC meeting",
+      "url": "https://kpmg.com/us/en/articles/2026/october-2026-fomc-meeting.html"
+     }
+    ]
+   },
+   {
+    "title": "ビットコイン急落、AI・量子への警戒が波及",
+    "type": "業界",
+    "tickers": [
+     "MSTR",
+     "COIN"
+    ],
+    "what": "ビットコインはAI・量子コンピューターによる暗号解読への警戒から急落し、約3年ぶりの安値圏をつけたと報じられた。その後は下げ止まりの動き。",
+    "why": "暗号資産関連株や、リスク資産に対する投資家心理への影響が大きい。ただ米国株全体への波及は限定的。",
+    "watch": "ビットコインが下げ止まるか、関連銘柄の株価や資金流出の動き。",
+    "impact_level": "中",
+    "sources": [
+     {
+      "title": "Bitcoin Rout Deepens as AI, Quantum Fears Shake Crypto",
+      "url": "https://news.bgov.com/crypto/bitcoin-rout-deepens-as-ai-quantum-fears-shake-crypto"
+     },
+     {
+      "title": "Bitcoin Tumbles on AI-Driven Encryption Fears",
+      "url": "https://news.bloombergtax.com/financial-accounting/bitcoin-tumbles-below-42-000-on-ai-driven-encryption-fears"
+     },
+     {
+      "title": "Bitcoin price drop December 2026 (Babypips)",
+      "url": "https://www.babypips.com/news/headline-bitcoin-price-drop-december-2026-quantum-encryption-liquidations"
+     }
+    ]
+   }
+  ]
+ },
+ "external_facts": [],
+ "x_sentiment": "SNSの反応は取得できなかったため省略する。"
+}

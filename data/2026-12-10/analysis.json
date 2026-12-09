@@ -1,0 +1,416 @@
+{
+ "report_date": "2026-12-10",
+ "us_session_covered": "2026-12-09（水）",
+ "summary": {
+  "headline": "FOMCの利上げと来年の追加利上げ示唆も、米株は1.4%安から戻して横ばい",
+  "recent_moves": [
+   "FRBは12/9（日本時間12/10早朝）に政策金利を0.25ポイント引き上げ、4%-4.25%とした。2027年にも少なくとも2回の利上げを見込む姿勢が示された。",
+   "米国株は引けにかけて下げを戻し、S&P500は+0.01%の7,258.07、ナスダックは+0.16%の24,063.38、NYダウは-0.01%の50,735.17でほぼ横ばい。場中はS&P500とナスダックが1.4〜1.5%安まで売られていた。",
+   "半導体ETF（SMH）が+3.04%と突出。マイクロンが約11%上昇し、CHIPS法の自社株買い制限が12/9に失効したことが材料視された。一方で金融（-0.30%）やヘルスケア（-0.70%）は軟調。",
+   "ビットコインは50,219ドル（+6.24%）と反発。グーグルの量子コンピューター論文が暗号解読への警戒を和らげた。金は+2.00%の3,834.35ドル。",
+   "日経平均は-1.1%の59,354.99円と続落。エヌビディア関連の輸出規制・密輸報道が東京エレクトロンなど半導体関連の重しになった。ただ日経225先物（夜間を含む）は+1.84%の60,340円まで戻した。"
+  ],
+  "outlook": [
+   "12/10（木）22:30の米11月CPIが次の焦点。FRBが利上げ局面にあるため、結果が来年の利上げ観測を左右しやすい。",
+   "ブロードコムとアドビは12/9の引け後に決算を発表。AI関連の需要の見方と半導体株の反応が、12/10の米国市場の方向を決める可能性がある。",
+   "エヌビディアの10-Q（四半期報告書）の提出遅れと輸出規制をめぐる報道の続報。半導体株の戻りが続くかの試金石になる。",
+   "米10年債利回りは4.963%と5%の手前。利上げ織り込みで長期金利が再び5%台に乗るかを確認したい。"
+  ],
+  "watch_points": [
+   "S&P500は200日線（約7,373）の下で、11月の安値圏からの戻りが続くか",
+   "ナスダックの200日線（約25,240）と50日線（約25,521）が上値の目安",
+   "日経平均は50日線（約62,782円）と200日線（約62,558円）の下で、直近の安値圏が下値の目安"
+  ],
+  "events": [
+   {
+    "time_jst": "12/10 22:30",
+    "event": "米11月CPI（消費者物価指数）",
+    "importance": "高"
+   },
+   {
+    "time_jst": "12/10 引け後",
+    "event": "コストコ決算（ほかブロードコム・アドビの決算への株価反応）",
+    "importance": "中"
+   },
+   {
+    "time_jst": "今週",
+    "event": "エヌビディアの10-Q提出と輸出規制をめぐる続報",
+    "importance": "中"
+   },
+   {
+    "time_jst": "12/15（火）",
+    "event": "米11月PPI（卸売物価指数）",
+    "importance": "中"
+   }
+  ],
+  "overview_message": "FRBが利上げしたものの、米株は下げを戻して横ばい。半導体は反発、日本株は続落。"
+ },
+ "instruments": {
+  "nikkei225": {
+   "headline": "日経平均は-1.1%の59,354.99円と続落",
+   "analysis": "12/9の日経平均は一時節目の6万円を割り込み、-1.1%で引けた。エヌビディアの中国向け密輸報道で輸出規制強化への警戒が広がり、東京エレクトロンなど半導体関連が重しになったとみられる。チャートでは50日線（約62,782円）と200日線（約62,558円）の下で、直近の安値圏が下値の目安になっている。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。ただ半導体関連の下げは米半導体株に対する規制警戒を映しており、米国側の輸出規制の続報には注意が必要。",
+   "sources": [
+    {
+     "title": "Japan stocks lower at close, Nikkei 225 down 1.07% (Investing.com)",
+     "url": "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-107-5075498"
+    },
+    {
+     "title": "Nikkei drops on Nvidia-China leak fears (Chip Dispatch)",
+     "url": "https://chipdispatch.com/articles/nikkei-drops-657-yen-on-nvidia-china-leak-fears-hitting-tokyo-electron"
+    }
+   ]
+  },
+  "jpx400": {
+   "headline": "JPX日経400は-0.25%の35,379.98",
+   "analysis": "日経平均より下げは小さく、35,380円前後で200日線（約35,465）のすぐ下。1ヶ月は+3.75%でレンジの中にある。半導体関連の比重が小さく、下げが緩やかだった可能性がある。",
+   "us_impact_level": "なし",
+   "us_impact": "米国株への影響は限定的。国内の大型・高ROE株の指数で、米国市場との連動は日経平均より弱い。",
+   "sources": [
+    {
+     "title": "Japan stocks lower at close (Investing.com)",
+     "url": "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-107-5075498"
+    },
+    {
+     "title": "CNBC 12/9 市況ライブ",
+     "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+    }
+   ]
+  },
+  "growth250": {
+   "headline": "グロース250は-1.29%で675.77と新興株の弱さが続く",
+   "analysis": "-1.29%と下げ、1ヶ月は-5.83%。50日線（約741）と200日線（約751）を大きく下回る。米国の利上げ継続の見通しで、成長株に売りが出やすい地合い。",
+   "us_impact_level": "なし",
+   "us_impact": "米国株への影響は限定的。国内新興株で米国市場への波及は小さい。",
+   "sources": [
+    {
+     "title": "CNBC 12/9 市況ライブ",
+     "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "Yahoo Finance 12/9 市況ライブ",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+    }
+   ]
+  },
+  "nk_futures": {
+   "headline": "日経225先物は+1.84%の60,340円まで戻した",
+   "analysis": "現物の日中終値は59,354.99円だったが、先物は夜間にかけて買われ+1.84%。FOMCを通過し、米株が下げを戻したことが背景とみられる（推測）。現物との差が大きいため、12/10の日本株は寄り付きで反発する可能性がある。",
+   "us_impact_level": "小",
+   "us_impact": "米国株の下げ渋りを日本時間の夜間に映した動き。米国株への直接の影響は小さい。",
+   "sources": [
+    {
+     "title": "CNBC 12/9 市況ライブ",
+     "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "Yahoo Finance 12/9 市況ライブ",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+    }
+   ]
+  },
+  "nikkei_vi": {
+   "headline": "日経VIは+0.80%の35.27と高止まり",
+   "analysis": "日経VIは35.27で、52週の安値18.77・高値66.65のなかでは中位よりやや上。日経平均の続落とFOMC前の警戒で小幅に上昇した。水準の評価は検索で十分に補えていない。",
+   "us_impact_level": "小",
+   "us_impact": "日本の変動率指数で、米国株への直接の影響は小さい。市場の警戒感が残ることを示す参考値。",
+   "sources": [
+    {
+     "title": "Japan stocks lower at close (Investing.com)",
+     "url": "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-107-5075498"
+    },
+    {
+     "title": "CNBC 12/9 市況ライブ",
+     "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+    }
+   ]
+  },
+  "usdjpy": {
+   "headline": "ドル円は+0.24%の161.14円と円安基調",
+   "analysis": "米国の利上げ継続の見通しで日米金利差が意識され、161円台に乗せた。チャートでは50日線（約158.8円）と200日線（約159.1円）の上で、52週高値163.99円に向けた戻りの途中。RSIは66で過熱圏に近づいている。",
+   "us_impact_level": "小",
+   "us_impact": "円安は日本の輸出企業の追い風だが、米国株への影響は限定的。ドル高は米大型多国籍企業の海外収益にはわずかな逆風。",
+   "sources": [
+    {
+     "title": "CNBC FOMC 12/9 ライブ",
+     "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+    },
+    {
+     "title": "Fox Business 12月FOMC",
+     "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+    }
+   ]
+  },
+  "dow": {
+   "headline": "NYダウは-0.01%の50,735.17で小幅安",
+   "analysis": "場中は一時は大きく下げたが、引けにかけて戻した。1週間は-0.43%、1ヶ月は-1.76%。200日線（約50,834）のすぐ下で、方向感に乏しい。金融株の弱さが重しだった。",
+   "us_impact_level": "中",
+   "us_impact": "利上げ継続の見通しで銀行株が売られており、ダウの重しになった。金利・景気敏感株の動きが次の焦点。",
+   "sources": [
+    {
+     "title": "CNBC 12/9 市況ライブ",
+     "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "Yahoo Finance 12/9 市況ライブ",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+    }
+   ]
+  },
+  "nasdaq": {
+   "headline": "ナスダックは+0.16%の24,063.38で下げを戻す",
+   "analysis": "一時は1.5%安まで売られたが、半導体株の上昇で戻した。1週間は-2.50%、1ヶ月は-2.88%。チャートでは200日線（約25,240）と50日線（約25,521）の下で、11月の安値から戻す途中。",
+   "us_impact_level": "大",
+   "us_impact": "半導体（マイクロン・エヌビディア）の動きが指数を左右している。12/10はブロードコムとアドビの決算反応、エヌビディアの10-Q、米CPIが重なる。",
+   "sources": [
+    {
+     "title": "CNBC 12/9 市況ライブ",
+     "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "Yahoo Finance 12/9 市況ライブ",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+    },
+    {
+     "title": "Micron buyback surge (CNBC)",
+     "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html"
+    }
+   ]
+  },
+  "sp500": {
+   "headline": "S&P500は+0.01%の7,258.07、1.4%安から戻して横ばい",
+   "analysis": "FOMC結果の発表前後で大きく振れ、一時は1.4%安。引けでは下げをほぼ戻した。200日線（約7,373）を下回り、11月の安値から戻して50日線（約7,534）には届いていない。1週間は-1.79%。",
+   "us_impact_level": "大",
+   "us_impact": "利上げ継続の見通しは織り込まれつつあるが、引け際の戻しで下値の堅さも確認された。12/10のCPIで物価が強ければ、再び金利上昇が重しになりうる。",
+   "sources": [
+    {
+     "title": "CNBC 12/9 市況ライブ",
+     "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "Yahoo Finance 12/9 市況ライブ",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+    },
+    {
+     "title": "CNBC FOMC 12/9 ライブ",
+     "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+    }
+   ]
+  },
+  "btc": {
+   "headline": "ビットコインは+6.24%の50,219ドルと反発",
+   "analysis": "グーグル・クオンタムAIの論文が「ビットコインの鍵の解読には現存しない量子コンピューターが13台必要」と示し、量子による暗号解読への警戒が和らいだ。1週間は-15.80%、1ヶ月は-32.83%と急落した後で、50日線・200日線（約67,000ドル・約70,278ドル）を大きく下回る。RSIは34。",
+   "us_impact_level": "小",
+   "us_impact": "暗号資産関連株（ストラテジー、コインベースなど）が上昇し、個別銘柄には効くが、指数全体への影響は小さい。",
+   "sources": [
+    {
+     "title": "Crypto stocks rally as Google report eases quantum fears (CNBC)",
+     "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html"
+    },
+    {
+     "title": "Bitcoin tops $50,000 as Google quantum paper eases fears (StockAnalysis)",
+     "url": "https://stockanalysis.com/news/bitcoin-tops-50000-google-quantum-paper/"
+    }
+   ]
+  },
+  "wti": {
+   "headline": "WTIは-0.13%の82.18ドルとほぼ横ばい",
+   "analysis": "米国の原油在庫が予想を上回って増えた一方、ホルムズ海峡の供給リスクが下支えし、82ドル前後で横ばい。1ヶ月は-9.52%と下落基調だが、年初来では+43.15%と高い水準。",
+   "us_impact_level": "小",
+   "us_impact": "エネルギー株はやや堅調（XLE +0.26%）。原油の落ち着きはインフレ警戒の緩和に働く。",
+   "sources": [
+    {
+     "title": "Oil prices steady as US crude inventories build (Grafa)",
+     "url": "https://grafa.com/en/news/united-states/oil-prices-steady-us-crude-inventories-build-december-2026"
+    },
+    {
+     "title": "Oil Prices Today: Brent above $90, WTI near $82",
+     "url": "https://ukrmedia.news/en/economics/global-oil-prices-today-brent-wti-urals/"
+    }
+   ]
+  },
+  "gold": {
+   "headline": "金は+2.00%の3,834.35ドルと反発",
+   "analysis": "FOMC前後で買われ、1週間は+6.30%。1ヶ月は-5.79%、年初来は-11.21%で、52週高値5,598.75ドルからは大きく下げたまま。50日線（約3,946）の下で、200日線（約4,341）はさらに上。",
+   "us_impact_level": "小",
+   "us_impact": "利上げ継続の見通しにもかかわらず金が買われた点は、株式からの資金の逃避先を探す動きの可能性がある。ただし米国株への直接影響は小さい。",
+   "sources": [
+    {
+     "title": "Bitcoin holds above $48,100 and Gold reclaims $3,802 (FXStreet)",
+     "url": "https://www.fxstreet.com/analysis/fed-decision-day-showdown-bitcoin-holds-above-48-100-and-gold-reclaims-3-802-202612091011"
+    },
+    {
+     "title": "Gold gains ahead of Fed rate decision (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/gold-gains-ahead-fed-rate-173151533.html"
+    }
+   ]
+  },
+  "platinum": {
+   "headline": "プラチナは+3.31%の1,395.97ドル",
+   "analysis": "金に連れて買われ、1週間は+6.61%。ただし年初来は-33.31%、52週高値2,919ドルからは大きく下げたまま。50日線（約1,506）の下。",
+   "us_impact_level": "なし",
+   "us_impact": "米国株への影響は限定的。自動車・産業用の貴金属で、素材株への波及はわずか。",
+   "sources": [
+    {
+     "title": "Gold reclaims $3,802 (FXStreet)",
+     "url": "https://www.fxstreet.com/analysis/fed-decision-day-showdown-bitcoin-holds-above-48-100-and-gold-reclaims-3-802-202612091011"
+    },
+    {
+     "title": "Gold gains ahead of Fed (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/commodities/articles/gold-gains-ahead-fed-rate-173151533.html"
+    }
+   ]
+  },
+  "jgb10y": {
+   "headline": "日本10年債利回りは2.664%（-2.2bp）に低下",
+   "analysis": "2.664%で前日から2.2bp低下。1週間は-2.02%と低下基調だが、年初来では大きく上昇した水準にある。日銀の利上げ観測は続くが、世界的な長期金利低下に連れた可能性がある。",
+   "us_impact_level": "小",
+   "us_impact": "日本の長期金利の動きは、円キャリー取引を通じて米国債や米国株に波及する経路がある。ただ今回の低下幅は小さく、影響は限定的。",
+   "sources": [
+    {
+     "title": "CNBC 12/9 市況ライブ",
+     "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "CNBC FOMC 12/9 ライブ",
+     "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+    }
+   ]
+  },
+  "ust10y": {
+   "headline": "米10年債利回りは4.963%（-5.9bp）に低下",
+   "analysis": "FOMC前に低下し、4.963%で終えた。利上げと来年の追加利上げが示されたが、長期金利は下がった（景気への悪影響を織り込んだ可能性がある）。1ヶ月では+2.12%と高い水準にあり、5%の手前。",
+   "us_impact_level": "大",
+   "us_impact": "長期金利が5%を下回ったことは、ナスダックなど成長株の戻りを支える材料。12/10のCPIで再び上昇に転じるかを確認したい。",
+   "sources": [
+    {
+     "title": "Treasury yields barely budge on day one of the Fed meeting (Kalkine)",
+     "url": "https://kalkine.com/news/general-news/treasury-yields-barely-budge-on-day-one-of-the-fed-meeting"
+    },
+    {
+     "title": "CNBC FOMC 12/9 ライブ",
+     "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+    }
+   ]
+  }
+ },
+ "sectors": {
+  "headline": "半導体・素材・資本財が買われ、ヘルスケアと生活必需品が売られた",
+  "analysis": "上位は半導体（SMH +3.04%）、素材（XLB +1.25%）、資本財（XLI +1.09%）、情報技術（XLK +0.81%）。半導体はマイクロンが約11%上昇し、CHIPS法の自社株買い制限の失効が材料視された。資本財では防衛関連のエアロバイロンメントが決算後に3割超上昇した。下位はヘルスケア（XLV -0.70%）、生活必需品（XLP -0.64%）、一般消費財（XLY -0.41%）、コミュニケーション（XLC -0.38%）、金融（XLF -0.30%）で、金融は銀行株の売りが重しになった。",
+  "rotation": "景気敏感株（素材・資本財）が買われ、ディフェンシブ（ヘルスケア・生活必需品）が売られた。ただ金融と一般消費財は弱く、「利上げ下でも景気は強い」という見方が広がったとまでは言えない。1ヶ月ではエネルギーが+2.56%、資本財が+1.71%と堅く、半導体は-6.28%と調整が続いたあとの戻りという位置づけ。",
+  "outlook": "12/10はCPIとブロードコム・アドビの決算反応が焦点。半導体は戻りの持続力が試され、物価が強ければ金利上昇で成長株と金融・不動産が重くなる可能性がある。",
+  "sources": [
+   {
+    "title": "Stock Market Today: Materials Leads While S&P 500 Finishes Flat (Traders Agency)",
+    "url": "https://tradersagency.com/blog/stock-market-today-materials-leads-while-sandp-500-finishes-flat-gmn2fm"
+   },
+   {
+    "title": "Micron buyback surge (CNBC)",
+    "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html"
+   },
+   {
+    "title": "Yahoo Finance 12/9 市況ライブ",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+   }
+  ]
+ },
+ "top_news": {
+  "headline": "利上げ継続の見通しと、半導体の個別材料（マイクロン・エヌビディア）が米株を動かした",
+  "items": [
+   {
+    "title": "FRB利上げ、来年も2回以上の見通し",
+    "type": "政策・規制",
+    "tickers": [
+     "SPY",
+     "KBE"
+    ],
+    "what": "FRBは12/9に政策金利を0.25ポイント引き上げ、4%-4.25%とした。全会一致で、2027年は少なくとも2回の利上げを見込む。ウォーシュ議長は株価の動きに「あまり注目していない」と述べた。",
+    "why": "利上げ継続が示されたことで、場中は株が1.4%安まで売られた。長期金利は低下し、引けにかけて戻した。銀行・小売株は決算前後で弱く、金融セクターの重しになった。",
+    "watch": "12/10のCPIで物価が強ければ追加利上げの見通しが強まる。10年債利回りが5%を回復するかも確認したい。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "CNBC FOMC 12/9 ライブ",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+     },
+     {
+      "title": "Fox Business 12月FOMC",
+      "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+     }
+    ]
+   },
+   {
+    "title": "マイクロンが上昇、自社株買い制限が失効",
+    "type": "銘柄",
+    "tickers": [
+     "MU",
+     "SMH"
+    ],
+    "what": "CHIPS法に伴うマイクロンの自社株買いの制限が12/9に失効し、株価は約11%上昇した。同社は350億ドル超の買い戻し枠を持つ。",
+    "why": "時価総額の大きい半導体株で、SMHが+3.04%と上昇し、ナスダックが下げを戻した主因とみられる。AIメモリー需要への期待も背景にある。",
+    "watch": "実際に買い戻しが始まるかは同社の判断次第で、確約ではない。メモリー価格の動向と、他の半導体株への波及を見る。",
+    "impact_level": "中",
+    "sources": [
+     {
+      "title": "Micron stock surges as lockup expires (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/article/micron-stock-surges-8-as-lockup-for-stock-repurchases-expires-160651211.html"
+     },
+     {
+      "title": "Stocks moving the most (CNBC)",
+      "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html"
+     }
+    ]
+   },
+   {
+    "title": "エヌビディアの10-Q提出遅れと輸出規制",
+    "type": "銘柄",
+    "tickers": [
+     "NVDA",
+     "AMD"
+    ],
+    "what": "エヌビディアは四半期報告書（10-Q）の提出期限の延長を申請し、財務報告の内部統制の弱点と、台湾向け出荷の規制順守の調査に言及した。米国は中国企業による第三国経由のAI半導体利用を封じる輸出規制も打ち出している。",
+    "why": "時価総額が最大級の銘柄の信頼性にかかわり、半導体全体のセンチメントを左右する。日本の半導体関連株（東京エレクトロンなど）の下げにもつながった。",
+    "watch": "10-Qの提出時期、追加の規制、ブロードコムとアドビの決算に対する市場の反応。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "Options Action: Fed, Nvidia 10-Q, Broadcom earnings (CNBC)",
+      "url": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html"
+     },
+     {
+      "title": "More charges in illegal Nvidia chip shipping case (Taipei Times)",
+      "url": "https://taipeitimes.com/News/biz/archives/2026/12/10/2003869181"
+     }
+    ]
+   }
+  ]
+ },
+ "external_facts": [
+  {
+   "label": "FRB政策金利（12/9）",
+   "value": "4%-4.25%",
+   "sources": [
+    "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+    "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+   ]
+  },
+  {
+   "label": "マイクロン 12/9 騰落率",
+   "value": "約11%",
+   "sources": [
+    "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
+    "https://mlq.ai/news/sp-500-ends-flat-after-fed-hike-erasing-a-14-drop-micron-jumps-11/"
+   ]
+  },
+  {
+   "label": "S&P500の場中安値",
+   "value": "-1.4%",
+   "sources": [
+    "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+    "https://mlq.ai/news/sp-500-ends-flat-after-fed-hike-erasing-a-14-drop-micron-jumps-11/"
+   ]
+  }
+ ],
+ "x_sentiment": "取得できず（X上の反応は確認できなかった）。"
+}

@@ -1,0 +1,450 @@
+{
+ "report_date": "2026-12-11",
+ "us_session_covered": "2026-12-10（木）",
+ "summary": {
+  "headline": "FRB利上げとAI資金繰り不安で米株が急落、ダウは-3.13%",
+  "recent_moves": [
+   "12月10日の米国株は全面安。ダウは-3.13%の49,148.59ドル、ナスダックは-3.03%、S&P500は-2.91%の7,046.57で引け、ダウは11月5日以来の下げ幅。",
+   "前日のFRBの利上げ（政策金利4%-4.25%）と2027年にさらに2回の利上げを示唆した姿勢に加え、11月CPIの高止まりが重しに。",
+   "AIインフラ不安が追い打ち。英ネスケールがアンスロピック向けデータセンターの建設を資金調達のため停止（段階的縮小）し、キャタピラー、コアウィーブ、ネビウスが急落した。",
+   "エヌビディアは遅れて出した10-Qで、SEC・司法省・商務省の調査を開示し大幅安。半導体ETF（SMH）は-5.11%。",
+   "リスク回避が広がり、ビットコインは-6.20%、金は-3.69%、プラチナは-5.78%と下落。日経225先物は-2.64%の58,300円まで売られた。"
+  ],
+  "outlook": [
+   "12月11日（金）は主要な米経済指標がなく、前日の急落後の反発か続落かが焦点。S&P500とナスダックが11月の安値圏を守れるかを注視。",
+   "12月15日の米PPI、16日の小売売上高で、インフレと景気の方向感を確認する。",
+   "日銀は12月17〜18日の会合で利上げが見込まれており、為替と日本株の変動要因。",
+   "AI関連の資金繰り（ネスケールの資金調達、エヌビディアの調査）の続報は、半導体・AIインフラ株の重しになりうる。"
+  ],
+  "watch_points": [
+   "S&P500の200日線（7,373）の回復は難しく、11月安値圏の攻防が焦点",
+   "米10年債利回り4.9%台の維持",
+   "ビットコイン52週安値（40,782ドル）への接近"
+  ],
+  "events": [
+   {
+    "time_jst": "12/11 朝",
+    "event": "東京市場の寄り付き（先物は58,300円まで下落）",
+    "importance": "高"
+   },
+   {
+    "time_jst": "12/11（金）",
+    "event": "主要な米経済指標・大型決算は予定なし（前日急落後の値動きに注目）",
+    "importance": "中"
+   },
+   {
+    "time_jst": "12/15（火）22:30",
+    "event": "米11月PPI（卸売物価指数）",
+    "importance": "中"
+   },
+   {
+    "time_jst": "12/16（水）22:30",
+    "event": "米11月小売売上高",
+    "importance": "中"
+   },
+   {
+    "time_jst": "12/17〜18",
+    "event": "日銀金融政策決定会合（利上げ観測）",
+    "importance": "高"
+   },
+   {
+    "time_jst": "今週〜来週",
+    "event": "エヌビディアの調査をめぐる議会の動き、ネスケールの資金調達の続報",
+    "importance": "中"
+   }
+  ],
+  "overview_message": "FRBの利上げ姿勢とAIインフラの資金繰り不安が重なり、米株・暗号資産・貴金属が一斉に下げた朝です。"
+ },
+ "instruments": {
+  "nikkei225": {
+   "headline": "日経平均は米株急落の前に引けたため+0.77%の反発で、59,814.04円で終えた。",
+   "analysis": "12月10日の日本時間の取引はFRB利上げ後・米CPI前で、ソフトバンクGなどが指数を押し上げて+0.77%（+459.05円）。ただしこの日の米国株の急落は織り込んでいない。チャートでは50日線（62,660円）と200日線（62,573円）の下で推移し、チャート上の支持帯の上でもみ合う形。1週間では-1.68%と弱い。",
+   "us_impact_level": "小",
+   "us_impact": "日本株の反発は米国時間の下落より前の動きで、米国株への影響は限定的。むしろ今日の日本株が米国株急落の後追いで下げるかが焦点。",
+   "sources": [
+    {
+     "title": "Nikkei 225 rises to close near 59,857",
+     "url": "https://businessupturn.com/asia/east-asia/japan/nikkei-225-rises-to-close-near-59-857-as-tokyo-shares-extend-gains/"
+    },
+    {
+     "title": "Asia AI chip stocks at close 10 Dec",
+     "url": "https://fourweekmba.com/ai-asia-chip-stocks-at-the-close-10-dec-after-broadcom-nvidia/"
+    }
+   ]
+  },
+  "jpx400": {
+   "headline": "JPX日経400は+0.67%、35,615.51円と堅調。",
+   "analysis": "ソフトバンクGなど値がさ株の戻しに支えられた。200日線（35,470円）の上を保ち、日経平均よりは底堅い。ただし米国株急落の影響はまだ反映されていない。",
+   "us_impact_level": "なし",
+   "us_impact": "米国株への影響は限定的。日本の内需・大型株の動きで、米国市場の材料にはなりにくい。",
+   "sources": [
+    {
+     "title": "Nikkei 225 rises to close near 59,857",
+     "url": "https://businessupturn.com/asia/east-asia/japan/nikkei-225-rises-to-close-near-59-857-as-tokyo-shares-extend-gains/"
+    },
+    {
+     "title": "Asia AI chip stocks at close 10 Dec",
+     "url": "https://fourweekmba.com/ai-asia-chip-stocks-at-the-close-10-dec-after-broadcom-nvidia/"
+    }
+   ]
+  },
+  "growth250": {
+   "headline": "東証グロース250は+2.49%と大きく反発したが、50日線の下にある。",
+   "analysis": "692.59ポイントまで戻したが、50日線（739.25）と200日線（750.67）はどちらも上にあり、1ヶ月では-5.47%と戻りの途中。米長期金利の高止まりは新興株の重しで、米国株急落を受けた12月11日の反動安に注意。",
+   "us_impact_level": "なし",
+   "us_impact": "米国株への影響は限定的。日本の小型成長株は米国指数への寄与が無く、金利感応度の面で同じ方向に動くだけ。",
+   "sources": [
+    {
+     "title": "Asia AI chip stocks at close 10 Dec",
+     "url": "https://fourweekmba.com/ai-asia-chip-stocks-at-the-close-10-dec-after-broadcom-nvidia/"
+    },
+    {
+     "title": "Nikkei 225 rises to close near 59,857",
+     "url": "https://businessupturn.com/asia/east-asia/japan/nikkei-225-rises-to-close-near-59-857-as-tokyo-shares-extend-gains/"
+    }
+   ]
+  },
+  "nk_futures": {
+   "headline": "日経225先物は米株急落を受け58,300円まで下落し、12月11日の東京市場は安く始まる公算。",
+   "analysis": "夜間取引で-2.64%（-1,580円）と日中の59,970円から大きく売られた。米国のハイテク・半導体株の急落が直接の原因で、1週間では-5.20%。日経平均チャートの支持帯を守れるかが焦点。",
+   "us_impact_level": "小",
+   "us_impact": "先物の下落は米国株急落の結果であり、米国株への影響は限定的。ただし日本時間の朝の下げが続くと、アジアのリスク回避が米株先物の重しになりうる。",
+   "sources": [
+    {
+     "title": "Nasdaq 100 futures fall as Nscale pauses Anthropic data center",
+     "url": "https://qz.com/nscale-pauses-anthropic-data-center-nasdaq-futures-121026"
+    },
+    {
+     "title": "Wall Street closes sharply lower",
+     "url": "https://globaleye24.com/news/wall-street-closes-sharply-lower-erasing-2-trillion-4808"
+    }
+   ]
+  },
+  "nikkei_vi": {
+   "headline": "日経VIは32.77と高水準だが、12月10日は-7.09%と低下した。",
+   "analysis": "日経公式値（12月10日）は32.77で、日中の高値は35.72。52週の高値66.65・安値18.77の中間より少し下の水準で、警戒感は残る。米国の急落後は再び上がりやすい（推測）。",
+   "us_impact_level": "小",
+   "us_impact": "日本の変動率指数は米国株の動きを後追いする性格が強く、米国株への影響は限定的。米VIXが上昇したこと（26台）とあわせて見る。",
+   "sources": [
+    {
+     "title": "Stock market today live updates",
+     "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "Dow drops 1,587; Nasdaq sinks 729",
+     "url": "https://tvnewscheck.com/business/article/dow-drops-1587-nasdaq-sinks-729-sp-500-loses-212/"
+    }
+   ]
+  },
+  "usdjpy": {
+   "headline": "ドル円は161.70円まで上昇し、日米金利差の拡大が意識される。",
+   "analysis": "FRBが利上げと追加利上げの見通しを示したことで米金利が高止まりし、+0.41%（+0.67円）。RSIは69.9と過熱圏に近く、年初来高値圏の2026年7月の高値（52週高値163.99円）が意識される。12月17〜18日の日銀会合での利上げ観測が円の下支え。",
+   "us_impact_level": "中",
+   "us_impact": "ドル高・円安は日本の輸出企業の追い風だが、米国株にはFRBのタカ派姿勢と同じ文脈でドル高が重しになりやすい。為替介入への警戒も残る。",
+   "sources": [
+    {
+     "title": "USD/JPY Forecast: Bulls retain control around 161.00",
+     "url": "https://www.fxstreet.com/news/usd-jpy-price-forecast-retains-bullish-bias-around-16100-close-to-multi-month-high-202612100459"
+    },
+    {
+     "title": "December BoJ rate hike signalled by Reuters poll",
+     "url": "https://www.tmgm.com/eng/analysis/market-news/article/japanese-yen-gains-as-reuters-poll-indicates-december-boj-rate-hike-further-tightening-202612100103"
+    }
+   ]
+  },
+  "dow": {
+   "headline": "NYダウは-3.13%と急落し、49,148.59ドルで11月5日以来の大幅な下げ。",
+   "analysis": "-1,586.58ポイントで、キャタピラーなどAIインフラ関連株が大きく売られた。FRBの利上げと追加利上げ示唆、CPIの高止まり、AIデータセンターの資金繰り不安（ネスケールの建設停止）が重なった。200日線（50,832）と50日線（51,401）の下に位置し、52週高値（54,744）からは遠ざかる。RSIは36.6。",
+   "us_impact_level": "大",
+   "us_impact": "米国株市場そのものが下落しており、影響は大きい。金融・資本財・AI関連へ波及した点が重い。",
+   "sources": [
+    {
+     "title": "Dow drops 1,500 points",
+     "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "Dow sinks 1,587 points",
+     "url": "https://mlq.ai/news/dow-sinks-1587-points-its-worst-day-since-nov-5-as-sp-500-drops-29/"
+    }
+   ]
+  },
+  "nasdaq": {
+   "headline": "ナスダックは-3.03%の23,334.34で、エヌビディアなど半導体が重しになった。",
+   "analysis": "-729.04ポイント。エヌビディアは大幅安で2026年安値に迫り、AMDとインテルも下落。200日線（25,240）と50日線（25,450）を下回り、11月の安値圏に近い。1週間-5.02%、1ヶ月-6.84%と下落基調が強まっている。",
+   "us_impact_level": "大",
+   "us_impact": "指数の主役であるハイテクの下落で、米国株全体への影響は大きい。次は11月安値を守れるかが分かれ目。",
+   "sources": [
+    {
+     "title": "Dow drops 1,500 points",
+     "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "Stock market today: Dow falls 1,500 points",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+    }
+   ]
+  },
+  "sp500": {
+   "headline": "S&P500は-2.91%の7,046.57で、200日線を割り込んだ。",
+   "analysis": "-211.50ポイント。チャートでは7,373の200日線を下回り、11月下旬の安値圏へ接近。52週高値7,844.52からは約10%下で、調整色が強い。RSIは売られすぎ圏に近づく。1週間-4.22%。",
+   "us_impact_level": "大",
+   "us_impact": "米国の株価全体が下落しており影響は大きい。11月安値を割り込むかが次の焦点。",
+   "sources": [
+    {
+     "title": "Dow sinks 1,587 points",
+     "url": "https://mlq.ai/news/dow-sinks-1587-points-its-worst-day-since-nov-5-as-sp-500-drops-29/"
+    },
+    {
+     "title": "Dow drops 1,587; Nasdaq sinks 729; S&P 500 loses 212",
+     "url": "https://tvnewscheck.com/business/article/dow-drops-1587-nasdaq-sinks-729-sp-500-loses-212/"
+    }
+   ]
+  },
+  "btc": {
+   "headline": "ビットコインは-6.20%の47,303ドルで、52週安値に近い。",
+   "analysis": "FRBのタカ派姿勢と株安に連れて急落。1ヶ月で-37.14%、50日線（66,363）と200日線（70,131）を大きく下回る。52週安値は40,782で、そこまでの距離が近い。ETFへの資金流入は続いたが価格は支えられなかった。",
+   "us_impact_level": "中",
+   "us_impact": "暗号資産の下落はリスク回避の表れで、ハイテク株と連動して売られやすい。米国株の重荷の一つだが主因ではない。",
+   "sources": [
+    {
+     "title": "Crypto today: pullback as hawkish Fed weighs",
+     "url": "https://fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-pullback-as-hawkish-fed-weighs-202612101028"
+    },
+    {
+     "title": "Bitcoin price today: ETFs add in three days",
+     "url": "https://invezz.com/ie/news/2026/12/10/bitcoin-price-today-etfs-add-dollar809m-in-three-days-as-btc-slides-after-fed/"
+    }
+   ]
+  },
+  "wti": {
+   "headline": "WTI原油は-0.73%の81.41ドルで、ドル高が重しになった。",
+   "analysis": "FRBの利上げ後にドルが強含み、供給余剰の見通しも重なった。1週間-6.90%、50日線（90.39）の下。ただし年初来では+41.8%と高い水準にある。",
+   "us_impact_level": "小",
+   "us_impact": "原油安はインフレ懸念を和らげる面があるが、今回はドル高とリスク回避が中心で、米国株への影響は限定的。",
+   "sources": [
+    {
+     "title": "Oil edges down on excess supply expectations",
+     "url": "https://cnbc.com/2026/12/10/oil-wti-brent-hormuz-dollar.html"
+    },
+    {
+     "title": "Gold falls below $3,800 (Kitco AM)",
+     "url": "http://www.kitco.com/news/article/2026-12-10/gold-falls-below-3800-silver-tumbles-fed-signals-more-rate-hikes-kitco-am"
+    }
+   ]
+  },
+  "gold": {
+   "headline": "金は-3.69%の3,690.95ドルと大きく下げ、年初来-14.53%に拡大。",
+   "analysis": "FRBの追加利上げ示唆で実質金利とドルが上昇し、売りが優勢。200日線（4,333）を大きく下回り、52週安値3,426.72が下方の目安。株安局面でも安全資産として買われなかった点が重要。",
+   "us_impact_level": "小",
+   "us_impact": "金の下落は金融引き締め観測の強さを示すが、米国株への直接の影響は限定的。",
+   "sources": [
+    {
+     "title": "Gold falls below $3,800 as Fed signals more hikes",
+     "url": "http://www.kitco.com/news/article/2026-12-10/gold-falls-below-3800-silver-tumbles-fed-signals-more-rate-hikes-kitco-am"
+    },
+    {
+     "title": "Stock market today live updates",
+     "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+    }
+   ]
+  },
+  "platinum": {
+   "headline": "プラチナは-5.78%の1,313.40ドルで、52週安値（1,220.60）に近づく。",
+   "analysis": "景気敏感の性格が強く、株安・ドル高の両方が逆風。1ヶ月-16.58%、年初来-37.26%と下落が続く。",
+   "us_impact_level": "なし",
+   "us_impact": "プラチナ価格は米国株への影響は限定的で、景気減速観測を映す一つの指標にとどまる。",
+   "sources": [
+    {
+     "title": "Gold falls below $3,800, silver tumbles (Kitco AM)",
+     "url": "http://www.kitco.com/news/article/2026-12-10/gold-falls-below-3800-silver-tumbles-fed-signals-more-rate-hikes-kitco-am"
+    },
+    {
+     "title": "Stock market today live updates",
+     "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+    }
+   ]
+  },
+  "jgb10y": {
+   "headline": "日本10年債利回りは2.638%と小幅低下（-2.6bp）。",
+   "analysis": "12月17〜18日の日銀会合で利上げ（政策金利1.5%へ）が見込まれており、織り込みが進む。米国債が買われた流れで利回りは低下したが、水準は52週高値（3.135%）に近づかず落ち着いている。",
+   "us_impact_level": "小",
+   "us_impact": "日銀の利上げ観測は円高要因だが、米国株への影響は限定的。利上げ幅・時期が想定を超えると円キャリー巻き戻しのリスク。",
+   "sources": [
+    {
+     "title": "December BoJ rate hike signalled by Reuters poll",
+     "url": "https://www.tmgm.com/eng/analysis/market-news/article/japanese-yen-gains-as-reuters-poll-indicates-december-boj-rate-hike-further-tightening-202612100103"
+    },
+    {
+     "title": "USD/JPY Forecast: Bulls retain control around 161.00",
+     "url": "https://www.fxstreet.com/news/usd-jpy-price-forecast-retains-bullish-bias-around-16100-close-to-multi-month-high-202612100459"
+    }
+   ]
+  },
+  "ust10y": {
+   "headline": "米10年債利回りは4.923%と、CPI発表後に4.99%台まで上げたあと低下（-4.0bp）。",
+   "analysis": "FRBの利上げと追加利上げ示唆で上昇圧力があったが、株安に伴う安全資産買いで低下して引けた。年初来では+17.47%と高水準で、52週高値5.365%には届かない。",
+   "us_impact_level": "大",
+   "us_impact": "金利の高止まりがグロース株のバリュエーションを圧迫している。利回りが低下しても株が下がったことは、金利だけでなくAI資金繰り不安が効いたことを示す。",
+   "sources": [
+    {
+     "title": "10-year Treasury yield ticks lower as investors move into safe havens",
+     "url": "https://cnbc.com/2026/12/10/treasury-yields-bonds-fed.html"
+    },
+    {
+     "title": "Stocks Fall as CPI Fuels Bets on January Fed Hike",
+     "url": "https://www.swissinfo.ch/eng/stocks-fall-as-cpi-fuels-bets-on-january-fed-hike:-markets-wrap/92516573"
+    }
+   ]
+  }
+ },
+ "sectors": {
+  "headline": "半導体・情報技術・素材・資本財が売られ、相対的にはディフェンシブ株の下げが小さかった。",
+  "analysis": "11セクターすべてが下落した。下げが大きいのは半導体（SMH）の-5.11%、情報技術の-4.15%、素材の-3.92%、資本財の-3.65%で、S&P500（-2.90%）を下回った。エヌビディアの調査開示、AI関連の資金繰り不安（ネスケール）、キャタピラーなどAI電力・設備関連の急落が背景。一方、生活必需品（-1.62%）、コミュニケーション（-1.63%）、エネルギー（-1.64%）の下げは小さく、S&P500に対して+1%ポイント超の差があった。金融は-2.69%で、銀行株は高値から2割超下げて弱気相場入りした。",
+  "rotation": "景気敏感株（資本財・素材・一般消費財）が大きく売られ、ディフェンシブ株（生活必需品・公益・不動産）の下げが小さいため、守りへの資金移動が明確。グロースの代表である半導体は1週間-9.12%、1ヶ月-13.53%と流れが続いており、一時的な動きではなく調整が深まっている。エネルギーは年初来+38.17%で唯一の大幅プラスを保つ。",
+  "outlook": "次の米国市場では、反発局面で最も戻りやすいのは売られすぎの半導体・情報技術と見られるが、エヌビディア関連の調査・AI資金繰りの続報次第で戻りは限られる（推測）。金融は米長期金利と銀行株の弱気相場入りの行方を注視する。",
+  "sources": [
+   {
+    "title": "Wall Street closes sharply lower, erasing $2 trillion",
+    "url": "https://globaleye24.com/news/wall-street-closes-sharply-lower-erasing-2-trillion-4808"
+   },
+   {
+    "title": "Dow drops 1,500 points",
+    "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+   },
+   {
+    "title": "Caterpillar sinks as Nscale pauses data center",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-sinks-6-nscale-pauses-163444161.html"
+   }
+  ]
+ },
+ "top_news": {
+  "headline": "FRBの引き締め長期化とAIインフラの資金繰り不安が、半導体・設備・銀行に波及した。",
+  "items": [
+   {
+    "title": "ネスケールがAI向けデータセンター建設を停止",
+    "type": "業界",
+    "tickers": [
+     "CAT",
+     "CRWV",
+     "NBIS"
+    ],
+    "what": "英ネスケールが、アンスロピック向けのウェストバージニア州の大型データセンター建設を、資金調達のため段階的に縮小すると発表した。資金調達の完了は2027年第1四半期を見込む。",
+    "why": "AI投資は契約があっても資金が付かなければ建設が進まないという不安が広がり、キャタピラー、コアウィーブ、ネビウスなど電力・設備・ネオクラウド関連が売られた。金利上昇下で借り入れ依存のAI案件の採算が疑われる点が、ハイテク全体の重しになる。",
+    "watch": "ネスケールの資金調達とエヌビディアの信用保証の協議、ほかのAIインフラ案件の延期の有無。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "Nscale begins 'managed ramp-down'",
+      "url": "https://finance.yahoo.com/technology/article/nscale-begins-managed-ramp-down-at-data-center-anthropic-promised-45b-toward-160310846.html"
+     },
+     {
+      "title": "Caterpillar sinks as Nscale pauses data center",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-sinks-6-nscale-pauses-163444161.html"
+     }
+    ]
+   },
+   {
+    "title": "エヌビディアが10-Qで当局の調査を開示",
+    "type": "政策・規制",
+    "tickers": [
+     "NVDA"
+    ],
+    "what": "エヌビディアは提出が遅れた10-Qで、SEC・司法省・商務省が輸出管理や顧客との関係、ジェンスン・フアン氏の行動を調べていると開示した。開示統制は有効でなかったとも記した。",
+    "why": "時価総額が最大級で、AI半導体の需要・サプライチェーン全体に波及する。株価は大幅安で2026年安値に迫り、半導体ETFやナスダックの下げを主導した。",
+    "watch": "議会でのフアン氏の証言との照合、調査の進展と追加訴訟の有無。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating",
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+     },
+     {
+      "title": "A look at the investigations involving Nvidia, Jensen Huang and Megaspeed",
+      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-megaspeed-investigations/"
+     }
+    ]
+   },
+   {
+    "title": "ブロードコム好決算も、アドビは見通し弱くソフト株に重し",
+    "type": "銘柄",
+    "tickers": [
+     "AVGO",
+     "ADBE"
+    ],
+    "what": "ブロードコムはAI半導体売上が前年同期比+245%と大きく伸び、2027会計年度のAI売上見通しを引き上げた。一方アドビは2027会計年度の売上見通しが市場予想を下回り、新CEOの下で株価が下げた。",
+    "why": "ブロードコムはAI需要が強いことを示すが、利益率の低下も意識され市場全体の下げは防げなかった。アドビはAIによるソフト需要の侵食懸念を裏付け、ソフト株全体の重しになる。",
+    "watch": "ブロードコムの株価が決算後に持ち直すか、ソフトウェア株が見通し悪化に追随するか。",
+    "impact_level": "中",
+    "sources": [
+     {
+      "title": "Broadcom beats on earnings and issues strong guidance",
+      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+     },
+     {
+      "title": "Broadcom Posts Q4 Double Beat",
+      "url": "https://www.benzinga.com/markets/earnings/26/12/64018871/broadcom-posts-q4-double-beat-strong-outlook-as-ai-revenue-soars"
+     },
+     {
+      "title": "Adobe falls after hours as its fiscal 2027 forecast misses",
+      "url": "https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook/"
+     },
+     {
+      "title": "Adobe Falls on Weak FY27 Outlook",
+      "url": "https://www.tikr.com/blog/adobe-falls-2-on-weak-fy27-outlook-as-bernstein-says-stock-stuck-with-few-possible-catalysts"
+     }
+    ]
+   }
+  ]
+ },
+ "external_facts": [
+  {
+   "label": "FRB政策金利（12/9）",
+   "value": "4%-4.25%",
+   "sources": [
+    "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+    "https://www.swissinfo.ch/eng/stocks-fall-as-cpi-fuels-bets-on-january-fed-hike:-markets-wrap/92516573"
+   ]
+  },
+  {
+   "label": "11月CPI前年比",
+   "value": "3.7%",
+   "sources": [
+    "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+    "https://www.swissinfo.ch/eng/stocks-fall-as-cpi-fuels-bets-on-january-fed-hike:-markets-wrap/92516573"
+   ]
+  },
+  {
+   "label": "ブロードコムAI半導体売上（前年同期比）",
+   "value": "+245%",
+   "sources": [
+    "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+    "https://www.benzinga.com/markets/earnings/26/12/64018871/broadcom-posts-q4-double-beat-strong-outlook-as-ai-revenue-soars"
+   ]
+  },
+  {
+   "label": "KBW銀行株指数の高値からの下落",
+   "value": "約21%",
+   "sources": [
+    "https://globaleye24.com/news/wall-street-closes-sharply-lower-erasing-2-trillion-4808",
+    "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+   ]
+  },
+  {
+   "label": "日銀の利上げ後の政策金利（市場予想）",
+   "value": "1.5%",
+   "sources": [
+    "https://www.tmgm.com/eng/analysis/market-news/article/japanese-yen-gains-as-reuters-poll-indicates-december-boj-rate-hike-further-tightening-202612100103",
+    "https://www.fxstreet.com/news/usd-jpy-price-forecast-retains-bullish-bias-around-16100-close-to-multi-month-high-202612100459"
+   ]
+  },
+  {
+   "label": "ネスケールの資金調達完了見込み",
+   "value": "2027年第1四半期",
+   "sources": [
+    "https://finance.yahoo.com/technology/article/nscale-begins-managed-ramp-down-at-data-center-anthropic-promised-45b-toward-160310846.html",
+    "https://qz.com/nscale-pauses-anthropic-data-center-nasdaq-futures-121026"
+   ]
+  }
+ ],
+ "x_sentiment": "SNSではAI関連の資金繰り懸念と、FRBの引き締め長期化への警戒が目立った。（検索では具体的な投稿は確認できず、報道の範囲での記述）"
+}

@@ -1,0 +1,424 @@
+{
+ "report_date": "2026-12-18",
+ "us_session_covered": "2026-12-17（木）",
+ "summary": {
+  "headline": "米国株は半導体主導で急反発、S&P500は+3.19%、金利は5%に接近",
+  "recent_moves": [
+   "米国株は大幅反発。S&P500は+3.19%の7,196.60ポイント、ナスダックは+4.14%の24,420.18ポイント、ダウは+2.21%の48,973.79ドルで、全11業種が上昇した。",
+   "エヌビディアとAMDが大きく上昇。Lutnick商務長官の上院証言でチップ規制への懸念が和らいだとの受け止めが広がった。",
+   "米10年債利回りは4.987%と+8.4bp上昇し、5%に迫った。ECBの利上げもあったが、株式買いが勝った。",
+   "日経平均は+2.99%の59,765.96円と反発。ドル円は161.54円と-0.42%の円高、ビットコインは+4.45%の45,931.74ドル、WTIは+3.01%の80.70ドルと上昇した。"
+  ],
+  "outlook": [
+   "引け後のマイクロン決算は好調だったが時間外は下げており、今日の半導体株の寄り付きが焦点になる。",
+   "長期金利が5%を超えるかどうか。超えれば株の戻りの重しになりやすい。",
+   "今日は四半期に一度のクアドラプルウィッチングで、取引量が膨らみ値動きが荒くなる可能性がある。",
+   "日銀は今日の会合で利上げが見込まれている。内容によりドル円と日本の金利が動き、世界の株式にも波及しうる。"
+  ],
+  "watch_points": [
+   "S&P500の50日線7,448.30と200日線7,377.06の攻防",
+   "米10年債利回りの5%",
+   "ドル円の161円台と介入警戒"
+  ],
+  "events": [
+   {
+    "time_jst": "12/18 日中",
+    "event": "日銀金融政策決定会合の結果（利上げ観測）",
+    "importance": "高"
+   },
+   {
+    "time_jst": "12/18 夜",
+    "event": "マイクロン決算を受けた米国市場の寄り付きと、クアドラプルウィッチング",
+    "importance": "高"
+   },
+   {
+    "time_jst": "12/21（月）",
+    "event": "ナスダック100の年次入れ替えが寄り前に反映",
+    "importance": "低"
+   }
+  ],
+  "overview_message": "米国株は半導体主導で急反発したが、50日線・200日線の下での戻りで、金利の5%接近が重しとして残る。"
+ },
+ "instruments": {
+  "nikkei225": {
+   "headline": "日経平均は59,765.96円と+2.99%の大幅反発、高値引け",
+   "analysis": "米国のAI・半導体株高を受けて3日ぶりに反発し、前日比1,732.85円高で終えた。終値は50日線の61,716.36円、200日線の62,609.77円をまだ下回り、1年のチャートでは高値圏から下落してきた流れの中の戻り。RSIは49.83と中立圏。",
+   "us_impact_level": "中",
+   "us_impact": "日本株の反発は米国の半導体高の裏返しで、米国株への波及は限定的。逆に米国の半導体株が崩れれば日本株の反発も続きにくい。",
+   "sources": [
+    {
+     "title": "東証大引け 日経平均は3日ぶり反発 AI半導体が全面高 (日本経済新聞)",
+     "url": "https://www.nikkei.com/article/DGXZQOFL175G40X11C26A2000000/"
+    },
+    {
+     "title": "【↑】日経平均 大引け 大幅反発、AI・半導体関連中心に買い優勢 (株探)",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612170978"
+    },
+    {
+     "title": "東証反発、終値は5万9765円 (デイリースポーツ)",
+     "url": "https://www.daily.co.jp/society/economics/2026/12/17/0021145751.shtml"
+    }
+   ]
+  },
+  "jpx400": {
+   "headline": "JPX日経400は34,811.79円と+1.68%の反発、日経平均より戻りは小さい",
+   "analysis": "1週間は-2.14%、1ヶ月は-1.17%とまだマイナス。50日線35,614.73円、200日線35,476.80円を下回り、半導体比率が低い分、戻りは日経平均より控えめ。",
+   "us_impact_level": "小",
+   "us_impact": "半導体主導の相場では指数の寄与が小さく、米国株への影響は限定的。",
+   "sources": [
+    {
+     "title": "東証大引け 日経平均は3日ぶり反発 AI半導体が全面高 (日本経済新聞)",
+     "url": "https://www.nikkei.com/article/DGXZQOFL175G40X11C26A2000000/"
+    },
+    {
+     "title": "【↑】日経平均 大引け 大幅反発、AI・半導体関連中心に買い優勢 (株探)",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612170978"
+    }
+   ]
+  },
+  "growth250": {
+   "headline": "グロース250は688.65ポイントと+1.79%の反発、下落基調は続く",
+   "analysis": "1ヶ月で-1.79%、50日線727.36、200日線748.95をいずれも下回る。RSIは48.04。米国のグロース株高は追い風だが、国内金利の上昇が重しになりやすい。",
+   "us_impact_level": "小",
+   "us_impact": "日本の新興株は米国株の方向に影響しにくい。米国のグロース株の動きを後追いする側で、米国株への影響は限定的。",
+   "sources": [
+    {
+     "title": "東証大引け 日経平均は3日ぶり反発 AI半導体が全面高 (日本経済新聞)",
+     "url": "https://www.nikkei.com/article/DGXZQOFL175G40X11C26A2000000/"
+    },
+    {
+     "title": "【↑】日経平均 大引け 大幅反発、AI・半導体関連中心に買い優勢 (株探)",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612170978"
+    }
+   ]
+  },
+  "nk_futures": {
+   "headline": "日経先物は61,150円と+2.09%、現物より高く引けた",
+   "analysis": "1ヶ月で+3.43%、1週間で+1.97%とプラス圏を維持。夜間の米国株高を織り込んだ水準で、現物の59,765.96円との差が大きく、今日の寄り付きでの上値の期待が見える。",
+   "us_impact_level": "小",
+   "us_impact": "夜間の先物は米国株高の反映で、米国株を動かす材料にはなりにくい。ただし日本時間の今日の日銀会合までの値動きは見ておきたい。",
+   "sources": [
+    {
+     "title": "東証大引け 日経平均は3日ぶり反発 AI半導体が全面高 (日本経済新聞)",
+     "url": "https://www.nikkei.com/article/DGXZQOFL175G40X11C26A2000000/"
+    },
+    {
+     "title": "【↑】日経平均 大引け 大幅反発、AI・半導体関連中心に買い優勢 (株探)",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612170978"
+    }
+   ]
+  },
+  "nikkei_vi": {
+   "headline": "日経VIは27.69と-10.10%低下、警戒感がやや後退",
+   "analysis": "株価の反発で3.11ポイント低下。27台はなお高めの水準で、不安が完全に消えたわけではない。日経VIは公式値で、水準の評価は過去の推移を踏まえた推測。",
+   "us_impact_level": "小",
+   "us_impact": "日本の変動率指数が米国株を動かすことは少ない。米国側の恐怖指数の低下と同じ方向の動きで、リスク選好の戻りを裏付ける程度。",
+   "sources": [
+    {
+     "title": "Nikkei 225 VI 指数情報 (日経)",
+     "url": "https://indexes.nikkei.co.jp/en/nkave/index/profile?idx=nk225vi"
+    },
+    {
+     "title": "【↑】日経平均 大引け 大幅反発、AI・半導体関連中心に買い優勢 (株探)",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612170978"
+    }
+   ]
+  },
+  "usdjpy": {
+   "headline": "ドル円は161.54円と-0.42%の円高、日銀会合を前に円買い",
+   "analysis": "日銀の利上げ観測と、日本の長期金利上昇を受けて円が買われた。161円台は1ヶ月で+1.32%と円安水準で、介入への警戒感も残る。RSIは62.25。",
+   "us_impact_level": "中",
+   "us_impact": "円高に振れると日本株には逆風だが、米国株への直接の影響は限定的。急激な円高なら、キャリー取引の巻き戻しを通じて世界の株式市場が揺れるリスクが意識される。",
+   "sources": [
+    {
+     "title": "USD/JPY slips as 10-year JGB yield climbs (FinScans)",
+     "url": "https://finscans.com/news/2026/12/17/usdjpy-slips-to-16155-as-10-year-jgb-yield-climbs-12-basis"
+    },
+    {
+     "title": "Higher bond yields lift Japanese Yen against Euro despite ECB rate hike (TMGM)",
+     "url": "https://www.tmgm.com/eng/analysis/market-news/article/japanese-yen-gains-against-euro-on-rising-bond-yields-despite-ecb-rate-hike-202612171506"
+    }
+   ]
+  },
+  "dow": {
+   "headline": "NYダウは48,973.79ドルと+2.21%、1,057.37ドル高で2026年のプラスに復帰",
+   "analysis": "全業種が上昇した広範な反発。1週間は-2.66%、1ヶ月は-4.70%とマイナスが残り、50日線51,121.64、200日線50,819.27ドルを下回る。RSI 41.55は中立の下限。",
+   "us_impact_level": "大",
+   "us_impact": "景気敏感・金融・資本財を含む広がりのある反発で、ハイテクだけの反発より持続性がある。ただし長期金利の上昇が続けば戻りは重くなりやすい。",
+   "sources": [
+    {
+     "title": "Stock market today: Dow pops 1,000 points, Nasdaq gains 4% (CNBC)",
+     "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    }
+   ]
+  },
+  "nasdaq": {
+   "headline": "ナスダックは24,420.18ポイントと+4.14%の急反発、エヌビディアと半導体が主導",
+   "analysis": "1週間は+2.30%、1ヶ月は-0.44%。50日線25,074.10、200日線25,261.67を下回り、チャートでは10月の高値からの下落の途中。大幅高でも、戻り売りの水準が上にある。",
+   "us_impact_level": "大",
+   "us_impact": "半導体とAI関連の買い戻しが主役。Lutnick商務長官の公聴会で、エヌビディアへの圧力が和らいだとの受け止めが出た。時間外のマイクロンの動きが今日の寄り付きに響く。",
+   "sources": [
+    {
+     "title": "Stock market today: Dow pops 1,000 points, Nasdaq gains 4% (CNBC)",
+     "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    },
+    {
+     "title": "Nvidia stock jumps nearly 12% on cloud business model report (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html"
+    }
+   ]
+  },
+  "sp500": {
+   "headline": "S&P500は7,196.60ポイントと+3.19%、年内2番目の上げ幅",
+   "analysis": "2日連続高で、年初来は+4.63%。ただし50日線7,448.30、200日線7,377.06を下回り、高値からはまだ約8%下にある。チャートでは下値の支持線付近から切り返した形。",
+   "us_impact_level": "大",
+   "us_impact": "半導体主導の急反発で、持続するかは金利と、AI投資の採算への見方次第。長期金利は5%に近づいており、株価の上値を抑える可能性がある。",
+   "sources": [
+    {
+     "title": "Stock market today: Dow pops 1,000 points, Nasdaq gains 4% (CNBC)",
+     "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    }
+   ]
+  },
+  "btc": {
+   "headline": "ビットコインは45,931.74ドルと+4.45%の反発、ただし下落トレンドの中",
+   "analysis": "株高とドル安を背景に反発したが、1週間は-8.91%、1ヶ月は-29.16%、年初来は-47.50%と大きく下回る。RSI 33.87は売られすぎに近く、50日線61,488、200日線69,130からは大きく下。",
+   "us_impact_level": "小",
+   "us_impact": "ビットコインはハイテク株と連動しやすく、反発は株高と同じ向き。ETFからの資金流出は続いており、暗号資産が米国株の重しとなる局面は限定的。",
+   "sources": [
+    {
+     "title": "Why Bitcoin Is Up Today (Motley Fool)",
+     "url": "https://www.fool.com/investing/2026/12/17/why-bitcoin-is-up-today/"
+    },
+    {
+     "title": "Bitcoin price today rebounds to highest since Tuesday despite ETF outflows (Invezz)",
+     "url": "https://invezz.com/en-ae/news/2026/12/17/bitcoin-price-today-rebounds-to-highest-since-tuesday-despite-etf-outflows/"
+    }
+   ]
+  },
+  "wti": {
+   "headline": "WTI原油は80.70ドルと+3.01%、中東のタンカー攻撃で反発",
+   "analysis": "湾岸でのタンカー攻撃と、米国の原油在庫の予想外の減少が支えとなった。1ヶ月は-5.24%と下落基調だが、年初来は+40.57%と高い。",
+   "us_impact_level": "中",
+   "us_impact": "原油の上昇はエネルギー株を押し上げる一方、インフレ懸念から長期金利を押し上げる経路がある。エネルギー株は1日では上昇したが、1週間では大きく下落している。",
+   "sources": [
+    {
+     "title": "Oil prices rise on Middle East tanker attacks (CNBC)",
+     "url": "https://cnbc.com/2026/12/16/oi-price-today-wti-brent-hormuz.html"
+    },
+    {
+     "title": "WTI holds ground amid Gulf tanker attacks, surprise US draw (FXStreet)",
+     "url": "https://fxstreet.com/news/wti-holds-ground-near-7850-amid-gulf-tanker-attacks-surprise-us-draw-202612170109"
+    }
+   ]
+  },
+  "gold": {
+   "headline": "金は3,700.62ドルと+1.24%の反発、下落基調の中の戻り",
+   "analysis": "ドル安と株高の中で買い戻された。1週間は-3.43%、年初来は-14.30%と軟調で、50日線3,890.60、200日線4,295.35を下回る。金利上昇とFRBの利上げ観測が上値を抑える。",
+   "us_impact_level": "小",
+   "us_impact": "金の動きが米国株に与える影響は限定的。実質金利の上昇が株と金の両方の重しになっている構図が続く。",
+   "sources": [
+    {
+     "title": "Daily Gold Trading Report - Thursday, December 17, 2026 (Investorideas)",
+     "url": "https://www.investorideas.com/news/2026/mining/12172-daily-gold-trading-report-thursday-december-17-2026.asp"
+    },
+    {
+     "title": "Gold (XAUUSD) forecast for 17 December 2026 (RoboForex)",
+     "url": "https://roboforex.com/beginners/analytics/forex-forecast/gold/xau-usd-gold-forecast-2026-12-17/"
+    }
+   ]
+  },
+  "platinum": {
+   "headline": "プラチナは1,328.94ドルと+2.99%の反発、年初来は大幅マイナスのまま",
+   "analysis": "年初来は-36.51%、1ヶ月は-8.11%と大きく下落。50日線1,459.27、200日線1,743.49を下回る。工業需要の見通しと金の動きに左右される。",
+   "us_impact_level": "なし",
+   "us_impact": "プラチナの価格が米国株を動かす材料にはならない。米国株への影響は限定的。",
+   "sources": [
+    {
+     "title": "Daily Gold Trading Report - Thursday, December 17, 2026 (Investorideas)",
+     "url": "https://www.investorideas.com/news/2026/mining/12172-daily-gold-trading-report-thursday-december-17-2026.asp"
+    },
+    {
+     "title": "Gold (XAUUSD) forecast for 17 December 2026 (RoboForex)",
+     "url": "https://roboforex.com/beginners/analytics/forex-forecast/gold/xau-usd-gold-forecast-2026-12-17/"
+    }
+   ]
+  },
+  "jgb10y": {
+   "headline": "日本の10年国債利回りは2.667%と+9.6bp上昇、国債増発への警戒",
+   "analysis": "来年度の国債発行が増える見通しへの懸念と、日銀の利上げ観測で利回りが上昇した。1ヶ月は低下しているが、年初来では大きく上昇している。",
+   "us_impact_level": "中",
+   "us_impact": "日本の金利上昇が続くと、日本の投資家が海外債券から資金を戻す可能性がある。米国債の需給への影響は推測の域を出ない。",
+   "sources": [
+    {
+     "title": "USD/JPY slips as 10-year JGB yield climbs (FinScans)",
+     "url": "https://finscans.com/news/2026/12/17/usdjpy-slips-to-16155-as-10-year-jgb-yield-climbs-12-basis"
+    },
+    {
+     "title": "Higher bond yields lift Japanese Yen against Euro despite ECB rate hike (TMGM)",
+     "url": "https://www.tmgm.com/eng/analysis/market-news/article/japanese-yen-gains-against-euro-on-rising-bond-yields-despite-ecb-rate-hike-202612171506"
+    }
+   ]
+  },
+  "ust10y": {
+   "headline": "米10年債利回りは4.987%と+8.4bp上昇、5%の大台に接近",
+   "analysis": "FRBの利上げ観測が強く、利回りは年初来+18.99%と高い水準。株価の急反発の中でも債券売りが続いた。株式への資金シフトが背景にあるとの見方も出ている。",
+   "us_impact_level": "大",
+   "us_impact": "5%を明確に超えると、株式の割高感が強まりハイテク株の重しになりやすい。当面は5%の攻防が、株の戻りの持続力を測る目安となる。",
+   "sources": [
+    {
+     "title": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    },
+    {
+     "title": "Stock market today: Dow pops 1,000 points, Nasdaq gains 4% (CNBC)",
+     "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+    }
+   ]
+  }
+ },
+ "sectors": {
+  "headline": "全11業種が上昇、半導体と情報技術が主導しディフェンシブは出遅れ",
+  "analysis": "上位は半導体の+8.33%と情報技術の+5.71%で、SPYとの差はそれぞれ+5.04ポイント、+2.42ポイント。エヌビディアやAMDが大きく上げ、Lutnick商務長官の議会証言で規制懸念が和らいだことが背景とみられる。次いでエネルギー+2.62%、資本財+2.20%、コミュニケーション+2.13%。下位は生活必需品の+0.34%、ヘルスケア+0.83%で、SPYを下回った。エネルギーは原油の反発が支えとなった。",
+  "rotation": "資金は成長株と景気敏感株に向かい、ディフェンシブは相対的に弱かった。1週間では半導体が+9.34%、情報技術が+4.21%とプラスなのに対し、エネルギー-6.37%、素材-5.20%、生活必需品-2.80%など多くがマイナスで、流れはハイテクへの回帰とみえる。1ヶ月では情報技術は+0.08%と横ばいで、一時的な買い戻しか流れの転換かの判断はまだ早い。",
+  "outlook": "今日は引け後にマイクロンの決算が出ており、時間外では株価が下げているため、半導体とメモリー関連の寄り付きが焦点。長期金利が5%に近づく中、金利に敏感な不動産・公益の動きと、クアドラプルウィッチングによる需給の乱れにも注意。",
+  "sources": [
+   {
+    "title": "Stock market today: Dow pops 1,000 points, Nasdaq gains 4% (CNBC)",
+    "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+   },
+   {
+    "title": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+   },
+   {
+    "title": "Nvidia stock jumps nearly 12% on cloud business model report (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html"
+   }
+  ]
+ },
+ "top_news": {
+  "headline": "AI半導体の規制懸念の後退と、決算で試されるAI投資の採算が株を動かす",
+  "items": [
+   {
+    "title": "商務長官の議会証言でエヌビディアに安心感",
+    "type": "政策・規制",
+    "tickers": [
+     "NVDA",
+     "AMD"
+    ],
+    "what": "12/17、Lutnick商務長官が上院銀行委員会で、エヌビディアの先端チップが中国に流れた問題について3時間超の質疑を受けた。エヌビディアは同社をめぐる懸念が深まらなかったとの受け止めから、大きく上昇した。",
+    "why": "時価総額の大きい半導体株の上昇はナスダックやS&P500への寄与が大きく、AMDなど同業にも波及した。同社は10月の高値から大きく下げていたため、買い戻しも入ったとみられる。",
+    "watch": "議会による追加の聴取や起訴の有無、輸出管理の運用の変更。エヌビディア向けの顧客との収益分配の報道の続報。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "Nvidia stock jumps nearly 12% on cloud business model report (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html"
+     },
+     {
+      "title": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+     }
+    ]
+   },
+   {
+    "title": "マイクロン決算は好調も時間外は下落",
+    "type": "銘柄",
+    "tickers": [
+     "MU"
+    ],
+    "what": "12/17の引け後、マイクロンが2027年度第1四半期の決算を発表した。売上と利益は市場予想を上回り、次の四半期の売上見通しも予想を上回ったが、株価は時間外で下げた。",
+    "why": "年初来で大きく上昇した後の発表で、好決算でも織り込み済みとの見方が出た。メモリー市況の持続性やAI投資の採算への見方が、半導体株全体に波及しやすい。",
+    "watch": "今日の米国市場の寄り付きでのマイクロンの反応と、メモリー関連株への波及。株主還元の拡大の影響。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "Micron revenue grows and guides above estimates, shares fall after hours (StockAnalysis)",
+      "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+     },
+     {
+      "title": "Micron Technology reports record results for Q1 fiscal 2027 (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/technology/articles/micron-technology-inc-reports-record-210100143.html"
+     }
+    ]
+   },
+   {
+    "title": "長期金利5%接近とFRB・ECBの利上げ",
+    "type": "政策・規制",
+    "tickers": [
+     "SPY",
+     "QQQ"
+    ],
+    "what": "米10年債利回りは4.987%に上昇した。ECBは12/17に利上げし、FRBも約1週間前に利上げした。インフレ対応で主要中銀の引き締めが続いている。",
+    "why": "長期金利の上昇は株式の割引率を押し上げ、ハイテク株の評価を圧迫する。急反発の中でも金利が上がったことは、戻りの持続力に疑問を残す。",
+    "watch": "5%の水準での攻防、今日の日銀会合の結果、年明けのFRBの追加利上げの見方。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "Stock market today: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+     },
+     {
+      "title": "Stock market today: Dow pops 1,000 points, Nasdaq gains 4% (CNBC)",
+      "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+     }
+    ]
+   }
+  ]
+ },
+ "external_facts": [
+  {
+   "label": "NVDA 12/17 騰落率",
+   "value": "+11%",
+   "sources": [
+    "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+    "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html"
+   ]
+  },
+  {
+   "label": "AMD 12/17 騰落率",
+   "value": "+11%",
+   "sources": [
+    "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+    "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+   ]
+  },
+  {
+   "label": "新規失業保険申請件数（12/12終了週）",
+   "value": "181,000件",
+   "sources": [
+    "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+    "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+   ]
+  },
+  {
+   "label": "日銀政策金利の予想",
+   "value": "1.50%",
+   "sources": [
+    "https://in.investing.com/news/economy-news/bank-of-japan-preview-december-25-bps-rate-hike-on-tap-outlook-in-focus-5762041",
+    "https://tiomarkets.com/article/boj-interest-rate-decision-december-2026-preview"
+   ]
+  },
+  {
+   "label": "ECB 預金金利",
+   "value": "2.75%",
+   "sources": [
+    "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+    "https://www.tmgm.com/eng/analysis/market-news/article/japanese-yen-gains-against-euro-on-rising-bond-yields-despite-ecb-rate-hike-202612171506"
+   ]
+  }
+ ]
+}

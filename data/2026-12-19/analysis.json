@@ -1,0 +1,399 @@
+{
+ "report_date": "2026-12-19",
+ "us_session_covered": "2026-12-18（金）",
+ "summary": {
+  "headline": "米国株は3日続伸、日銀の利上げは通過し原油高とマイクロン安が交錯",
+  "recent_moves": [
+   "米国株は3日続伸。S&P500は+1.46%の7,301.33、ナスダックは+1.92%の24,888.18、ダウは+1.23%の49,574.63ドルで、いずれも週間で上昇した。",
+   "業種別はコミュニケーション（+2.60%）、エネルギー（+2.35%）、一般消費財（+2.00%）が上位。サイバーセキュリティ株が大きく上昇し、半導体は前日の急騰の後で伸びが鈍った。",
+   "マイクロンは決算が予想を上回ったが、見通しが物足りず大幅安となり、メモリー関連の重しになった。",
+   "日銀は政策金利を1.5%に引き上げたが織り込み済み。日経平均は+1.20%の60,482.35円で6万円台を回復し、ドル円は161.82円と円安のまま。",
+   "中東のタンカー攻撃で原油が週間で上昇し、エネルギー株が買われた。金は-1.15%の3,651.27ドルと下落した。"
+  ],
+  "outlook": [
+   "クリスマス前の短い週で、薄商いの中で値動きが荒くなりやすい。今週の急反発の持続性が試される。",
+   "12/23（水）の米PCE（個人消費支出）物価指数が最大の注目点。上振れれば金利の5%突破が意識されやすい。",
+   "米10年債利回りが5%を超えるかどうか。超えれば株の戻りの重しになる可能性がある。",
+   "中東情勢の悪化で原油が一段高となれば、インフレ懸念から株の重しになりうる。",
+   "アンソロピックのナスダック100組み入れ後の動きなど、年末の需給要因にも注意。"
+  ],
+  "watch_points": [
+   "S&P500の50日線7,439.02と200日線7,379.41",
+   "米10年債利回りの5%",
+   "ドル円の161円台と介入警戒"
+  ],
+  "events": [
+   {
+    "time_jst": "12/21（月）",
+    "event": "ナスダック100の入れ替え（アンソロピックの組み入れ）が反映",
+    "importance": "中"
+   },
+   {
+    "time_jst": "12/23（水）22:30",
+    "event": "米PCE物価指数・7-9月期GDP・耐久財受注（予想ベース）",
+    "importance": "高"
+   },
+   {
+    "time_jst": "12/24（木）",
+    "event": "米国株は短縮取引（クリスマスイブ）",
+    "importance": "低"
+   },
+   {
+    "time_jst": "今週",
+    "event": "中東のタンカー攻撃と原油価格の動き",
+    "importance": "高"
+   }
+  ],
+  "overview_message": "米国株は全面高で3日続伸したが、金利は5%直前、原油はタンカー攻撃で上昇し、半導体はマイクロン安で一服した。"
+ },
+ "instruments": {
+  "nikkei225": {
+   "headline": "日経平均は60,482.35円と+1.20%、8日ぶりに6万円台を回復",
+   "analysis": "日銀の利上げが織り込み済みで通過した安心感と、前日の米ハイテク高を受けて続伸した。終値は50日線61,512.33円と200日線62,625.58円をなお下回り、1年のチャートでは高値圏から調整してきた流れの中の戻り。RSIは52.50で中立圏。",
+   "us_impact_level": "中",
+   "us_impact": "日本株の上昇は米国の半導体高の裏返しで、米国株への波及は限定的。ただしマイクロン株の下落が半導体株の重しになれば、日本株の戻りも続きにくい。",
+   "sources": [
+    {
+     "title": "QUICK Money World 東京市場クロージング",
+     "url": "https://moneyworld.jp/news/detail?id=225257"
+    },
+    {
+     "title": "世界一やさしい投資の学校 日経平均の概況",
+     "url": "https://tbladvisory.com/20261218nk/"
+    },
+    {
+     "title": "株探 マーケット日報",
+     "url": "https://kabutan.jp/news/marketnews/?b=n202612181128"
+    }
+   ]
+  },
+  "jpx400": {
+   "headline": "JPX日経400は35,105.58円と+0.84%、日経平均より戻りは小さい",
+   "analysis": "1週間は+0.06%とほぼ横ばい、1ヶ月は+0.59%。50日線35,566.62円を下回る一方、200日線35,479.71円に近い水準で、レンジ内の動き。",
+   "us_impact_level": "小",
+   "us_impact": "半導体比率が低く、米国株への影響は限定的。",
+   "sources": [
+    {
+     "title": "QUICK Money World 東京市場クロージング",
+     "url": "https://moneyworld.jp/news/detail?id=225257"
+    },
+    {
+     "title": "世界一やさしい投資の学校 日経平均の概況",
+     "url": "https://tbladvisory.com/20261218nk/"
+    }
+   ]
+  },
+  "growth250": {
+   "headline": "グロース250は688.06ポイントと-0.09%、方向感に乏しい",
+   "analysis": "50日線724.64、200日線748.74をいずれも下回り、下落基調は続く。RSIは47.88。国内金利の上昇が新興株の重しになりやすい。",
+   "us_impact_level": "小",
+   "us_impact": "日本の新興株は米国株との連動が弱く、米国株への影響は限定的。",
+   "sources": [
+    {
+     "title": "QUICK Money World 東京市場クロージング",
+     "url": "https://moneyworld.jp/news/detail?id=225257"
+    },
+    {
+     "title": "世界一やさしい投資の学校 日経平均の概況",
+     "url": "https://tbladvisory.com/20261218nk/"
+    }
+   ]
+  },
+  "nk_futures": {
+   "headline": "日経先物は61,450円と+1.54%、1週間では+7.00%と強い",
+   "analysis": "日銀会合後の夜間取引でも買いが優勢。50日線61,474.20円にほぼ並び、200日線62,713.70円は上回れていない。RSIは55.30。",
+   "us_impact_level": "小",
+   "us_impact": "日本時間の夜間は米国市場を先取りする面があり、米国株が崩れれば先物も反落しやすい。米国株への直接の影響は小さい。",
+   "sources": [
+    {
+     "title": "QUICK Money World 東京市場クロージング",
+     "url": "https://moneyworld.jp/news/detail?id=225257"
+    },
+    {
+     "title": "世界一やさしい投資の学校 日経平均の概況",
+     "url": "https://tbladvisory.com/20261218nk/"
+    }
+   ]
+  },
+  "nikkei_vi": {
+   "headline": "日経VIは27.11と-2.09%、低下したがなお高めの水準",
+   "analysis": "日銀の利上げが無難に通過し、株価の上昇とともに警戒感が和らいだ。水準そのものは落ち着いたとは言いにくく、年末のイベントで再び上がる余地がある。",
+   "us_impact_level": "小",
+   "us_impact": "日本の恐怖指数であり、米国株への直接の影響は小さい。ただし米株の急変があれば連動して上がりやすい。",
+   "sources": [
+    {
+     "title": "QUICK Money World 東京市場クロージング",
+     "url": "https://moneyworld.jp/news/detail?id=225257"
+    },
+    {
+     "title": "世界一やさしい投資の学校 日経平均の概況",
+     "url": "https://tbladvisory.com/20261218nk/"
+    }
+   ]
+  },
+  "usdjpy": {
+   "headline": "ドル円は161.82円と+0.19%、日銀の利上げ後も円安が続く",
+   "analysis": "日銀は政策金利を1.5%に引き上げたが、植田総裁が次の利上げを急がない姿勢を示したと受け止められ、円は買われにくかった。50日線159.29円を上回り、RSIは64.20と過熱に近い。為替介入への警戒は残る。",
+   "us_impact_level": "中",
+   "us_impact": "円安は日本の輸出企業の業績には追い風。急な介入で円が急騰すると、円キャリー取引の巻き戻しから米国株の下げ要因になりうる。",
+   "sources": [
+    {
+     "title": "investingLive Morning Kickstart: BOJ hikes",
+     "url": "https://investinglive.com/technical-analysis/morning-kickstart-boj-hikes-rates-the-usd-is-mixed-and-stocks-mixed-too/"
+    },
+    {
+     "title": "Reuters/Investing.com Ueda comments",
+     "url": "https://www.investing.com/news/economy-news/bank-of-japan-governor-uedas-comments-at-news-conference-5094348"
+    }
+   ]
+  },
+  "dow": {
+   "headline": "ダウは49,574.63ドルと+1.23%、3日続伸",
+   "analysis": "ハイテクの戻りに加え、金融・資本財にも買いが広がった。1週間は+1.24%だが1ヶ月は-2.08%で、50日線51,088.50ドルを下回る。",
+   "us_impact_level": "中",
+   "us_impact": "ダウは景気敏感株の比重が高く、買いの広がりを示す。ただ50日線の下での戻りで、持続性は金利次第。",
+   "sources": [
+    {
+     "title": "CNBC Stock market today",
+     "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "Business Upturn US stocks close",
+     "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-rally-at-close-as-s-p-500-dow-and-nasdaq-post-solid-gains/"
+    }
+   ]
+  },
+  "nasdaq": {
+   "headline": "ナスダックは24,888.18と+1.92%、3日間の急反発が続く",
+   "analysis": "1週間は+6.55%。半導体とサイバーセキュリティが戻りを主導した。50日線25,028.00、200日線25,272.37の下にあり、高値からの調整局面は続く。RSIは55.68。",
+   "us_impact_level": "大",
+   "us_impact": "ナスダックは米国株全体の方向を左右する。反発の主役が半導体に偏っており、マイクロンの下落のように個別材料で崩れやすい点には注意が必要。",
+   "sources": [
+    {
+     "title": "CNBC Stock market today",
+     "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "Business Upturn US stocks close",
+     "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-rally-at-close-as-s-p-500-dow-and-nasdaq-post-solid-gains/"
+    }
+   ]
+  },
+  "sp500": {
+   "headline": "S&P500は7,301.33と+1.46%、年初来プラスに復帰",
+   "analysis": "1週間は+3.78%。50日線7,439.02を下回り、200日線7,379.41にも届かない。年末のクアドラプルウィッチングで売買は膨らんだ。",
+   "us_impact_level": "大",
+   "us_impact": "指数の戻りは広い業種に及んだが、200日線を回復できるかが次の焦点。",
+   "sources": [
+    {
+     "title": "CNBC Stock market today",
+     "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "Business Upturn US stocks close",
+     "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-rally-at-close-as-s-p-500-dow-and-nasdaq-post-solid-gains/"
+    }
+   ]
+  },
+  "btc": {
+   "headline": "ビットコインは45,519.61ドルと+1.67%、深い調整の中の小反発",
+   "analysis": "1ヶ月は-29.84%、年初来は-47.98%。50日線60,819.52ドル、200日線68,995.52ドルを大きく下回り、RSIは32.77と売られすぎに近い。ETFからの資金流出が続く一方、ハイテク株高を受けた短期の買い戻しが入った。",
+   "us_impact_level": "小",
+   "us_impact": "暗号資産の下落はリスク資産全般の地合いを映す。米国株への直接の影響は小さいが、関連銘柄には重し。",
+   "sources": [
+    {
+     "title": "Motley Fool Why Bitcoin is up today",
+     "url": "https://www.fool.com/investing/2026/12/17/why-bitcoin-is-up-today/"
+    },
+    {
+     "title": "Invezz Bitcoin price today",
+     "url": "https://invezz.com/en-ae/news/2026/12/17/bitcoin-price-today-rebounds-to-highest-since-tuesday-despite-etf-outflows/"
+    }
+   ]
+  },
+  "wti": {
+   "headline": "WTIは81.02ドルと+0.14%、週間では上昇",
+   "analysis": "中東でのタンカー攻撃の急増で今週は原油が上昇した。1ヶ月は-4.12%、年初来は+41.13%。50日線88.97ドルを下回る。エネルギー株は大きく上昇した。",
+   "us_impact_level": "中",
+   "us_impact": "原油高はエネルギー株を押し上げる一方、インフレ再燃と金利上昇を通じてハイテク株の重しになる。中東情勢が最大の変動要因。",
+   "sources": [
+    {
+     "title": "CNBC Oil prices Brent WTI",
+     "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+    },
+    {
+     "title": "investingLive Oil recap",
+     "url": "https://investinglive.com/commodities/oil-recap-crude-jumps-circa-4-after-at-least-8-tanker-attacks-in-24-hours/"
+    }
+   ]
+  },
+  "gold": {
+   "headline": "金は3,651.27ドルと-1.15%、2週連続で下落へ",
+   "analysis": "米国の利下げ期待が後退し、世界的な利上げ観測も重しとなった。50日線3,880.81ドル、200日線4,288.15ドルを下回り、1年のチャートでは高値から大きく下げている。RSIは42.82。",
+   "us_impact_level": "小",
+   "us_impact": "金安は金利先高観の表れ。米国株への影響は限定的だが、金利が上がれば株の重しにもなる。",
+   "sources": [
+    {
+     "title": "Invezz Gold price today",
+     "url": "https://invezz.com/au/news/2026/12/18/gold-price-today-bullion-falls-below-dollar3700-on-global-rate-hike-fears/"
+    },
+    {
+     "title": "DSIJ Why is gold falling",
+     "url": "https://insights.dsij.in/dsijarticledetail/gold-price-today-slides-over-1-per-cent-on-mcx-why-is-gold-falling-61075"
+    }
+   ]
+  },
+  "platinum": {
+   "headline": "プラチナは1,323.30ドルと-0.05%、ほぼ横ばい",
+   "analysis": "1ヶ月は-7.34%、年初来は-36.78%と弱い。50日線1,452.83ドル、200日線1,739.50ドルを下回る。",
+   "us_impact_level": "なし",
+   "us_impact": "市場規模が小さく、米国株への影響はほとんどない。",
+   "sources": [
+    {
+     "title": "Invezz Gold price today",
+     "url": "https://invezz.com/au/news/2026/12/18/gold-price-today-bullion-falls-below-dollar3700-on-global-rate-hike-fears/"
+    },
+    {
+     "title": "CNBC Oil prices Brent WTI",
+     "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+    }
+   ]
+  },
+  "jgb10y": {
+   "headline": "日本の10年債利回りは2.683%と+1.6bp上昇",
+   "analysis": "日銀が政策金利を1.5%に引き上げたが、総裁が追加利上げのペースに予断を持たない姿勢を示し、利回りの上昇は限定的だった。1週間のリターンは+3.83%と上昇基調。",
+   "us_impact_level": "中",
+   "us_impact": "日本の金利上昇は円高要因。円高が急に進むと世界の株式に売りが波及することがある。",
+   "sources": [
+    {
+     "title": "investingLive Morning Kickstart: BOJ hikes",
+     "url": "https://investinglive.com/technical-analysis/morning-kickstart-boj-hikes-rates-the-usd-is-mixed-and-stocks-mixed-too/"
+    },
+    {
+     "title": "Reuters/Investing.com Ueda comments",
+     "url": "https://www.investing.com/news/economy-news/bank-of-japan-governor-uedas-comments-at-news-conference-5094348"
+    }
+   ]
+  },
+  "ust10y": {
+   "headline": "米10年債利回りは4.981%と-0.8bp、5%直前で足踏み",
+   "analysis": "利回りはほぼ横ばいで、5%の大台を目前に踏みとどまった。1週間は上昇し、金利先高観が根強い。",
+   "us_impact_level": "大",
+   "us_impact": "5%を超えれば株の戻りの重しになりやすく、とくに高バリュエーションのハイテク株に影響する。",
+   "sources": [
+    {
+     "title": "CNBC Stock market today",
+     "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+    },
+    {
+     "title": "Business Upturn US stocks close",
+     "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-rally-at-close-as-s-p-500-dow-and-nasdaq-post-solid-gains/"
+    }
+   ]
+  }
+ },
+ "sectors": {
+  "headline": "コミュニケーションとエネルギーが主導し、全11業種が上昇",
+  "analysis": "上位はコミュニケーション（+2.60%）、エネルギー（+2.35%）、一般消費財（+2.00%）。エネルギーは中東のタンカー攻撃で原油が週間で上昇したことが追い風。一般消費財はレストラン株の決算が好調だった。下位でもヘルスケア（+0.13%）、不動産（+0.20%）は上昇で、情報技術は+1.69%、半導体（SMH）は+0.50%と前日の急騰後で伸びは鈍かった。",
+  "rotation": "景気敏感株（一般消費財・エネルギー・資本財）が強く、ディフェンシブ（ヘルスケア・公益）は出遅れた。リスク選好が続いているが、1週間では半導体が+12.87%、情報技術が+9.11%と突出し、1ヶ月ではコミュニケーションが+7.90%と強い。一方で金融は1ヶ月-3.28%と弱く、反発の持続性には疑問が残る。",
+  "outlook": "次週はPCEの結果で金利が動けば、ハイテクと金融の明暗が分かれやすい。メモリー関連はマイクロンの下落の影響を見極める局面。エネルギーは原油次第。",
+  "sources": [
+   {
+    "title": "Traders Agency: Communication Services leads",
+    "url": "https://tradersagency.com/blog/stock-market-today-communication-services-leads-while-sandp-500-advances-thk95i"
+   },
+   {
+    "title": "CNBC Stock market today",
+    "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+   }
+  ]
+ },
+ "top_news": {
+  "headline": "AI関連の期待先行に、決算と規制の現実が冷や水を浴びせる",
+  "items": [
+   {
+    "title": "マイクロン、決算好調も見通しに失望売り",
+    "type": "銘柄",
+    "tickers": [
+     "MU"
+    ],
+    "what": "マイクロンが12/17引け後に決算を発表し、利益と売上は予想を上回った。ただ来期見通しは予想を小幅に上回る程度にとどまり、翌日の株価は大幅に下落した。ウェルズ・ファーゴは投資判断を引き下げた。",
+    "why": "メモリー価格の上昇がAI投資の恩恵の中心と見られていたため、期待が高い分、見通しの弱さが半導体全体の重しになる。ナスダックへの寄与も大きい。",
+    "watch": "メモリー市況の動向と、他の半導体大手の見通し。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "Opening Bell Daily: Micron earnings",
+      "url": "https://www.openingbelldailynews.com/p/stock-market-outlook-micron-earnings-december-18-2026"
+     },
+     {
+      "title": "Yahoo Finance: Micron stock slumps",
+      "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-slumps-as-wall-street-says-some-guidance-was-underwhelming-171536827.html"
+     }
+    ]
+   },
+   {
+    "title": "サイバーセキュリティ株が急伸",
+    "type": "業界",
+    "tickers": [
+     "CRWD",
+     "ZS",
+     "PANW"
+    ],
+    "what": "ハッキング事件やAIを使ったサイバー攻撃への警戒から、クラウドストライクやパロアルトなどセキュリティ株が大きく上昇した。",
+    "why": "AI関連の中でも半導体以外に資金が向かった動きで、ソフトウェア株全体への買いに波及しうる。",
+    "watch": "上昇が続くか、決算シーズン前の利益確定売りが出るか。",
+    "impact_level": "中",
+    "sources": [
+     {
+      "title": "CNBC Stock market today",
+      "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+     },
+     {
+      "title": "Yahoo Finance Stock market today",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
+     }
+    ]
+   },
+   {
+    "title": "中東でタンカー攻撃が急増、原油とエネルギー株が上昇",
+    "type": "政策・規制",
+    "tickers": [
+     "XLE"
+    ],
+    "what": "イランによるタンカー攻撃が1日で複数件確認され、原油が週間で上昇した。",
+    "why": "原油高はエネルギー株を支える一方、インフレと金利上昇を通じて株全体の重しになる。",
+    "watch": "ホルムズ海峡の通航状況と原油価格、PCEの結果。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "CNBC Oil prices Brent WTI",
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+     },
+     {
+      "title": "investingLive Oil recap",
+      "url": "https://investinglive.com/commodities/oil-recap-crude-jumps-circa-4-after-at-least-8-tanker-attacks-in-24-hours/"
+     }
+    ]
+   }
+  ]
+ },
+ "external_facts": [
+  {
+   "label": "日銀の政策金利",
+   "value": "1.5%",
+   "sources": [
+    "https://investinglive.com/technical-analysis/morning-kickstart-boj-hikes-rates-the-usd-is-mixed-and-stocks-mixed-too/",
+    "https://tbladvisory.com/20261218nk/"
+   ]
+  },
+  {
+   "label": "米国株の週間騰落（ダウ・S&P500・ナスダック）",
+   "value": "全て上昇",
+   "sources": [
+    "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+    "https://businessupturn.com/usa/money/us-markets/us-stocks-rally-at-close-as-s-p-500-dow-and-nasdaq-post-solid-gains/"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,244 @@
+{
+  "report_date": "2026-12-25",
+  "us_session_covered": "2026-12-24（木・クリスマスイブの短縮取引）",
+  "summary": {
+    "headline": "米株は短縮取引で3指数そろって上昇、米中休戦延長が追い風も半導体は規制法案で重い",
+    "recent_moves": [
+      "米国株はクリスマスイブの短縮取引（日本時間12/25 03:00終了）で上昇。ダウは+0.86%の50,539.15ドル、S&P500は+0.71%の7,430.93、ナスダックは+0.63%の25,187.15で、週間でも3指数とも上昇した。米中が貿易休戦の延長で合意したと伝わったことが追い風になった。",
+      "業種別では、メタ・アルファベットが支えたコミュニケーションが+1.21%でトップ。不動産+1.19%、金融+1.04%も強く、半導体（SMH）は-0.67%と唯一のマイナス。AIチップの輸出規制法案にトランプ大統領が署名する意向を示し、半導体株は一時安値をつけた。",
+      "11月のコアPCE（個人消費支出物価指数）は前年比3.4%と約3年ぶりの高水準で、1月のFRB利上げ観測が続いている。米10年債利回りは5.028%（+1.0bp）と5%台を維持した。",
+      "日本株は3日ぶりに反発し、日経平均は+0.70%の60,615.39円。日産が自動車再編報道で急伸した。ドル円は161.911円と162円目前で、薄商いの中で介入警戒が続く。",
+      "原油（WTI）はトランプ大統領がイランへの即時攻撃計画を否定したことで80.93ドル（-0.44%）に下落。ビットコインは+3.05%の48,442ドルと反発したが、年初来では-44.64%のまま。"
+    ],
+    "outlook": [
+      "12/25（木）は米国市場が休場。次の取引は12/28（月）で、年末の薄商いの中、値動きが荒くなりやすい。年末年始の「サンタクロース・ラリー」（12/24〜1/5ごろ）が続くかが焦点。",
+      "AIチップ輸出規制法案の署名時期と、中国の報復措置の有無が半導体株の材料になりやすい。休戦延長の中国側の正式な確認も待たれる。",
+      "1月の利上げがほぼ織り込まれており、12/29 04:00ごろ（日程は要確認）に公表予定のFOMC議事要旨でタカ派色が強ければ、金利の上昇と株の重しにつながる可能性がある。",
+      "米10年債利回りの5%台定着と、ドル円の162円台での政府・日銀の動き（口先介入や実弾介入）に注意。円高方向に振れればナスダック先物や日本株の重しになりうる。",
+      "12/25の米国休場中は、日本・欧州・暗号資産市場のみが動く。ビットコインは12/25 17:00ごろに期限を迎える大型オプションの影響を受けやすい。"
+    ],
+    "watch_points": [
+      "S&P500は200日移動平均線（7,391.33付近）を回復。50日線（7,405.69）も上回っており、定着できるかが焦点。",
+      "米10年債利回り5.0%、ドル円162円、日経平均の200日線（62,670.68円）が目先の節目。"
+    ],
+    "events": [
+      {"time_jst": "12/25（木）", "event": "米国株・債券市場が休場（クリスマス）", "importance": "中"},
+      {"time_jst": "12/28 22:30", "event": "11月の米貿易収支（速報）・12/29 00:30 ダラス連銀製造業景況指数", "importance": "小"},
+      {"time_jst": "12/29 04:00ごろ", "event": "FOMC議事要旨（12/8-9会合分。日程は要確認）", "importance": "高"},
+      {"time_jst": "12/31 22:30", "event": "米新規失業保険申請件数（12/26までの週）", "importance": "中"},
+      {"time_jst": "今週〜年始", "event": "AIチップ輸出規制法案へのトランプ大統領の署名、中国の対応", "importance": "高"}
+    ],
+    "overview_message": "米国株は短縮取引で堅調だったが、金利5%台とAIチップ規制の行方が年末の重しとして残る。"
+  },
+  "instruments": {
+    "nikkei225": {
+      "headline": "米株高と米中休戦延長を受けて3日ぶりに反発し、6万円台を維持した。",
+      "analysis": "日経平均は+0.70%（+418.76円）の60,615.39円で、米国株高と米中の貿易休戦延長、米原油安が好感された。1年のチャートでは62,670.68円の200日線の下、50日線（60,859.89円）に近い水準で、2026年の高値72,831.73円からは調整局面にある。RSIは52.27と中立で、方向感に乏しい。",
+      "us_impact_level": "小",
+      "us_impact": "日本株の反発自体は米国株への影響は限定的。年末の薄商いで、米国休場中の日本株は米国時間の材料が反映されにくい。",
+      "sources": [
+        {"title": "日経平均24日大引け＝3日ぶり反発、418円高の6万615円（株探）", "url": "https://kabutan.jp/news/marketnews/?b=n202612240864"},
+        {"title": "【↑】日経平均 大引け｜ 3日ぶり反発、米株高を受け幅広く買われる (12月24日)（株探）", "url": "https://kabutan.jp/news/marketnews/?b=n202612241033"}
+      ]
+    },
+    "jpx400": {
+      "headline": "日経平均と歩調を合わせて上昇し、200日線の上を保った。",
+      "analysis": "JPX日経400は+0.65%の35,917.55。50日線（35,469.53）と200日線（35,491.13）をいずれも上回り、52週高値38,170.76に向けた戻りの途中。1週間は+4.32%と日経平均より強い。",
+      "us_impact_level": "小",
+      "us_impact": "米国株への影響は限定的。日本の大型・優良株への資金流入は、外国人投資家の日本株への見方の改善を示すが、米国株の需給を左右するほどではない。",
+      "sources": [
+        {"title": "＜マ－ケット日報＞ 2026年12月24日（株探）", "url": "https://kabutan.jp/news/marketnews/?b=n202612241020"},
+        {"title": "【↑】日経平均 大引け（株探）", "url": "https://kabutan.jp/news/marketnews/?b=n202612241033"}
+      ]
+    },
+    "growth250": {
+      "headline": "グロース市場は小幅高にとどまり、戻りは鈍い。",
+      "analysis": "東証グロース250は+0.26%の695.21。50日線（716.42）と200日線（747.59）の下にあり、52週高値852.92とは距離がある。1か月では+7.24%と戻しているが、年初来は+2.05%にとどまる。",
+      "us_impact_level": "なし",
+      "us_impact": "米国株への影響は限定的。国内の個人投資家中心の市場で、米国市場との連動は小さい。",
+      "sources": [
+        {"title": "＜マ－ケット日報＞ 2026年12月24日（株探）", "url": "https://kabutan.jp/news/marketnews/?b=n202612241020"},
+        {"title": "2026年12月24日のマーケット情報", "url": "https://stock.f-frontier.com/2026/12/24/235910/"}
+      ]
+    },
+    "nk_futures": {
+      "headline": "先物は60,700円で、現物との差は小さく、夜間は小動き。",
+      "analysis": "日経225先物は-0.15%（-90円）の60,700円。日中の高値は61,170円まで伸びたが、終値は安値圏で引けた。200日線は62,767.75円で、その下で上値が重い。",
+      "us_impact_level": "小",
+      "us_impact": "先物は米国時間の動きを反映するため、米国休場の12/25は動意に乏しいとみられる。米国株への影響は限定的。",
+      "sources": [
+        {"title": "日経平均24日大引け（株探）", "url": "https://kabutan.jp/news/marketnews/?b=n202612240864"},
+        {"title": "＜マ－ケット日報＞ 2026年12月24日（株探）", "url": "https://kabutan.jp/news/marketnews/?b=n202612241020"}
+      ]
+    },
+    "nikkei_vi": {
+      "headline": "日経VIは23.51に低下し、警戒感はやや和らいだ。",
+      "analysis": "日経VIは-0.26（-1.09%）の23.51。日中は30.75まで上がる場面もあったが、終値では下げ幅を拡大した。52週の範囲は18.77〜66.65で、水準は中程度。株価の戻りとともに、投資家の不安は一服している。",
+      "us_impact_level": "小",
+      "us_impact": "日本株の変動率の低下は、グローバルなリスク選好の改善と整合的。ただし米国のVIXを動かすのは米国市場の材料が中心で、米国株への影響は限定的。",
+      "sources": [
+        {"title": "＜マ－ケット日報＞ 2026年12月24日（株探）", "url": "https://kabutan.jp/news/marketnews/?b=n202612241020"},
+        {"title": "日経平均24日大引け（株探）", "url": "https://kabutan.jp/news/marketnews/?b=n202612240864"}
+      ]
+    },
+    "usdjpy": {
+      "headline": "ドル円は161.911円と162円目前で、介入警戒が続く。",
+      "analysis": "ドル円は+0.06%の161.911円。米PCEが利上げ観測を支え、日銀の追加利上げ後も円は買われにくい。52週高値163.987円に近く、50日線（159.57円）を大きく上回る。年末の薄商いで、当局の口先介入や実弾介入のリスクが意識されている。",
+      "us_impact_level": "中",
+      "us_impact": "急な円高は日本の輸出株やキャリートレード巻き戻しを通じて、米国のハイテク株にも波及しうる。足元は円安が続き、米国株への直接の影響は小さいが、162円台での介入が起きれば短期的な変動要因になる。",
+      "sources": [
+        {"title": "Japanese Yen holds in a range on BoJ uncertainty, intervention risks（FXStreet）", "url": "https://www.fxstreet.com/news/japanese-yen-extends-range-play-amid-looming-intervention-risks-boj-uncertainty-202612240544"},
+        {"title": "Japanese Yen dips towards 162.00 as US data backs Fed tightening bets（FXStreet）", "url": "https://www.fxstreet.com/news/japanese-yen-dips-towards-16200-as-us-data-backs-fed-tightening-bets-202612241132"}
+      ]
+    },
+    "dow": {
+      "headline": "ダウは+0.86%の50,539.15ドルで、金融・資本財が下支えした。",
+      "analysis": "ダウは+432.69ドルの50,539.15ドルで、1週間は+4.79%。米中休戦の延長が好感された。ただし50日線（50,957.09）と200日線（50,876.67）はまだ上にあり、52週高値54,744.33ドルまでは距離がある。",
+      "us_impact_level": "大",
+      "us_impact": "米国の主要指数そのもの。短縮取引で出来高は少なく、上昇の持続力は12/28以降に試される。",
+      "sources": [
+        {"title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains（Reuters via Kitco）", "url": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"},
+        {"title": "Stock market today: Dow, S&P 500 enjoy second straight weekly gain（Yahoo Finance）", "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"}
+      ]
+    },
+    "nasdaq": {
+      "headline": "ナスダックは+0.63%で、メガキャップが支え半導体は重かった。",
+      "analysis": "ナスダック総合は+0.63%の25,187.15。メタやアルファベットなどの大型株が上昇を主導した一方、AIチップ輸出規制法案で半導体株は一時安値をつけた。1週間は+5.47%、1か月は+6.07%と戻しているが、200日線（25,319.78）にはまだ届かない。",
+      "us_impact_level": "大",
+      "us_impact": "米国のハイテク指数そのもの。200日線の回復と、半導体株が規制法案の悪材料を消化できるかが、年末年始の焦点。",
+      "sources": [
+        {"title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains（Reuters via Kitco）", "url": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"},
+        {"title": "Stock market today: Thursday December 24（Yahoo Finance）", "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"}
+      ]
+    },
+    "sp500": {
+      "headline": "S&P500は+0.71%の7,430.93で、200日線を回復して11/13以来の高値で引けた。",
+      "analysis": "S&P500は+52.49ポイントの7,430.93で、11月中旬以来の高い終値。チャートでは200日線（7,391.33）を上回り、50日線（7,405.69）も回復した。12月中旬の安値からの戻りが続くが、10月の高値圏（52週高値7,844.52）との間にはまだ距離がある。",
+      "us_impact_level": "大",
+      "us_impact": "米国株の基準指数。1月利上げが織り込まれる中、200日線の上で定着できるかが重要。出来高が少ない短縮取引での上昇なので、勢いの確認は12/28以降になる。",
+      "sources": [
+        {"title": "S&P 500 hits highest close since Nov. 13 as Dow gains 0.9% on Christmas Eve（MLQ）", "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"},
+        {"title": "Wall Street ends higher on Christmas Eve（Reuters via Kitco）", "url": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"}
+      ]
+    },
+    "btc": {
+      "headline": "ビットコインは+3.05%の48,442ドルと反発したが、センチメントは弱い。",
+      "analysis": "ビットコインは48,441.51ドルで、1週間は+10.15%と反発。ETFへの資金流入の再開、米中休戦、ショートの巻き戻しなどが指摘されるが、決定的な要因は特定されていない。1か月は-20.81%、年初来は-44.64%で、50日線（57,113.96）と200日線（68,506.92）を大きく下回ったまま。",
+      "us_impact_level": "小",
+      "us_impact": "暗号資産の反発は、コインベースなど関連株には追い風。ただし米国株全体への影響は限定的。12/25のオプション期限が短期の値動きを大きくする可能性がある。",
+      "sources": [
+        {"title": "Why Is Crypto Up Today as Bitcoin Gains 1% Before $10B Expiry（Altcoin Buzz）", "url": "https://www.altcoinbuzz.io/why-is-crypto-up-today-bitcoin-options-expiry"},
+        {"title": "Bitcoin price at $47,500 ahead of Christmas options expiry（CryptoTicker）", "url": "https://cryptoticker.io/en/bitcoin-price-47500-etf-inflows-options-expiry/"}
+      ]
+    },
+    "wti": {
+      "headline": "原油はイラン攻撃懸念の後退で下落し、80ドル台前半で推移。",
+      "analysis": "WTIは-0.44%の80.93ドル。トランプ大統領がイランへの即時攻撃計画を否定したことで前日に大きく下げた後、小幅安。1年では年初来+40.97%と高い水準だが、50日線（88.03）と200日線（89.27）を下回り、52週高値119.48ドルからは大きく下がっている。中東の供給リスクは残る。",
+      "us_impact_level": "中",
+      "us_impact": "原油安はインフレ懸念を和らげ、消費関連株には追い風。一方でエネルギー株には逆風になる。中東情勢が再び悪化すれば、原油高が金利上昇につながる点に注意。",
+      "sources": [
+        {"title": "Trump Said There Are no 'Immediate Plans' to Strike Iran. Oil Prices Are Dropping.（Yahoo Finance）", "url": "https://finance.yahoo.com/energy/articles/trump-said-no-immediate-plans-125249419.html"},
+        {"title": "WTI drifts lower below $81.00 as Trump says no near plan to strike Iran（FXStreet/TMGM）", "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/wti-drifts-lower-below-8100-as-trump-says-no-near-plan-to-strike-iran-202612240018"}
+      ]
+    },
+    "gold": {
+      "headline": "金は+0.30%の3,636.51ドル。高金利が重しで戻りは限定的。",
+      "analysis": "金は3,636.51ドルで小幅高。1週間は-0.56%と軟調で、年初来は-15.79%。50日線（3,837.87）と200日線（4,257.18）の下にあり、RSIは43.10と弱め。FRBの利上げ観測、実質金利の上昇、ドル高が重しとして指摘される。",
+      "us_impact_level": "小",
+      "us_impact": "金の弱さは、実質金利の上昇とドル高の裏返し。株式市場にとっては金利上昇の警戒が続いていることを示すが、米国株への直接の影響は限定的。",
+      "sources": [
+        {"title": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind（FXStreet）", "url": "https://www.fxstreet.com/news/gold-gains-ground-above-3-600-but-hawkish-fed-outlook-remains-a-headwind-202612241106"},
+        {"title": "Gold News: Spot Gold Buyers Return, but Firm Yields Test the Rally（FXEmpire）", "url": "https://www.fxempire.com/forecasts/article/gold-news-spot-gold-buyers-return-but-firm-yields-test-the-rally-1655002"}
+      ]
+    },
+    "platinum": {
+      "headline": "プラチナは+2.26%の1,383.30ドルと反発したが、年初来では大幅安のまま。",
+      "analysis": "プラチナは+30.60ドルの1,383.30ドルで、1週間は+7.30%と金より強い。ただし年初来は-33.92%で、50日線（1,427.47）と200日線（1,722.93）の下。52週安値1,220.60ドルからの戻りの途中にある。上昇の個別要因は今回の調査では確認できなかった。",
+      "us_impact_level": "なし",
+      "us_impact": "米国株への影響は限定的。産業用需要の観点から景気の見方の参考にはなるが、動きの理由が確認できておらず、株価への示唆は弱い。",
+      "sources": [
+        {"title": "Precious metals rally across gold, silver, platinum, and palladium（SMM）", "url": "https://news.metal.com/newscontent/OEPT7TU7JR54ROIYG3DEV7WYR5ZUG66PSE4QF3I-precious-metals-rally-across-gold-silver-platinum-and-palladium-the-precious-metals-sector-rises-led-by-zhaojin-gold-buying-sentiment-in-the-spot-silver-market-is-moderate-smm-flash"},
+        {"title": "Gold gains ground above $3,600（FXStreet）", "url": "https://www.fxstreet.com/news/gold-gains-ground-above-3-600-but-hawkish-fed-outlook-remains-a-headwind-202612241106"}
+      ]
+    },
+    "jgb10y": {
+      "headline": "日本の10年債利回りは2.733%と高止まりし、小幅に上昇。",
+      "analysis": "日本の10年債利回りは2.733%（+0.3bp）で、1週間は+5.12%の上昇。年初来では+31.90%（利回りの増減率）と大幅に上がっており、52週高値3.135%からは下にある。日銀の段階的な利上げが続くとの見方が下支え。",
+      "us_impact_level": "小",
+      "us_impact": "日本の金利上昇は、円高方向の圧力を通じて米国の長期金利や株にも波及しうる。ただし足元の動きは小さく、米国株への影響は限定的。",
+      "sources": [
+        {"title": "12月24日日本国債市場：債券先物は126円92銭で取引終了（財経新聞）", "url": "https://www.zaikei.co.jp/article/20261224/884262.html"},
+        {"title": "12月24日日本国債市場（株探）", "url": "https://kabutan.jp/news/marketnews/?b=n202612240883"}
+      ]
+    },
+    "ust10y": {
+      "headline": "米10年債利回りは5.028%と5%台を維持し、株の上値を抑える。",
+      "analysis": "米10年債利回りは5.028%（+1.0bp）で、1か月は+1.70%、年初来は+19.97%（利回りの増減率）。52週高値5.365%には届かないが、5%を超える水準が続く。11月のコアPCEが3.4%と高く、1月の利上げ観測が金利を支えている。",
+      "us_impact_level": "大",
+      "us_impact": "高金利はハイテクなどグロース株の割引率を押し上げる。5%台での定着は株価の重しになりやすく、12/29のFOMC議事要旨が利上げ姿勢を示すか注目される。",
+      "sources": [
+        {"title": "Fed Rate Hike Odds Hit 85% as 10-Year Yield Tops 5%（Pomegra）", "url": "https://pomegra.io/news/fed-rate-hike-odds-hit-85-as-10-year-yield-tops-5"},
+        {"title": "Federal Reserve Still Expected To Raise Rates Next Month（Investing.com）", "url": "https://investing.com/analysis/federal-reserve-is-still-expected-to-raise-rates-next-month-200287831"}
+      ]
+    }
+  },
+  "sectors": {
+    "headline": "コミュニケーションが主導し、不動産・金融も堅調。半導体だけが下落した。",
+    "analysis": "11業種はすべて上昇し、トップはメタとアルファベットが支えたコミュニケーション（+1.21%）。不動産が+1.19%、金融が+1.04%、ヘルスケアが+0.96%と続いた。バンク・オブ・アメリカなど銀行株も堅調だった。一方、半導体（SMH）は-0.67%で、S&P500との差は-1.46ポイント。AIチップ輸出規制法案にトランプ大統領が署名する意向を示したことで、半導体株は一時安値をつけた後、下げ幅を縮めた。",
+    "rotation": "景気敏感（金融+1.04%、資本財+0.65%、素材+0.85%）とディフェンシブ（生活必需品+0.72%、公益+0.78%、ヘルスケア+0.96%）の差は小さく、全面高の様相。短縮取引で薄商いのため、方向感は読みにくい。1週間では、コミュニケーションが+7.73%、エネルギーが+7.20%と強く、1か月ではコミュニケーションが+14.31%で突出。半導体は1週間+0.16%と出遅れており、資金がAIチップから大型プラットフォーム株へ移っている流れが続いている。",
+    "outlook": "年末年始は季節要因（サンタクロース・ラリー）で大型株が買われやすいが、半導体は規制法案の署名と中国の対応が重しになる可能性がある。金利が5%台にあるため、12/29のFOMC議事要旨で利上げ姿勢が強く示されれば、グロース株や不動産が売られやすい。エネルギーは原油の動きとイラン情勢次第。",
+    "sources": [
+      {"title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains（Reuters via Kitco）", "url": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"},
+      {"title": "How Did Meta and Alphabet Lead Communication Services Higher on Christmas Eve?（Kalkine）", "url": "https://kalkine.com/news/general-news/how-did-meta-nasdaqmeta-and-alphabet-lead-communication-services-higher-on-christmas-eve"}
+    ]
+  },
+  "top_news": {
+    "headline": "AIチップの対中規制強化と米中休戦延長が同時に出て、半導体株には逆風、市場全体には追い風になった。",
+    "items": [
+      {
+        "title": "AIチップ輸出規制法案にトランプ氏が署名へ",
+        "type": "政策・規制",
+        "tickers": ["NVDA", "AMD", "MU", "MRVL", "ASML"],
+        "what": "トランプ大統領は12/24、NBCのインタビューで、先端AIチップの対中などへの輸出を厳しくする超党派の輸出管理法案に「届き次第署名する」と述べた。以前は「株価を大きく下げかねない」と警告していた。中国は「後退的な措置」と反発し、報復を示唆している。",
+        "why": "エヌビディアをはじめ半導体大手は中国向け売上の規制が強まり、議会による輸出許可への関与も強まる。半導体はナスダックやS&P500で時価総額の大きい分野で、指数への影響が大きい。装置・メモリーなど関連業種にも波及する。",
+        "watch": "法案への正式な署名の時期と、中国の報復措置（レアアース規制など）の内容。署名後の半導体株の反応を12/28以降に確認したい。",
+        "impact_level": "大",
+        "sources": [
+          {"title": "Trump says he'll sign sweeping AI chips export bill（Yahoo Finance）", "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html"},
+          {"title": "Trump says he will sign export controls bill into law（CBS News）", "url": "https://cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law"}
+        ]
+      },
+      {
+        "title": "米中が貿易休戦を2027年7月まで延長",
+        "type": "政策・規制",
+        "tickers": ["MP", "USAR"],
+        "what": "米中は貿易休戦の延長で合意したと12/24に伝わり、期限は2027年7月10日までとされる。中国側の正式な確認はまだない。レアアース関連株はこの報道を受けて売られた。",
+        "why": "1月の関税引き上げ懸念が後退し、S&P500全体の追い風になった。中国と取引の多い大型株（ハイテク・素材・資本財）に追い風。一方、供給網の代替を見込んでいたレアアース関連の銘柄には逆風になる。",
+        "watch": "中国政府による休戦延長の公式な確認と、チップ規制法案への報復との兼ね合い。休戦が崩れるリスクは残る。",
+        "impact_level": "大",
+        "sources": [
+          {"title": "US Stocks Close Higher on Christmas Eve as Trade Truce Extension Eases Tensions", "url": "https://tldrdailynews.com/news/top-news/markets/us-stocks-close-higher-on-christmas-eve-as-trade-truce-extension-eases-tensions-xjtmcxvala"},
+          {"title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains（Reuters via Kitco）", "url": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"}
+        ]
+      },
+      {
+        "title": "アンスロピック（ANT）が上場後高値圏を維持",
+        "type": "銘柄",
+        "tickers": ["ANT", "NVDA", "GOOGL"],
+        "what": "アンスロピックは11/19に上場し、12/21にナスダック100に採用された。12/24も上昇し、上場後の高値をつけた。12/15にはロックアップ解除で内部者が売却可能となり、1月と2月にも解除が予定されている。",
+        "why": "AI関連の大型新規上場として、ナスダック100での需給や、AI投資のセンチメントを映す存在になっている。株価が崩れれば、AI関連株全体の評価に影響しうる。一方でロックアップ解除による売り圧力も意識される。",
+        "watch": "1月・2月のロックアップ解除の日程と、AI投資の採算をめぐる見方。個別の株価材料は流動的で、確認が取れていない点もある。",
+        "impact_level": "中",
+        "sources": [
+          {"title": "Wall Street ends higher on Christmas Eve（Reuters via Kitco）", "url": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"},
+          {"title": "Dec. 15 Could Be a Huge Day for Anthropic Stock（Motley Fool）", "url": "https://www.fool.com/investing/2026/12/14/dec-15-could-be-a-huge-day-for-anthropic-stock/"}
+        ]
+      }
+    ]
+  },
+  "external_facts": [
+    {"label": "11月コアPCE前年比", "value": "3.4%", "sources": ["https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html", "https://stablecoininsider.org/november-2026-pce-inflation-3-8-percent/"]},
+    {"label": "FRB1月会合の利上げ織り込み確率（CME FedWatch）", "value": "85%", "sources": ["https://pomegra.io/news/fed-rate-hike-odds-hit-85-as-10-year-yield-tops-5", "https://investing.com/analysis/federal-reserve-is-still-expected-to-raise-rates-next-month-200287831"]}
+  ],
+  "x_sentiment": "暗号資産のコミュニティでは恐怖・強欲指数が低水準で、反発にも慎重な声が目立つ。12/25のオプション期限を警戒する投稿が多い。"
+}

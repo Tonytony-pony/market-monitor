@@ -1,0 +1,409 @@
+{
+ "report_date": "2026-12-26",
+ "us_session_covered": "2026-12-24（木・短縮取引。12/25は休場）",
+ "summary": {
+  "headline": "クリスマスイブの米株は広く上昇、半導体だけ出遅れ",
+  "recent_moves": [
+   "米国株は短縮取引で主要3指数がそろって上昇（S&P500は+0.71%の7,430.93、ダウは+0.86%の50,539.15ドル、ナスダックは+0.63%）。米中貿易休戦の延長が支えとみられる",
+   "セクター別では11業種のうち通信、不動産、金融が上位。半導体（SMH）は-0.67%と唯一下落し、対中輸出規制法の不透明感が重しになった",
+   "日本株は12/25に小反落（日経平均は60,245.04円、-0.61%）。日経VIは21.21へ低下し、不安心理は和らいだ",
+   "米10年債利回りは5.028%と5%台を維持。原油は80.93ドルへ下落し、インフレ懸念の後退要因になっている"
+  ],
+  "outlook": [
+   "米国市場は12/28（月）に通常取引へ戻る。年末の薄商いで、小さな材料でも値が動きやすい",
+   "半導体の対中輸出規制法に大統領が署名するかが焦点。署名されれば半導体株の重しになる可能性",
+   "米10年債利回りが5%を保てるかが、成長株の戻りの持続性を左右しやすい",
+   "S&P500は200日線を回復した直後で、戻りが続くか、いったん押されるかを見る局面"
+  ],
+  "watch_points": [
+   "S&P500の200日線（約7,391）を維持できるか",
+   "ナスダックの200日線（約25,320）を上抜けるか",
+   "米10年債利回り5%の攻防",
+   "ドル円162円台での為替介入への警戒"
+  ],
+  "events": [
+   {
+    "time_jst": "12/28（月）23:30",
+    "event": "米国株の通常取引再開（クリスマス休場明け）",
+    "importance": "中"
+   },
+   {
+    "time_jst": "今週",
+    "event": "半導体の対中輸出規制法への大統領署名の有無",
+    "importance": "高"
+   },
+   {
+    "time_jst": "今週",
+    "event": "年末のポジション調整・薄商い（出来高細り）",
+    "importance": "中"
+   },
+   {
+    "time_jst": "12/29以降",
+    "event": "米国の週次経済指標・国債入札（日程は公式カレンダーで要確認）",
+    "importance": "中"
+   }
+  ],
+  "overview_message": "米株は年末の短縮取引で広く買われたが、半導体は規制法の不透明感で出遅れた。"
+ },
+ "instruments": {
+  "nikkei225": {
+   "headline": "クリスマスの薄商いで小反落、上値の重い展開",
+   "analysis": "日経平均は60,245.04円（-0.61%）と小幅に反落した。AI・半導体関連株の売りが続いた直前の流れを引きずったとみられる。チャートでは200日線（約62,690円）の下、50日線（約60,710円）近辺で推移しており、1年の高値（72,831.73円）からの調整局面の中の戻りの途中にある。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。海外勢の不在で出来高が細る休日の動きで、米国株を動かす材料は乏しい。ただし半導体株の下げが東京にも波及しており、米半導体株の動きと連動しやすい点は意識される。",
+   "sources": [
+    {
+     "title": "日経平均 大引け 12月23日（みんかぶ）",
+     "url": "https://s.minkabu.jp/news/4691214"
+    },
+    {
+     "title": "日経平均 大引け 12月22日（みんかぶ）",
+     "url": "https://minkabu.jp/news/4690301"
+    }
+   ]
+  },
+  "jpx400": {
+   "headline": "日経平均より底堅く、1週間では上昇が目立つ",
+   "analysis": "JPX日経400は35,823.85円（-0.26%）と小幅安。週間では+2.19%、1か月では+4.85%と日経平均より堅調で、チャートでも50日線・200日線の上で推移している。半導体比率が低く、AI関連株の売りの影響が小さかったとみられる。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。国内の大型株中心の指数で、米株への波及経路は乏しい。",
+   "sources": [
+    {
+     "title": "日経平均 大引け 12月23日（みんかぶ）",
+     "url": "https://s.minkabu.jp/news/4691214"
+    },
+    {
+     "title": "日経平均 大引け 12月22日（みんかぶ）",
+     "url": "https://minkabu.jp/news/4690301"
+    }
+   ]
+  },
+  "growth250": {
+   "headline": "新興株は-1.29%と売られ、戻りが鈍い",
+   "analysis": "東証グロース250は686.23（-1.29%）。1か月では+5.51%と戻したが、50日線（約714.5）と200日線（約747.3）をいずれも下回っており、1年のレンジの下側にとどまる。リスク選好は限定的とみられる。",
+   "us_impact_level": "なし",
+   "us_impact": "米国株への影響はほぼなし。日本の個人投資家中心の新興市場で、米国株との連動性は低い。",
+   "sources": [
+    {
+     "title": "日経平均 大引け 12月23日（みんかぶ）",
+     "url": "https://s.minkabu.jp/news/4691214"
+    },
+    {
+     "title": "日経平均 大引け 12月22日（みんかぶ）",
+     "url": "https://minkabu.jp/news/4690301"
+    }
+   ]
+  },
+  "nk_futures": {
+   "headline": "先物は60,240円とほぼ横ばい",
+   "analysis": "日経225先物は60,240円（-0.02%）で、現物の終値とほぼ同水準だった。週間では-0.74%だが、1か月では+6.32%。50日線（約60,738円）の手前で上値が重い。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。次の米国取引日の日本時間の動きが、米株の方向を後追いする形になりやすい。",
+   "sources": [
+    {
+     "title": "日経平均 大引け 12月23日（みんかぶ）",
+     "url": "https://s.minkabu.jp/news/4691214"
+    },
+    {
+     "title": "日経平均 大引け 12月22日（みんかぶ）",
+     "url": "https://minkabu.jp/news/4690301"
+    }
+   ]
+  },
+  "nikkei_vi": {
+   "headline": "日経VIは21.21へ低下、不安心理は和らぐ",
+   "analysis": "日経VIは21.21（-9.78%、-2.30）と大きく低下した。1年の高値は66.65、安値は18.77で、現在の水準は安値寄りで、日本株の先行き不安は後退している。なお水準の評価は公式値のみに基づく。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。日本株のボラティリティ低下はリスク回避の後退を示すが、米株のVIXとは別の指標。",
+   "sources": [
+    {
+     "title": "日経平均 大引け 12月23日（みんかぶ）",
+     "url": "https://s.minkabu.jp/news/4691214"
+    },
+    {
+     "title": "日経平均 大引け 12月22日（みんかぶ）",
+     "url": "https://minkabu.jp/news/4690301"
+    }
+   ]
+  },
+  "usdjpy": {
+   "headline": "ドル円は高値圏で底堅い",
+   "analysis": "ドル円は161.911円（+0.06%）。BOJが利上げしても円安圧力が続き、1年の高値圏（163.987円）に近い水準にある。チャートでは50日線・200日線（いずれも約159円台）を上回り、上昇基調が続いている。",
+   "us_impact_level": "中",
+   "us_impact": "円安は日本の輸出企業の収益にプラスだが、米国株への直接の影響は小さい。162円台を超えて円安が進むと、為替介入への警戒が意識されやすい。",
+   "sources": [
+    {
+     "title": "Bank of Japan lifts rates (stockanalysis)",
+     "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
+    },
+    {
+     "title": "BOJ hiked (BabyPips)",
+     "url": "https://babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
+    }
+   ]
+  },
+  "dow": {
+   "headline": "ダウは+0.86%の50,539.15ドルへ上昇",
+   "analysis": "ダウは50,539.15ドル（+0.86%）と、短縮取引だったクリスマスイブに上昇した。週間では+4.79%と強い。米中貿易休戦の延長やハイテク株の戻りが追い風になったとみられる。1年の高値（54,744.33ドル）までは距離があり、50日線・200日線の付近でのもみ合い。",
+   "us_impact_level": "大",
+   "us_impact": "米国株市場そのものの動き。休戦延長による不透明感の後退が、景気敏感株を含めた広い買いにつながった。",
+   "sources": [
+    {
+     "title": "AP: Wall Street drifts higher in its last full day of trading this week",
+     "url": "https://www.ctvnews.ca/business/article/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week/"
+    },
+    {
+     "title": "AP via ITV: Wall Street drifts in its last full day of trading this week",
+     "url": "https://www.itv.com/news/2026-12-23/wall-street-drifts-in-its-last-full-day-of-trading-this-week"
+    },
+    {
+     "title": "The US and China give their trade truce another six months (TMGM)",
+     "url": "https://www.tmgm.com/ar/analysis/market-news/article/the-us-and-china-give-their-trade-truce-another-six-months-202612232209"
+    }
+   ]
+  },
+  "nasdaq": {
+   "headline": "ナスダックは+0.63%、200日線に接近",
+   "analysis": "ナスダック総合は25,187.15（+0.63%）。週間では+5.47%と強く、200日線（約25,320）に迫る位置まで戻した。ただし1年の高値（27,722.75）とは距離があり、戻りが続くかは200日線を上抜けるかが焦点になる。",
+   "us_impact_level": "大",
+   "us_impact": "半導体株が重い一方、通信などが支え、指数としては上昇した。半導体の輸出規制法を巡る不透明感が残る。",
+   "sources": [
+    {
+     "title": "AP: Wall Street drifts higher in its last full day of trading this week",
+     "url": "https://www.ctvnews.ca/business/article/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week/"
+    },
+    {
+     "title": "AP via ITV: Wall Street drifts in its last full day of trading this week",
+     "url": "https://www.itv.com/news/2026-12-23/wall-street-drifts-in-its-last-full-day-of-trading-this-week"
+    },
+    {
+     "title": "Congress just made it harder to sell Nvidia chips to China (OPB)",
+     "url": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/"
+    }
+   ]
+  },
+  "sp500": {
+   "headline": "S&P500は+0.71%の7,430.93、200日線を回復",
+   "analysis": "S&P500は7,430.93（+0.71%）。週間で+5.32%と強く、200日線（約7,391）を上回って引けた。チャートでは12月の安値から急反発した形で、1年の高値（7,844.52）を目指す途中。出来高は薄い。",
+   "us_impact_level": "大",
+   "us_impact": "全体の方向を示す指標。年末の薄商いで、小さな材料にも値が動きやすい点には注意が必要。",
+   "sources": [
+    {
+     "title": "AP: Wall Street drifts higher in its last full day of trading this week",
+     "url": "https://www.ctvnews.ca/business/article/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week/"
+    },
+    {
+     "title": "AP via ITV: Wall Street drifts in its last full day of trading this week",
+     "url": "https://www.itv.com/news/2026-12-23/wall-street-drifts-in-its-last-full-day-of-trading-this-week"
+    },
+    {
+     "title": "The US and China give their trade truce another six months (TMGM)",
+     "url": "https://www.tmgm.com/ar/analysis/market-news/article/the-us-and-china-give-their-trade-truce-another-six-months-202612232209"
+    }
+   ]
+  },
+  "btc": {
+   "headline": "ビットコインは49,428.66ドルで戻りを試す",
+   "analysis": "ビットコインは49,428.66ドル（+0.49%）。週間では+10.40%と戻したが、1か月では-17.27%、年初来では-43.51%と下落トレンドの中にある。50日線（約56,598ドル）が上値の目安。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。暗号資産の下落はリスク資産全般の弱さと同時に起きやすいが、現時点で株への波及は小さい。",
+   "sources": [
+    {
+     "title": "Bitcoin Price Today: BTC Holds Near $46,500 as ETF Outflows Pause (BBN)",
+     "url": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-holds-near-46-500-as-etf-outflows-pause-and-extreme-fear-lingers-before-christmas"
+    },
+    {
+     "title": "Bitcoin Price December 2026",
+     "url": "https://originalpricing.com/bitcoin-price/"
+    }
+   ]
+  },
+  "wti": {
+   "headline": "WTIは80.93ドルへ小幅安、原油安が米株を支援",
+   "analysis": "WTIは80.93ドル（-0.44%）。イラン情勢を巡り軍事行動が当面ないとの見方が広がり、直前に原油が下がった流れが続いた。年初来では+40.97%と高いが、50日線（約88.0ドル）を下回っている。",
+   "us_impact_level": "中",
+   "us_impact": "原油安はインフレ懸念の後退と消費者負担の軽減につながり、米国株には追い風。エネルギー株には逆風になる。",
+   "sources": [
+    {
+     "title": "Oil prices settle lower after Trump rules out immediate military action against Iran",
+     "url": "https://gvwire.com/2026/12/23/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran/"
+    },
+    {
+     "title": "Crude futures settle lower (Xinhua/The Star)",
+     "url": "https://www.thestar.com.my/news/world/2026/12/24/crude-futures-settle-lower"
+    }
+   ]
+  },
+  "gold": {
+   "headline": "金は3,636.51ドルで下げ止まり",
+   "analysis": "金は3,636.51ドル（+0.30%）。年初来では-15.79%で、200日線（約4,257ドル）を大きく下回る。原油安や弱めの米経済指標を受けて買い戻しが入ったとみられる。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。金の下落基調は安全資産需要の弱さを示すが、直接の波及は小さい。",
+   "sources": [
+    {
+     "title": "Kitco: Precious metals recover as Wall Street rallies",
+     "url": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us"
+    },
+    {
+     "title": "Crude futures settle lower",
+     "url": "https://www.thestar.com.my/news/world/2026/12/24/crude-futures-settle-lower"
+    }
+   ]
+  },
+  "platinum": {
+   "headline": "プラチナは+2.26%、週間では+7.30%と強い",
+   "analysis": "プラチナは1,383.30ドル（+2.26%）。週間で+7.30%と堅調だが、年初来では-33.92%と大きく下げた水準にある。50日線（約1,427ドル）の手前で、戻りが続くかが焦点。",
+   "us_impact_level": "なし",
+   "us_impact": "米国株への影響はほぼなし。産業用需要の見方は変わりうるが、株式市場との関連は薄い。",
+   "sources": [
+    {
+     "title": "Kitco: Precious metals recover as Wall Street rallies",
+     "url": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us"
+    },
+    {
+     "title": "Crude futures settle lower",
+     "url": "https://www.thestar.com.my/news/world/2026/12/24/crude-futures-settle-lower"
+    }
+   ]
+  },
+  "jgb10y": {
+   "headline": "日本10年債利回りは2.722%、小幅低下",
+   "analysis": "日本の10年債利回りは2.722%（-1.1bp）。BOJの利上げを経た後も高水準で、1年の高値（3.135%）と安値（2.044%）の間にある。年初来では大きく上昇している。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。日本の金利上昇は円高要因となり、急な円高は日本の投資家による米債・米株の売りにつながりうる点が長期的な注意点。",
+   "sources": [
+    {
+     "title": "Bank of Japan lifts rates (stockanalysis)",
+     "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/"
+    },
+    {
+     "title": "BOJ hiked (BabyPips)",
+     "url": "https://babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
+    }
+   ]
+  },
+  "ust10y": {
+   "headline": "米10年債利回りは5.028%、小幅上昇",
+   "analysis": "米10年債利回りは5.028%（+1.0bp）。1年の高値（5.365%）より低いが、5%台を維持しており、株式のバリュエーションの重しになりうる。1週間では上昇した。",
+   "us_impact_level": "大",
+   "us_impact": "高金利は成長株への逆風。5%を割り込むかどうかが株式の注目点で、年末の薄商いでは債券の動きが増幅されやすい。",
+   "sources": [
+    {
+     "title": "AP: Wall Street drifts higher in its last full day of trading this week",
+     "url": "https://www.ctvnews.ca/business/article/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week/"
+    },
+    {
+     "title": "AP via ITV: Wall Street drifts in its last full day of trading this week",
+     "url": "https://www.itv.com/news/2026-12-23/wall-street-drifts-in-its-last-full-day-of-trading-this-week"
+    }
+   ]
+  }
+ },
+ "sectors": {
+  "headline": "通信・不動産・金融が牽引、半導体だけが下落",
+  "analysis": "12/24の米国市場では、通信（+1.21%）、不動産（+1.19%）、金融（+1.04%）が上位だった。半導体（SMH、-0.67%）は唯一下落し、SPYとの差も約-1.46ポイントと最も劣った。対中輸出規制法を受けた売りの余波とみられる。情報技術（+0.45%）は上昇したが、指数には届かなかった。",
+  "rotation": "景気敏感（金融・資本財・素材）もディフェンシブ（ヘルスケア・生活必需品・公益）もそろって上昇し、広い買いだった。週間では通信（+5.63%）やエネルギー（+4.83%）が強く、1か月ではハイテクと通信が先行しており、半導体は1か月で+11.42%と上げた後の週間で-2.70%と調整している。グロースの勢いはやや鈍り、広がりのある上昇に変わりつつある。",
+  "outlook": "次は半導体が規制法の影響をどこまで織り込むかが焦点。金利は5%台で、利回りが上がると通信・ハイテクなどのグロースに逆風となりうる。原油安はエネルギー株の重しになる一方、消費関連には追い風。",
+  "sources": [
+   {
+    "title": "AP: Wall Street drifts higher in its last full day of trading this week",
+    "url": "https://www.ctvnews.ca/business/article/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week/"
+   },
+   {
+    "title": "Congress just made it harder to sell Nvidia chips to China (OPB)",
+    "url": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/"
+   },
+   {
+    "title": "The US and China give their trade truce another six months (TMGM)",
+    "url": "https://www.tmgm.com/ar/analysis/market-news/article/the-us-and-china-give-their-trade-truce-another-six-months-202612232209"
+   }
+  ]
+ },
+ "top_news": {
+  "headline": "半導体の対中規制と米中休戦、相反する政策材料が米株を動かした",
+  "items": [
+   {
+    "title": "AI半導体の対中輸出規制法が議会を通過",
+    "type": "政策・規制",
+    "tickers": [
+     "NVDA",
+     "AMD",
+     "AVGO"
+    ],
+    "what": "議会は先進AI半導体の対中販売に新たな許可制と制限を課す法案を可決し、大統領の署名待ちとなっている。可決直後は半導体株が大きく売られ、その後に反発した。",
+    "why": "NVIDIAなど半導体大手は指数への寄与が大きい。中国向け売上の制約は業績見通しに響き、装置メーカーなど関連業種にも波及する。半導体ETF（SMH）は週間で下落した。",
+    "watch": "大統領が署名するか、中国側がどう反応するか。次の決算（2月ごろ）での中国売上の見通しも注目点。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "Congress just made it harder to sell Nvidia chips to China (OPB)",
+      "url": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/"
+     },
+     {
+      "title": "US Congress passes sweeping chip export controls targeting China (SCMP)",
+      "url": "https://scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature"
+     }
+    ]
+   },
+   {
+    "title": "米中貿易休戦が6か月延長",
+    "type": "政策・規制",
+    "tickers": [],
+    "what": "米国と中国は貿易休戦（釜山合意）を6か月延ばすことで合意した。期限は2027年7月に先送りされた。",
+    "why": "関税再引き上げのリスクが当面後退し、景気敏感株や輸出企業の不透明感が和らぐ。一方で、半導体の輸出規制法がこの合意に水を差す可能性が残る。",
+    "watch": "中国当局の正式な確認と、規制法への対応。休戦の細部に関する追加の発表。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "The US and China give their trade truce another six months (TMGM)",
+      "url": "https://www.tmgm.com/ar/analysis/market-news/article/the-us-and-china-give-their-trade-truce-another-six-months-202612232209"
+     },
+     {
+      "title": "Trump administration says US and China agreed to extend trade truce (KTAR)",
+      "url": "https://ktar.com/national-news/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months"
+     }
+    ]
+   },
+   {
+    "title": "原油安とイラン情勢の落ち着き",
+    "type": "業界",
+    "tickers": [
+     "XLE"
+    ],
+    "what": "トランプ大統領がイランへの即時の軍事行動を否定したことを受け、原油先物は直前に大きく下落した。WTIは80ドル台にある。",
+    "why": "原油安はインフレ懸念を和らげ、消費関連株には追い風、エネルギー株には逆風になる。長期金利が高い中で、物価見通しを左右する材料。",
+    "watch": "イラン情勢の続報と、在庫統計。原油が50日線（約88ドル）を下回ったままか。",
+    "impact_level": "中",
+    "sources": [
+     {
+      "title": "Oil prices settle lower after Trump rules out immediate military action against Iran",
+      "url": "https://gvwire.com/2026/12/23/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran/"
+     },
+     {
+      "title": "Crude futures settle lower (Xinhua/The Star)",
+      "url": "https://www.thestar.com.my/news/world/2026/12/24/crude-futures-settle-lower"
+     }
+    ]
+   }
+  ]
+ },
+ "external_facts": [
+  {
+   "label": "米中貿易休戦の延長期限",
+   "value": "2027年7月10日",
+   "sources": [
+    "https://www.tmgm.com/ar/analysis/market-news/article/the-us-and-china-give-their-trade-truce-another-six-months-202612232209",
+    "https://primexbt.com/news/u-s-and-china-extend-trade-truce-by-six-months-to-july-10/"
+   ]
+  },
+  {
+   "label": "BOJの政策金利",
+   "value": "1.5%",
+   "sources": [
+    "https://stockanalysis.com/news/boj-raises-rates-december-2026/",
+    "https://babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
+   ]
+  }
+ ],
+ "x_sentiment": "取得できなかったため省略。"
+}

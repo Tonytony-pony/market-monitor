@@ -1,0 +1,184 @@
+{
+  "report_date": "2026-12-29",
+  "us_session_covered": "2026-12-28（月）",
+  "summary": {
+    "headline": "中国向けAI半導体規制と米のキューバ攻撃報道で米株は小幅安、金・ビットコインも下落",
+    "recent_moves": [
+      "米国株は12/28（月）に小幅安。S&P500は7,418.97（-0.16%）、ダウは50,481.92（-0.11%）、ナスダックは25,090.63（-0.38%）で、クリスマス明けの薄商いのなか、ハイテクが相対的に弱かった。",
+      "中国向けAI半導体の輸出規制を強める法案をめぐり、エヌビディアやマイクロンなど半導体大手に売りが先行した。報道では大統領が署名しない姿勢との見方も出ており、扱いは流動的。",
+      "米軍によるキューバ攻撃が報じられ、寄り付きで航空株やクルーズ株が売られた（本件は主に1つの報道に基づくため、続報の確認が必要）。",
+      "セクター別では、半導体ETF（SMH）が+0.72%、エネルギー（XLE）が+0.35%、生活必需品（XLP）が+0.31%と上位。コミュニケーション（XLC）は-0.87%、一般消費財（XLY）は-0.42%で下位だった。",
+      "日経平均は59,947.27円（-0.49%）で反落。日経225先物は60,750円（+1.15%）、ドル円は162.72円（+0.50%）と円安が進んだ。金は-1.15%、ビットコインは-0.98%、WTIは-0.90%と、商品・暗号資産は軟調だった。"
+    ],
+    "outlook": [
+      "中国向けAI半導体規制法案の署名・失効の行方が、エヌビディアなど半導体株の材料として意識されやすい。中国側の対抗措置（レアアースなど）の報道にも注意。",
+      "米・キューバをめぐる地政学リスクの続報が、航空・クルーズ株や原油の変動要因になる可能性がある。",
+      "年末の薄商いで、ヘッドラインへの反応が通常より大きくなりやすい。サンタクロース・ラリーの期間中だが、初日の寄り付きは弱かった。",
+      "ドル円は162円台で、1年のレンジ上限に近づいている。円安の進行は日本株には追い風だが、介入警戒も意識されやすい。",
+      "米10年債利回りは5.03%と高水準で推移しており、株式の上値を抑える要因として引き続き注視する。"
+    ],
+    "watch_points": [
+      "S&P500は200日線付近での攻防（チャート上は長期線をいったん回復した状態）",
+      "ナスダックは200日線に接近。上抜けできるかが焦点",
+      "日経平均は6万円の節目と、チャート上の1年SMA付近の下値が支え"
+    ],
+    "events": [
+      {"time_jst": "12/30（水）", "event": "FOMC議事要旨（12月会合分）", "importance": "高"},
+      {"time_jst": "今週", "event": "経済指標・決算は少ない週（新規失業保険申請件数など）", "importance": "中"},
+      {"time_jst": "今週", "event": "中国向けAI半導体規制法案の署名・失効の判断と、中国の対抗措置", "importance": "高"},
+      {"time_jst": "1/2（金）ごろ", "event": "同法案が成立する見込みの時期（報道ベース）", "importance": "中"}
+    ],
+    "overview_message": "米株は半導体規制と地政学リスクで小幅安、円安と米長期金利の高止まりが続く。"
+  },
+  "instruments": {
+    "nikkei225": {
+      "headline": "6万円を挟んだ小幅反落で、1年のなかでは下落トレンドのレンジ下限に近い",
+      "analysis": "日経平均は59,947.27円（-0.49%）で反落した。チャートでは6月ごろの高値圏から下落し、200日線（約62,719円）を下回ったまま、安値圏でのレンジ推移している。RSIは49.3で中立圏。",
+      "us_impact_level": "小",
+      "us_impact": "米国株への影響は限定的。日本株の小幅な動きは米株の材料にはなりにくく、むしろ米半導体規制の流れが東京の半導体株に波及する側。",
+      "sources": [{"title": "Stock market today: Dow, S&P 500, Nasdaq slip (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"}, {"title": "日経平均 大引け 12月25日（みんかぶ）", "url": "https://minkabu.jp/news/4693306"}]
+    },
+    "jpx400": {
+      "headline": "JPX日経400は小幅続伸し、大型株より底堅い",
+      "analysis": "JPX日経400は35,871（+0.13%）と小幅高。週間では+1.31%、1ヶ月では+4.26%で、日経平均より堅調。RSIは55.6、50日線（約35,440）の上で推移している。",
+      "us_impact_level": "なし",
+      "us_impact": "米国株への影響は限定的。国内株の内需・バリュー寄りの動きで、米株との連動は弱い。",
+      "sources": [{"title": "Stock market today (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"}, {"title": "日経平均 大引け 12月25日（livedoor）", "url": "https://news.livedoor.com/article/detail/33154778/"}]
+    },
+    "growth250": {
+      "headline": "グロース250は反発したが、50日線・200日線の下で戻りは鈍い",
+      "analysis": "東証グロース250は692.05（+0.85%）で反発。ただし50日線（約713）と200日線（約747）をともに下回っており、週間では-0.97%。",
+      "us_impact_level": "なし",
+      "us_impact": "米国株への影響は限定的。新興株は国内の個人投資家中心で、米株とは直接のつながりが薄い。",
+      "sources": [{"title": "Stock market today (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"}, {"title": "日経平均 大引け 12月25日（みんかぶ）", "url": "https://minkabu.jp/news/4693306"}]
+    },
+    "nk_futures": {
+      "headline": "日経225先物は現物を上回って上昇し、反発を先取りする形",
+      "analysis": "日経225先物は60,750円（+1.15%）。現物の59,947.27円（-0.49%）と逆方向で、先物が現物より高い水準にある。夜間取引で円安が追い風になった可能性がある。",
+      "us_impact_level": "小",
+      "us_impact": "米国株への影響は限定的。ただし先物の上昇は、米株の底堅さと円安を映している可能性がある。",
+      "sources": [{"title": "Stock market today (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"}, {"title": "日経平均 大引け 12月25日（livedoor）", "url": "https://news.livedoor.com/article/detail/33154778/"}]
+    },
+    "nikkei_vi": {
+      "headline": "日経VIは21.14とやや高めの水準で、ほぼ横ばい",
+      "analysis": "日経VIは21.14（-0.33%）で、前日からほぼ変わらず。20台前半は平常時よりやや警戒感が残る水準と見られるが、評価はあくまで推測で、検索では裏付けを取れていない。",
+      "us_impact_level": "小",
+      "us_impact": "米国株への影響は限定的。米VIXの方が米株には直接効く。",
+      "sources": [{"title": "Stock market today (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"}, {"title": "日経平均 大引け 12月25日（みんかぶ）", "url": "https://minkabu.jp/news/4693306"}]
+    },
+    "usdjpy": {
+      "headline": "ドル円は162円台に乗せ、1年の高値圏に近づく",
+      "analysis": "ドル円は162.72円（+0.50%）。チャートでは9月の安値圏から切り上がり、50日線（約159.66円）・200日線（約159.33円）を大きく上回る。RSIは70.6と過熱圏。ドル指数が年初来で大きく上昇しているとの報道とも整合的。",
+      "us_impact_level": "中",
+      "us_impact": "円安は日本の輸出企業に追い風だが、米国株には中立〜やや重し。ドル高が米多国籍企業の海外収益を圧迫しうる点と、介入警戒による急な円高が株式市場を揺らす点に注意。",
+      "sources": [{"title": "Stock market today (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"}, {"title": "日経平均 大引け 12月25日（livedoor）", "url": "https://news.livedoor.com/article/detail/33154778/"}]
+    },
+    "dow": {
+      "headline": "ダウは小幅安で、5万ドル台を維持",
+      "analysis": "NYダウは50,481.92ドル（-0.11%）。ナスダックより下げが小さく、ハイテクより景気敏感・ディフェンシブが相対的に底堅かった。週間では+1.54%で、50日線・200日線（ともに約50,900）をわずかに下回る。",
+      "us_impact_level": "中",
+      "us_impact": "ダウは年末の薄商いのなかで小幅安にとどまり、半導体規制の影響を受けにくい構成が下支えになった。",
+      "sources": [{"title": "Stock market today (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"}, {"title": "How major US stock indexes fared Wednesday 12/23/2026 (ABC News)", "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"}]
+    },
+    "nasdaq": {
+      "headline": "ナスダックは半導体規制の逆風で下げが大きく、200日線手前で足踏み",
+      "analysis": "ナスダック総合は25,090.63（-0.38%）で3指数のなかで下げが最大。チャートでは12月の安値から急反発し、200日線（約25,334）に接近している。1ヶ月では+4.73%と戻りが強かった。",
+      "us_impact_level": "大",
+      "us_impact": "半導体・AI関連の比重が高く、中国向け規制法案や個別の大型株の動きが指数に直接効く。200日線を超えられるかが短期の焦点。",
+      "sources": [{"title": "Stock market today (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"}, {"title": "Trump says he will sign chip-focused Export Controls Modernization Act (SiliconANGLE)", "url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/"}]
+    },
+    "sp500": {
+      "headline": "S&P500は小幅安だが、200日線付近を維持",
+      "analysis": "S&P500は7,418.97（-0.16%）。チャートでは10月の高値圏から12月に急落し、年初来の安値圏で反発した後、200日線（約7,395）を回復した形。週間は+1.00%。",
+      "us_impact_level": "大",
+      "us_impact": "米国株の基準指数そのもの。薄商いのなか、半導体規制と地政学リスクという2つの見出しが重なったが、下げは限定的だった。",
+      "sources": [{"title": "Stock market today (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"}, {"title": "How major US stock indexes fared Wednesday 12/23/2026 (ABC News)", "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"}]
+    },
+    "btc": {
+      "headline": "ビットコインは下落し、年初来で大きく下げた水準にとどまる",
+      "analysis": "ビットコインは48,757.69ドル（-0.98%）。チャートでは年初の9万ドル台から下落し、12月に4万ドル台前半まで下げた後の戻り局面。50日線（約55,028）・200日線（約68,248）を大きく下回る。1ヶ月は-18.55%、年初来は-44.27%。",
+      "us_impact_level": "小",
+      "us_impact": "米国株への影響は限定的。リスク資産としての地合いを映す参考指標にとどまる。",
+      "sources": [{"title": "Stock market today (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"}, {"title": "How major US stock indexes fared Wednesday 12/23/2026 (ABC News)", "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"}]
+    },
+    "wti": {
+      "headline": "原油は下落し、80ドル近辺の200日線付近で推移",
+      "analysis": "WTIは80.2ドル（-0.90%）。キューバ情勢が材料視される一方、同国は主要産油国ではなく、下落した。チャートでは春の高値圏から下げ、長期線付近で横ばい。年初来では+39.70%と高い。",
+      "us_impact_level": "中",
+      "us_impact": "原油安はインフレ警戒を和らげ、航空株などコスト面ではプラス。一方でエネルギー株（XLEは+0.35%）の重しになりうる。",
+      "sources": [{"title": "Stock market today (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"}, {"title": "Cuba tensions explained 2026 (Rio Times)", "url": "https://www.riotimesonline.com/cuba-united-states-tensions-explained-2026/"}]
+    },
+    "gold": {
+      "headline": "金は続落し、下落トレンドが続く",
+      "analysis": "金は-1.15%の下落。チャートでは年初の高値圏から下落基調で、50日線（約3,826）・200日線（約4,250）を大きく下回る。年初来は-16.76%、RSIは40.3。",
+      "us_impact_level": "小",
+      "us_impact": "米国株への影響は限定的。ドル高・高金利のなかで安全資産需要が盛り上がっていない点は、株式にとって過度なリスク回避が起きていない目安になる。",
+      "sources": [{"title": "Stock market today (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"}, {"title": "How major US stock indexes fared Wednesday 12/23/2026 (ABC News)", "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"}]
+    },
+    "platinum": {
+      "headline": "プラチナは小幅安だが、1ヶ月では上昇基調",
+      "analysis": "プラチナは-0.46%。週間は+4.05%、1ヶ月は+7.00%で、金より強い。年初来は-34.22%と下落幅は大きく、200日線（約1,719）の下にある。",
+      "us_impact_level": "なし",
+      "us_impact": "米国株への影響は限定的。工業用需要を映す側面があるが、市場全体を動かす材料ではない。",
+      "sources": [{"title": "Stock market today (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"}, {"title": "How major US stock indexes fared Wednesday 12/23/2026 (ABC News)", "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"}]
+    },
+    "jgb10y": {
+      "headline": "日本の10年債利回りは2.72%でほぼ横ばい",
+      "analysis": "日本の10年国債利回りは2.72%で、前日比は-0.2bp。1ヶ月・年初来では大きく上昇しており、長期的な金利上昇局面が続く。",
+      "us_impact_level": "小",
+      "us_impact": "米国株への影響は限定的。日本の金利上昇は円の動きを通じて間接的に影響しうるが、今日の変動は小さい。",
+      "sources": [{"title": "Stock market today (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"}, {"title": "日経平均 大引け 12月25日（livedoor）", "url": "https://news.livedoor.com/article/detail/33154778/"}]
+    },
+    "ust10y": {
+      "headline": "米10年債利回りは5.03%と高水準で、株の上値を抑える",
+      "analysis": "米10年債利回りは5.028%。チャートでは10月に年初来高値圏まで上昇した後、レンジで推移し、現在はレンジ上限付近。データ上の前日比は0で、ほぼ横ばい。",
+      "us_impact_level": "大",
+      "us_impact": "5%台の長期金利は株式のバリュエーションの重しで、特にグロース株に効く。12/30のFOMC議事要旨で利下げ観測が変わると、金利と株の方向が動きやすい。",
+      "sources": [{"title": "Stock market today (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"}, {"title": "How major US stock indexes fared Wednesday 12/23/2026 (ABC News)", "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"}]
+    }
+  },
+  "sectors": {
+    "headline": "半導体ETFは上昇したが、コミュニケーションと一般消費財が下位で、ハイテク全体は重かった",
+    "analysis": "上位は半導体ETF（SMH、+0.72%）、エネルギー（XLE、+0.35%）、生活必需品（XLP、+0.31%）、素材（XLB、+0.28%）。下位はコミュニケーション（XLC、-0.87%）、一般消費財（XLY、-0.42%）、情報技術（XLK、-0.13%）。SMHは上昇したが、報道ではエヌビディアやマイクロンなど個別の半導体株が売られており、ETF内の構成の違いによる可能性がある。一般消費財の弱さには、航空・クルーズ株の下落が影響したとみられる。",
+    "rotation": "上位にエネルギー・素材・生活必需品が並び、成長株の一部が下位に回ったことから、やや守りと資源寄りの動き。1週間ではSMHが-3.71%、1ヶ月ではコミュニケーションが+9.32%、情報技術が+5.24%で、半導体は週間で調整、ハイテクは月間では戻りという流れ。今日の動きは、その調整が続いている一時的なものと見るのが妥当。",
+    "outlook": "半導体は規制法案の署名・失効の行方、コミュニケーションは年末のポジション調整に左右されそう。12/30のFOMC議事要旨で金利観測が変われば、グロースとバリューの優劣も動きやすい。",
+    "sources": [{"title": "Stock market today (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"}, {"title": "Trump noncommittal on signing chip export control bill (ABC7)", "url": "https://abc7ny.com/story/see-trump-noncommittal-signing-chip-export-control-bill-congress-passed-unanimously/20189097"}]
+  },
+  "top_news": {
+    "headline": "中国向けAI半導体規制の法制化と、それに伴う中国の対抗措置への警戒が、半導体と素材に波及",
+    "items": [
+      {
+        "title": "AI半導体の対中輸出規制法案の行方",
+        "type": "政策・規制",
+        "tickers": ["NVDA", "MU", "AMD"],
+        "what": "米議会は、エヌビディアの最新鋭チップの対中販売を制限する輸出管理近代化法案を超党派で可決した。大統領は署名の意向と署名しない可能性の両方が報じられており、12/28は半導体株が先行して売られた。",
+        "why": "エヌビディアは指数への寄与が大きく、規制は同社だけでなくメモリーや製造装置にも波及する。法制化すれば、中国向け売上の見通しが下方修正されるリスクがある。",
+        "watch": "署名・失効の判断と、規制の対象範囲（ティア分け）の具体化。中国の対抗措置の有無。",
+        "impact_level": "大",
+        "sources": [{"title": "Trump says he will sign chip-focused Export Controls Modernization Act (SiliconANGLE)", "url": "https://siliconangle.com/2026/12/24/trump-says-he-will-sign-chip-focused-export-controls-modernization-act/"}, {"title": "Trump noncommittal on signing chip export control bill (ABC7)", "url": "https://abc7ny.com/story/see-trump-noncommittal-signing-chip-export-control-bill-congress-passed-unanimously/20189097"}]
+      },
+      {
+        "title": "中国のレアアース報復観測が素材株を押し上げ",
+        "type": "業界",
+        "tickers": ["MP", "USAR"],
+        "what": "中国が規制法案への対抗措置としてレアアースの輸出を絞るとの観測から、MPマテリアルズやUSAレアアースなど関連銘柄が買われた。",
+        "why": "レアアースは半導体・EV・防衛の供給網に不可欠で、実際に供給が絞られれば半導体製造や防衛関連にも影響する。素材セクター（XLB）が上位に入った背景の一つとみられる。",
+        "watch": "中国商務部の公式発表と、米国防総省のレアアース磁石の調達規制の発効（1/1）。",
+        "impact_level": "中",
+        "sources": [{"title": "MP Materials soars on rare earth retaliation positioning (TIKR)", "url": "https://www.tikr.com/blog/mp-materials-soars-11-on-rare-earth-retaliation-positioning-as-china-says-u-s-is-hurting-itself"}, {"title": "MP, USAR jump as China mulls rare earth export restrictions (NAI500)", "url": "https://nai500.com/blog/2026/12/mp-usar-jump-as-china-mulls-rare-earth-export-restrictions/"}]
+      },
+      {
+        "title": "米軍のキューバ攻撃報道で航空・クルーズ株が下落",
+        "type": "政策・規制",
+        "tickers": ["AAL", "DAL", "UAL", "RCL"],
+        "what": "米国がキューバの軍事施設を攻撃したと報じられ、米連邦航空局が一時的に米航空会社のキューバ領空利用を禁じた。航空・クルーズ株が寄り付きで売られた。",
+        "why": "個別セクターへの影響が中心で、指数全体への寄与は小さいが、地政学リスクの再燃は薄商いの年末に変動を大きくしうる。原油の動きは小さかった。",
+        "watch": "続報と、カリブ海の運航制限が広がるか。本件は主に1つの報道に基づくため、公的機関の発表を確認する必要がある。",
+        "impact_level": "小",
+        "sources": [{"title": "Stock market today (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"}, {"title": "Cuba tensions explained 2026 (Rio Times)", "url": "https://www.riotimesonline.com/cuba-united-states-tensions-explained-2026/"}]
+      }
+    ]
+  },
+  "external_facts": [],
+  "x_sentiment": "SNSでは、ウォールストリートベッツ系の投稿でエヌビディアとマイクロンの下落を見込む声が目立ったと報じられている（検索結果の要約ベース）。"
+}

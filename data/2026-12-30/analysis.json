@@ -1,0 +1,371 @@
+{
+ "report_date": "2026-12-30",
+ "us_session_covered": "2026-12-29（火）",
+ "summary": {
+  "headline": "米株は半導体安と長期金利上昇で3指数そろって下落、日経は反発",
+  "recent_moves": [
+   "29日の米国株は、S&P500が7,393.40（-0.34%）、ナスダック総合が24,936.33（-0.61%）、NYダウが50,456（-0.05%）と、ハイテク中心に軟調だった。半導体ETF(SMH)は-1.74%と下げ幅が目立った",
+   "AI向け半導体の対中輸出規制法案（議会通過、大統領の署名判断待ち）への警戒が続き、半導体株の重しになった。報道ベースの見方で、当日の個別の値動きの理由は確認できていない",
+   "米10年債利回りは5.066%（+4.0bp）と5%台で推移し、ハイテクなど長期の成長株には逆風。エネルギー(XLE)は+1.30%と上位で、原油（WTI 78.74ドル、-1.44%）の下落とは逆行した",
+   "日経平均は60,755.81円（+1.35%）と反発し、日経VIは19.11と52週の安値水準まで低下。ただし日経先物は60,700円（-0.38%）と小動き",
+   "ビットコインは47,954ドル（-2.07%）、金は3,539ドル（-1.51%）と、安全資産・リスク資産とも売られた"
+  ],
+  "outlook": [
+   "大統領が輸出規制法案にどう対応するか（署名・拒否・放置）が、半導体株とナスダックの次の方向を左右しやすい",
+   "米10年債利回りが5%台を維持するか。5.1%台に乗せるとグロース株の重しとして意識されやすい",
+   "年末で薄商いが続くため、小さな材料でも値が振れやすい。米国市場は元日（1月1日）が休場",
+   "S&P500は200日移動平均線（約7,399）付近での攻防。上抜け・割り込みのどちらに動くかが年初の地合いを占う"
+  ],
+  "watch_points": [
+   "S&P500の200日移動平均線（約7,399）と50日線（約7,394）がほぼ同水準にあり、終値でこの上を維持できるか",
+   "米10年債利回りの5%の攻防"
+  ],
+  "events": [
+   {
+    "time_jst": "12/30（水）",
+    "event": "日本は大納会（東証の年内最終取引日の見込み）",
+    "importance": "中"
+   },
+   {
+    "time_jst": "12/30（水）",
+    "event": "米国は主要指標・主要決算が乏しい日（確認できた限り）",
+    "importance": "小"
+   },
+   {
+    "time_jst": "12/31（木）22:30",
+    "event": "米新規失業保険申請件数（週次）",
+    "importance": "中"
+   },
+   {
+    "time_jst": "1/1（金）",
+    "event": "米国市場は元日で休場",
+    "importance": "小"
+   },
+   {
+    "time_jst": "未定",
+    "event": "AI半導体の対中輸出規制法案に対するトランプ大統領の判断",
+    "importance": "高"
+   }
+  ],
+  "overview_message": "米株は半導体と金利に押されて3指数がそろって下落し、日本株は反発、ビットコインと金は下落した。"
+ },
+ "instruments": {
+  "nikkei225": {
+   "headline": "日経平均は反発したが、1年で見ると高値から大きく下に位置",
+   "analysis": "60,755.81円（+1.35%）と反発。50日移動平均（60,529円）を上回った一方、200日移動平均（62,746円）の下で、52週高値72,831.73円からは遠い。チャートでは11月安値圏から戻した後のもみ合いが続く。",
+   "us_impact_level": "小",
+   "us_impact": "日経平均の反発自体は米国株への波及が小さい。米国時間では、薄商いの中でのリスク選好の改善を示す程度で、直接の材料にはなりにくい。米国株への影響は限定的。",
+   "sources": [
+    {
+     "title": "日経平均 大引け 12月25日 (株探)",
+     "url": "https://s.kabutan.jp/news/n202612251000/"
+    },
+    {
+     "title": "日経平均 大引け 12月25日 (みんかぶ/livedoor)",
+     "url": "https://news.livedoor.com/article/detail/33154778/"
+    }
+   ]
+  },
+  "jpx400": {
+   "headline": "JPX日経400も上昇し、日本株全体が戻した",
+   "analysis": "36,240.31円（+1.03%）。50日・200日移動平均をいずれも上回り、52週高値（38,170.76円）に向けた戻り局面。日経平均より底堅い印象。",
+   "us_impact_level": "小",
+   "us_impact": "国内株の値動きで、米国株への直接の影響は限定的。年末の海外投資家の売買が細る中での内需系の買いとみられるが、推測の域を出ない。",
+   "sources": [
+    {
+     "title": "日経平均 大引け 12月25日 (株探)",
+     "url": "https://s.kabutan.jp/news/n202612251000/"
+    }
+   ]
+  },
+  "growth250": {
+   "headline": "グロース250は+2.52%と値幅が大きい",
+   "analysis": "709.49（+2.52%）と、主要な日本株指数の中で上昇率が最大。ただし200日移動平均（747付近）を下回っており、戻り局面にとどまる。",
+   "us_impact_level": "なし",
+   "us_impact": "新興株のため米国株への影響はほぼない。米国の小型グロースとの連動は弱い。米国株への影響は限定的。",
+   "sources": [
+    {
+     "title": "日経平均 大引け 12月25日 (株探)",
+     "url": "https://s.kabutan.jp/news/n202612251000/"
+    }
+   ]
+  },
+  "nk_futures": {
+   "headline": "先物は反落し、現物の上昇とは逆の動き",
+   "analysis": "60,700円（-0.38%）。日中の現物上昇に対して先物は夜間も含む値動きで小幅安。200日線（約62,848円）を下回る状態が続く。",
+   "us_impact_level": "小",
+   "us_impact": "米株の下落（半導体安）を受けた夜間の調整とみられる。日本の先物が米株の先行指標として注目される場面だが、今回の影響は小さい。",
+   "sources": [
+    {
+     "title": "日経平均 大引け 12月25日 (株探)",
+     "url": "https://s.kabutan.jp/news/n202612251000/"
+    }
+   ]
+  },
+  "nikkei_vi": {
+   "headline": "日経VIは19.11まで低下し、52週安値を更新",
+   "analysis": "19.11（前日比-2.03、-9.60%）と大きく低下し、52週のレンジ下限（19.11）に並んだ。恐怖感が急速に和らいだことを示す。52週高値は66.65。",
+   "us_impact_level": "小",
+   "us_impact": "日本の恐怖指数の低下は、年末の安心感を映す。米国のVIXと直接連動するわけではなく、米国株への影響は限定的。",
+   "sources": [
+    {
+     "title": "日経平均ボラティリティー・インデックス（日経公式）",
+     "url": "https://indexes.nikkei.co.jp/nkave/index/profile?idx=nk225vi"
+    },
+    {
+     "title": "日経平均 大引け 12月25日 (株探)",
+     "url": "https://s.kabutan.jp/news/n202612251000/"
+    }
+   ]
+  },
+  "usdjpy": {
+   "headline": "ドル円は高値圏で横ばい",
+   "analysis": "162.682円（-0.022%）とほぼ横ばい。RSIは70.13と買われすぎ圏で、52週高値（163.987円）に近い。50日線・200日線（約159円台）を大きく上回る上昇トレンド。",
+   "us_impact_level": "中",
+   "us_impact": "円安の水準が高く、日本政府・日銀の介入観測が意識されやすい。急な円高は日本株やキャリー取引の巻き戻しを通じて米株の重しになる可能性がある。",
+   "sources": [
+    {
+     "title": "Stock market today: chip curb concerns and US attack on Cuba (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    },
+    {
+     "title": "Stock Market Today: S&P 500 on 5.1% 10-Year Yield (TradingNews)",
+     "url": "https://www.tradingnews.com/news/stock-market-today-sp-500-spx-death-cross-7556-target-nasdaq-ixic-dow-dji-slip-ionq-jumps"
+    }
+   ]
+  },
+  "dow": {
+   "headline": "ダウはほぼ横ばいで、ナスダックより底堅い",
+   "analysis": "50,455.94ドル（-0.05%）。ほぼ横ばいで、ハイテク以外の銘柄が下支えした。200日線（約50,915ドル）を下回り、52週高値（54,744ドル）からは離れている。",
+   "us_impact_level": "大",
+   "us_impact": "ダウの小幅な動きは、資金がハイテクから他業種へ移ったことを示す。指数全体の下落は限定的だった。",
+   "sources": [
+    {
+     "title": "How major US stock indexes fared Tuesday 12/29/2026",
+     "url": "https://seattletimes.com/business/how-major-us-stock-indexes-fared-tuesday-12-29-2026"
+    },
+    {
+     "title": "Stock Market News for Dec 29, 2026 (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-29-092800861.html"
+    }
+   ]
+  },
+  "nasdaq": {
+   "headline": "ナスダックは半導体安で-0.61%",
+   "analysis": "24,936.33（-0.61%）。半導体の下落が指数を押し下げた。200日線（約25,348）を下回り、52週高値（27,722.75）からは調整局面。",
+   "us_impact_level": "大",
+   "us_impact": "ナスダックは、輸出規制法案と金利上昇の両方の影響を受けやすい。大型半導体株の動きが年末の指数を左右する。",
+   "sources": [
+    {
+     "title": "How major US stock indexes fared Tuesday 12/29/2026",
+     "url": "https://seattletimes.com/business/how-major-us-stock-indexes-fared-tuesday-12-29-2026"
+    },
+    {
+     "title": "Nvidia falls 4.7% premarket as House sends chip export curbs to Trump",
+     "url": "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/"
+    }
+   ]
+  },
+  "sp500": {
+   "headline": "S&P500は200日線付近で小幅安",
+   "analysis": "7,393.40（-0.34%）。50日線（7,393.87）・200日線（7,398.87）にほぼ並ぶ位置で終え、12月の急反発の後の足踏み。52週高値7,844.52には届いていない。",
+   "us_impact_level": "大",
+   "us_impact": "指数が主要な移動平均線に挟まれており、上抜けるか下に外れるかが年初の地合いを占う。通常は、年末の薄商いで方向感が出にくい。",
+   "sources": [
+    {
+     "title": "How major US stock indexes fared Tuesday 12/29/2026",
+     "url": "https://seattletimes.com/business/how-major-us-stock-indexes-fared-tuesday-12-29-2026"
+    },
+    {
+     "title": "Stock Market Today: S&P 500 on 5.1% 10-Year Yield (TradingNews)",
+     "url": "https://www.tradingnews.com/news/stock-market-today-sp-500-spx-death-cross-7556-target-nasdaq-ixic-dow-dji-slip-ionq-jumps"
+    }
+   ]
+  },
+  "btc": {
+   "headline": "ビットコインは47,954ドルまで下落",
+   "analysis": "47,953.99ドル（-2.07%）。52週高値97,939ドルから半値近く、年初来でも大きなマイナス。200日線（68,171ドル）を大きく下回る弱いトレンド。",
+   "us_impact_level": "小",
+   "us_impact": "暗号資産の下落はリスク回避ムードを示すが、米国株との連動は限定的。関連株（MSTRなど）には売り圧力となりやすい。",
+   "sources": [
+    {
+     "title": "Stock market today: chip curb concerns and US attack on Cuba (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    },
+    {
+     "title": "Why Is Crypto Down Today? (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/news/why-crypto-down-today-gold-095232781.html"
+    }
+   ]
+  },
+  "wti": {
+   "headline": "原油は78.74ドルへ下落し、年初来では依然プラス",
+   "analysis": "78.74ドル（-1.44%）。50日線（約87ドル）・200日線（約89ドル）を下回る調整局面。52週高値は119.48ドル。一方、エネルギーセクターは上昇しており、株と原油で方向が分かれた。",
+   "us_impact_level": "中",
+   "us_impact": "原油安はインフレ懸念を和らげる半面、エネルギー株の利益見通しにはマイナス。この日はXLEが上昇しており、原油との乖離の理由は確認できていない。",
+   "sources": [
+    {
+     "title": "Stock market today: chip curb concerns and US attack on Cuba (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    },
+    {
+     "title": "Stock Market Today: S&P 500 on 5.1% 10-Year Yield (TradingNews)",
+     "url": "https://www.tradingnews.com/news/stock-market-today-sp-500-spx-death-cross-7556-target-nasdaq-ixic-dow-dji-slip-ionq-jumps"
+    }
+   ]
+  },
+  "gold": {
+   "headline": "金は3,539ドルへ下落し、年初来で大幅マイナス",
+   "analysis": "3,539.30ドル（-1.51%）。RSIは36.87と売られすぎに近づく。52週高値5,598.75ドルからの下落が大きく、200日線（約4,242ドル）を大きく下回る。",
+   "us_impact_level": "小",
+   "us_impact": "金利の高止まりが金の重しになっている。安全資産としての買いは入っておらず、米国株への影響は限定的。",
+   "sources": [
+    {
+     "title": "Stock market today: chip curb concerns and US attack on Cuba (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    },
+    {
+     "title": "Stock Market Today: S&P 500 on 5.1% 10-Year Yield (TradingNews)",
+     "url": "https://www.tradingnews.com/news/stock-market-today-sp-500-spx-death-cross-7556-target-nasdaq-ixic-dow-dji-slip-ionq-jumps"
+    }
+   ]
+  },
+  "platinum": {
+   "headline": "プラチナは上昇し、金と逆行",
+   "analysis": "1,385.80ドル（+0.84%）。1週間で上昇（+4.8%）、1ヶ月でも上昇しているが、年初来では-33.8%と大幅な下落のまま。200日線（約1,716ドル）の下。",
+   "us_impact_level": "なし",
+   "us_impact": "産業用途の比重が高いが、米国株への影響は限定的。",
+   "sources": [
+    {
+     "title": "Stock Market Today: S&P 500 on 5.1% 10-Year Yield (TradingNews)",
+     "url": "https://www.tradingnews.com/news/stock-market-today-sp-500-spx-death-cross-7556-target-nasdaq-ixic-dow-dji-slip-ionq-jumps"
+    }
+   ]
+  },
+  "jgb10y": {
+   "headline": "日本の10年債利回りは2.806%へ上昇",
+   "analysis": "2.806%（+8.6bp）。52週高値3.135%には届かないが、1ヶ月で大きく上昇した。国内金利の上昇は日本株のバリュエーションと円相場に影響する。",
+   "us_impact_level": "小",
+   "us_impact": "日本の金利上昇は円高要因となりうる。円高は円キャリー取引の巻き戻しを通じて米株の変動を高める可能性がある。現状の影響は限定的。",
+   "sources": [
+    {
+     "title": "日経平均 大引け 12月25日 (株探)",
+     "url": "https://s.kabutan.jp/news/n202612251000/"
+    }
+   ]
+  },
+  "ust10y": {
+   "headline": "米10年債利回りは5.066%と5%台を維持",
+   "analysis": "5.066%（+4.0bp）。52週高値5.365%に近づいており、1ヶ月で+3.9%上昇。長期金利の高止まりが株式の割高感を意識させている。",
+   "us_impact_level": "大",
+   "us_impact": "利回りが5%を超える状況は、ナスダックなど長期の成長株の評価を押し下げやすい。5.1%台への上昇が続くかが焦点。",
+   "sources": [
+    {
+     "title": "Stock Market Today: S&P 500 on 5.1% 10-Year Yield (TradingNews)",
+     "url": "https://www.tradingnews.com/news/stock-market-today-sp-500-spx-death-cross-7556-target-nasdaq-ixic-dow-dji-slip-ionq-jumps"
+    },
+    {
+     "title": "Stock Market News for Dec 29, 2026 (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-29-092800861.html"
+    }
+   ]
+  }
+ },
+ "sectors": {
+  "headline": "半導体とコミュニケーションが売られ、エネルギーが独歩高",
+  "analysis": "上位はエネルギー(XLE +1.30%)で、SPYとの差は+1.61ポイント。素材(XLB +0.22%)、ヘルスケア(XLV +0.21%)も小幅高。下位は半導体(SMH -1.74%)、コミュニケーション(XLC -0.84%)、不動産(XLRE -0.69%)、情報技術(XLK -0.62%)。半導体の下落は、AI向け半導体の対中輸出規制法案への警戒と金利上昇が背景とみられる。エネルギーが上昇した理由は確認できていない（原油自体は下落）。",
+  "rotation": "景気敏感株は一般消費財(-0.08%)・金融(-0.02%)・資本財(-0.31%)とほぼ横ばい、ディフェンシブは生活必需品(-0.06%)・公益(-0.09%)・ヘルスケア(+0.21%)で、大きな偏りはなく、動きの中心はハイテクとエネルギー。1週間ではエネルギー(+2.67%)と資本財(+1.92%)が強く、1ヶ月ではコミュニケーション(+8.4%)と情報技術(+4.58%)が強い。ハイテクの勢いが鈍っている可能性がある。",
+  "outlook": "半導体は輸出規制法案への大統領判断が最大の注目点で、判断次第で大きく動きうる。年末の薄商いでは、リバランスの売買も値動きを大きくしやすい。エネルギーは原油安との乖離が続くかを見たい。",
+  "sources": [
+   {
+    "title": "Every S&P 500 Sector Is Up This Quarter Except Tech (24/7 Wall St.)",
+    "url": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/"
+   },
+   {
+    "title": "Why Is Nvidia Stock Down Today? Chip Bill Waits on Trump",
+    "url": "https://financefeeds.com/why-nvidia-stock-fell-chip-export-bill-trump/"
+   },
+   {
+    "title": "Stock Market Today: S&P 500 on 5.1% 10-Year Yield (TradingNews)",
+    "url": "https://www.tradingnews.com/news/stock-market-today-sp-500-spx-death-cross-7556-target-nasdaq-ixic-dow-dji-slip-ionq-jumps"
+   }
+  ]
+ },
+ "top_news": {
+  "headline": "AI半導体の対中輸出規制をめぐる政策リスクが、半導体株全体の重しになっている",
+  "items": [
+   {
+    "title": "AI半導体の対中輸出規制法案、大統領の判断待ち",
+    "type": "政策・規制",
+    "tickers": [
+     "NVDA",
+     "AMD"
+    ],
+    "what": "議会が、先端AI半導体（Blackwellなど）の対中販売を制限する輸出管理法案を可決し、トランプ大統領の署名判断を待つ状況。大統領は署名を明言せず、法案が株価を大きく下げうるとも発言した。",
+    "why": "NVIDIAやAMDなど大型半導体株の比重は大きく、ナスダックやS&P500を押し下げる。中国向け売上の減少懸念が、メモリ・装置など関連業種にも波及する。",
+    "watch": "署名・拒否・放置のどれになるか、またその時期。決定が出れば半導体ETF(SMH)の方向が変わりうる。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "Nvidia falls 4.7% premarket as House sends chip export curbs to Trump",
+      "url": "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/"
+     },
+     {
+      "title": "Why Is Nvidia Stock Down Today? Chip Bill Waits on Trump",
+      "url": "https://financefeeds.com/why-nvidia-stock-fell-chip-export-bill-trump/"
+     },
+     {
+      "title": "Trump Warns of 'Trade War, and Worse' after House Backs Chip Curbs",
+      "url": "https://www.ibtimes.co.uk/trump-warns-china-chip-export-bill-trade-war-1840623"
+     }
+    ]
+   },
+   {
+    "title": "週明けの米軍のキューバ攻撃と地政学リスク",
+    "type": "政策・規制",
+    "tickers": [
+     "RCL",
+     "NCLH"
+    ],
+    "what": "米国がキューバの施設を攻撃し、キューバが米国との外交関係を断った。クルーズ株などが売られた。",
+    "why": "地政学リスクの高まりはリスク資産全体の重しになるが、これまでの市場の反応は限定的で、安全資産への資金流入も続かなかった。",
+    "watch": "事態の拡大や追加措置の有無、原油や金利への波及。",
+    "impact_level": "中",
+    "sources": [
+     {
+      "title": "Stock market today: chip curb concerns and US attack on Cuba (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+     },
+     {
+      "title": "Stock Market News for Dec 29, 2026 (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-29-092800861.html"
+     }
+    ]
+   },
+   {
+    "title": "米10年債利回りが5%台で高止まり",
+    "type": "業界",
+    "tickers": [
+     "QQQ",
+     "SPY"
+    ],
+    "what": "米10年債利回りは5%台で推移し、一部報道では5.1%近くまで上昇する場面もあった。年末の薄商いの中でも金利が株式の重しになっている。",
+    "why": "長期金利の上昇は、PERの高いグロース株とAI関連株の評価を押し下げる。S&P500は200日線付近で、上値が重い。",
+    "watch": "年始の国債入札と指標、5.1%台に乗せるか。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "Stock Market Today: S&P 500 on 5.1% 10-Year Yield (TradingNews)",
+      "url": "https://www.tradingnews.com/news/stock-market-today-sp-500-spx-death-cross-7556-target-nasdaq-ixic-dow-dji-slip-ionq-jumps"
+     },
+     {
+      "title": "Stock Market News for Dec 29, 2026 (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-29-092800861.html"
+     }
+    ]
+   }
+  ]
+ },
+ "external_facts": [],
+ "x_sentiment": ""
+}

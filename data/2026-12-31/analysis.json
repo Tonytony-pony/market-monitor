@@ -1,0 +1,240 @@
+{
+  "report_date": "2026-12-31",
+  "us_session_covered": "2026-12-30（水）",
+  "summary": {
+    "headline": "FRB議事要旨で来年の追加利上げ観測が強まり、米株は3日続落",
+    "recent_moves": [
+      "米国株は12/30（水）、FRBの12月会合の議事要旨で「ほぼ全員が追加利上げを適切と判断」と伝わり、ダウは-0.98%、S&P500は-0.84%、ナスダックは-0.83%と3日続落した。S&P500は50日・200日移動平均を割り込んでいる",
+      "セクターは11業種すべてが下落。素材（-1.70%）、公益（-1.35%）、コミュニケーション（-1.31%）、不動産（-1.29%）、生活必需品（-1.28%）と、利上げ局面で重くなりやすい金利感応・ディフェンシブ系の下げが目立った。半導体SMHも-1.55%と指数より弱かった",
+      "米10年債利回りは5.068%（+0.4bp）とほぼ横ばいで高止まり。原油WTIは-2.26%の77.15ドルと下落が続き、1週間では-8.57%となった",
+      "日本株は12/30（大納会）に日経平均が+0.50%の61,060.46円と反発して年を終えた。一方で日経VIは+27.89%の24.44に急上昇し、警戒感はくすぶる。日経225先物は米株安を受けて60,700円（-0.83%）で引けた",
+      "ビットコインは+0.67%の48,356ドルと小幅反発したが、1ヶ月では-19.31%と下落トレンドが続く"
+    ],
+    "outlook": [
+      "12/31（木）は米国は通常取引で、翌1/1（金）は新年の祝日で休場。薄商いの年末で、年内最後の取引日にポジション調整が出やすい（推測）",
+      "FRBの利上げ継続姿勢が確認され、長期金利が5%台で推移するかが最大の焦点。S&P500は200日線を下回って引けたため、回復できるかが年初のテクニカル上の注目点",
+      "12/31（木）22:30（日本時間）に週次の新規失業保険申請件数が発表される。休暇で参加者が少なく、結果への反応が大きくなる可能性がある",
+      "ドル円は162.37円と高値圏。日米の金利差が意識される一方、162円台後半から164円手前には過去の高値があり、介入警戒が意識されやすい（推測）"
+    ],
+    "watch_points": [
+      "S&P500の7,331.44ポイントと200日移動平均7,402.03付近の攻防",
+      "米10年債利回り5%台の維持と、FRB高官の追加利上げ発言",
+      "原油WTIが50日線（86.84ドル）を大きく下回る77.15ドルで推移し、インフレ観測の後退要因になっている点"
+    ],
+    "events": [
+      {"time_jst": "12/31 22:30", "event": "米新規失業保険申請件数（週次）", "importance": "中"},
+      {"time_jst": "12/31（木）", "event": "米国株の年内最終取引日（薄商いに注意）", "importance": "中"},
+      {"time_jst": "1/1（金）", "event": "米国市場は新年の祝日で休場", "importance": "小"},
+      {"time_jst": "1/4（月）", "event": "日本市場は大発会（年始の取引開始）", "importance": "中"}
+    ],
+    "overview_message": "FRBの追加利上げ観測を受けて米株が全面安となり、日本株は大納会で小反発、日経VIは急上昇した。"
+  },
+  "instruments": {
+    "nikkei225": {
+      "headline": "大納会は+0.50%の反発で、年間では+19.70%の上昇",
+      "analysis": "12/30の日経平均は+0.50%の61,060.46円で、年初来では+19.70%となった。チャートでは200日線（62,773.60）の下、50日線（60,451.84）の上に位置し、6月高値（72,831.73）から大きく下げた後のレンジ圏にある。1ヶ月では+2.99%と持ち直しているが、年後半の下落トレンドから転換したとは言い切れない。",
+      "us_impact_level": "小",
+      "us_impact": "米国株への影響は限定的。年末の薄商いでの小反発であり、米国の売買を動かす材料ではない。ただし日本株の戻りが続くかは、日米の金利動向次第。",
+      "sources": [
+        {"title": "日経平均プロフィル（日本経済新聞）", "url": "https://indexes.nikkei.co.jp/nkave/index?type=realtime"},
+        {"title": "みんかぶ 日経VI関連ニュース", "url": "https://minkabu.jp/news/4693354"}
+      ]
+    },
+    "jpx400": {
+      "headline": "+0.71%と堅調で、200日線を上回る強さを維持",
+      "analysis": "JPX日経400は+0.71%の36,496.18で、1週間で+1.71%、1ヶ月で+3.85%と日経平均より強い。50日線（35,423.77）と200日線（35,542.09）の上にあり、52週高値（38,170.76）まではまだ距離がある。",
+      "us_impact_level": "小",
+      "us_impact": "米国株への影響は限定的。国内の資本効率改善銘柄への物色が中心で、米国市場とは連動しにくい。",
+      "sources": [
+        {"title": "みんかぶ 日経VI関連ニュース", "url": "https://minkabu.jp/news/4693354"},
+        {"title": "日経平均プロフィル（日本経済新聞）", "url": "https://indexes.nikkei.co.jp/nkave/index?type=realtime"}
+      ]
+    },
+    "growth250": {
+      "headline": "+0.43%の小幅高。200日線の下でもたつく",
+      "analysis": "東証グロース250は+0.43%の712.52で、1ヶ月では+4.03%。50日線（710.74）は上回るが、200日線（746.70）は下回っている。年初来は+4.59%にとどまり、52週高値（852.92）からは遠い。",
+      "us_impact_level": "なし",
+      "us_impact": "米国株への影響はほぼない。国内の個人投資家中心の小型株指数で、米国市場への波及経路が乏しい。",
+      "sources": [
+        {"title": "日経平均プロフィル（日本経済新聞）", "url": "https://indexes.nikkei.co.jp/nkave/index?type=realtime"},
+        {"title": "みんかぶ 日経VI関連ニュース", "url": "https://minkabu.jp/news/4693354"}
+      ]
+    },
+    "nk_futures": {
+      "headline": "米株安を映して先物は-0.83%の60,700円",
+      "analysis": "日経225先物は-0.83%（-510円）の60,700円で引けた。現物の大納会後に、米国市場の下落を織り込む形で売られたとみられる。200日線（62,891.40）が上値の目安で、50日線（60,493.60）付近で下げ止まっている。",
+      "us_impact_level": "小",
+      "us_impact": "米国株の結果を映した値動きで、米国株を動かす側ではない。1/4の大発会の寄り付きが、米国株の年末の動きを引き継ぐかを見る材料になる。",
+      "sources": [
+        {"title": "Yahoo Finance: Stock market today Dec 30", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"},
+        {"title": "Washington Times: US stocks slide 3rd straight day", "url": "https://www.washingtontimes.com/news/2026/dec/30/us-stocks-slide-3rd-straight-day-wall-street-rounds-final-days/"}
+      ]
+    },
+    "nikkei_vi": {
+      "headline": "日経VIが+27.89%の24.44に急上昇し、警戒感が再燃",
+      "analysis": "日経VIは12/30に+27.89%（+5.33ポイント）の24.44となった。12/25時点では20台前半まで低下していたため、年末に急に戻した形。52週の安値19.11と高値66.65の間では、中位より低めの水準にある。急上昇の個別要因は確認できなかった（AI投資への不安が意識されていたとの報道はある）。",
+      "us_impact_level": "小",
+      "us_impact": "米国株への影響は限定的。日本固有のボラティリティ指標で、米国のVIXとは別。ただ、年末に世界的にリスク回避が強まっていることを示す参考にはなる。",
+      "sources": [
+        {"title": "みんかぶ 日経VI：低下、取引時間中は引き続きAI不安など意識", "url": "https://minkabu.jp/news/4692138"},
+        {"title": "みんかぶ 日経VI：低下上昇、AI不安で取引時間中は警戒感広がる", "url": "https://minkabu.jp/news/4693354"}
+      ]
+    },
+    "usdjpy": {
+      "headline": "ドル円は162.37円と高値圏で小幅安",
+      "analysis": "ドル円は-0.23%（-0.37円）の162.37円。1ヶ月で+1.83%と上昇が続き、50日線（159.83）と200日線（159.37）を大きく上回る。52週高値（163.99）に近く、RSIは64.87とやや過熱気味。",
+      "us_impact_level": "中",
+      "us_impact": "円安は日本の輸出企業の業績を支えるが、急な円高転換（介入など）が起きると、世界的なキャリートレードの巻き戻しで米株にも波及する可能性がある。足元は米長期金利が5%台で日米金利差が大きく、円安が続きやすい。",
+      "sources": [
+        {"title": "Yahoo Finance: Stock market today Dec 30", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"},
+        {"title": "Boston Globe: Fed minutes dominate holiday-shortened week", "url": "https://www.bostonglobe.com/2026/12/26/business/inflation-fight-federal-reserve-holiday-shortened-week/"}
+      ]
+    },
+    "dow": {
+      "headline": "ダウは-0.98%の49,962.51ドルで3日続落",
+      "analysis": "ダウは-0.98%（-493.43ドル）の49,962.51ドルで3日続落した。FRBの12月会合の議事要旨で追加利上げの継続が示されたことが重しになった。チャートでは50日線（50,852）と200日線（50,930）を下回り、1ヶ月では-2.06%。52週高値（54,744.33）からは約1割低い。",
+      "us_impact_level": "大",
+      "us_impact": "米国株そのものの動き。利上げ継続への警戒が、年末の薄商いの中で売りを加速させた。金融引き締めが長引くとの見方が強まれば、バリュエーションの高い銘柄ほど重くなりやすい。",
+      "sources": [
+        {"title": "Yahoo Finance: Stock market today Dec 30", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"},
+        {"title": "Washington Times: US stocks slide 3rd straight day", "url": "https://www.washingtontimes.com/news/2026/dec/30/us-stocks-slide-3rd-straight-day-wall-street-rounds-final-days/"}
+      ]
+    },
+    "nasdaq": {
+      "headline": "ナスダックは-0.83%。半導体とAI関連が重かった",
+      "analysis": "ナスダック総合は-0.83%の24,729.82。エヌビディアやメタが下げ、半導体ETFのSMHは-1.55%と指数より弱かった。一方でサイバーセキュリティ銘柄はAIを使ったハッキングへの懸念から買われ、明暗が分かれた。50日線（24,766.86）を割り、200日線（25,359.61）も下回っている。",
+      "us_impact_level": "大",
+      "us_impact": "米国株の主要指数であり、AI関連の大型株の下げが指数を押し下げた。年末にかけての利益確定と、利上げ観測による割高感への警戒が重なった可能性が高い。",
+      "sources": [
+        {"title": "Yahoo Finance: Stock market today Dec 30", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"},
+        {"title": "Washington Times: US stocks slide 3rd straight day", "url": "https://www.washingtontimes.com/news/2026/dec/30/us-stocks-slide-3rd-straight-day-wall-street-rounds-final-days/"}
+      ]
+    },
+    "sp500": {
+      "headline": "S&P500は-0.84%の7,331.44で、200日線を割り込む",
+      "analysis": "S&P500は-0.84%（-61.96ポイント）の7,331.44で3日続落。チャートでは50日線（7,386.68）と200日線（7,402.03）の両方を下回って引け、短期線が長期線を下抜ける「デスクロス」が出たと報じられた。11月と12月に大きく下げた安値圏から戻した後の戻り売りの形で、1ヶ月ではほぼ横ばい（+0.04%）。",
+      "us_impact_level": "大",
+      "us_impact": "米国株全体の基調を示す。200日線を上回れないまま年を越すと、年初の戻り局面での上値の重さが意識されやすい。ただしデスクロスは遅行指標で、先行きを保証するものではない。",
+      "sources": [
+        {"title": "Yahoo Finance: Stock market today Dec 30", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"},
+        {"title": "Washington Times: US stocks slide 3rd straight day", "url": "https://www.washingtontimes.com/news/2026/dec/30/us-stocks-slide-3rd-straight-day-wall-street-rounds-final-days/"}
+      ]
+    },
+    "btc": {
+      "headline": "ビットコインは+0.67%の反発だが、下落基調は変わらず",
+      "analysis": "ビットコインは+0.67%の48,356ドル。1週間では+0.80%と小反発だが、1ヶ月では-19.31%、年初来では-44.73%と下落が大きい。チャートでは50日線（53,981）と200日線（68,091）の下にあり、12月初めの安値（40,782）から戻したレンジ圏。",
+      "us_impact_level": "小",
+      "us_impact": "米国株への影響は限定的。暗号資産関連株には影響するが、指数全体を動かす規模ではない。ただしリスク資産全体のセンチメントを測る参考にはなる。",
+      "sources": [
+        {"title": "Yahoo Finance: Stock market today Dec 30", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"},
+        {"title": "Washington Times: US stocks slide 3rd straight day", "url": "https://www.washingtontimes.com/news/2026/dec/30/us-stocks-slide-3rd-straight-day-wall-street-rounds-final-days/"}
+      ]
+    },
+    "wti": {
+      "headline": "原油は-2.26%の77.15ドルで、1週間では-8.57%の大幅安",
+      "analysis": "WTIは-2.26%の77.15ドルと下落が続いた。1週間で-8.57%、1ヶ月で-7.55%と調整が進み、50日線（86.84）と200日線（89.01）を大きく下回った。ただ年初来では+34.38%と依然高く、52週高値（119.48）からは大きく下げた水準。RSIは38.14と売られすぎに近づく。",
+      "us_impact_level": "中",
+      "us_impact": "原油安はインフレ圧力の緩和につながり、FRBの追加利上げ観測を和らげる方向に働く。一方でエネルギーセクターには逆風で、XLEは-0.70%となった。",
+      "sources": [
+        {"title": "Yahoo Finance: Stock market today Dec 30", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"},
+        {"title": "Washington Times: US stocks slide 3rd straight day", "url": "https://www.washingtontimes.com/news/2026/dec/30/us-stocks-slide-3rd-straight-day-wall-street-rounds-final-days/"}
+      ]
+    },
+    "gold": {
+      "headline": "金は-0.60%の3,521.65ドルで、年初来の下落が大きい",
+      "analysis": "金は-0.60%の3,521.65ドル。1週間で-2.22%、1ヶ月で-3.61%と下げ、50日線（3,801）と200日線（4,235）を大きく割り込んでいる。年初来では-18.45%、52週安値（3,426.72）に近い水準でRSIは35.82と弱い。利上げ観測による実質金利の上昇が重しになっているとみられる（推測）。",
+      "us_impact_level": "小",
+      "us_impact": "米国株への影響は限定的。金の下落は、金利が上がりやすい環境でリスク回避の逃避先として働いていないことを示す。金鉱株には逆風。",
+      "sources": [
+        {"title": "Boston Globe: Fed minutes dominate holiday-shortened week", "url": "https://www.bostonglobe.com/2026/12/26/business/inflation-fight-federal-reserve-holiday-shortened-week/"},
+        {"title": "Yahoo Finance: Stock market today Dec 30", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"}
+      ]
+    },
+    "platinum": {
+      "headline": "プラチナは-0.87%の反落。1週間では+4.58%と強い",
+      "analysis": "プラチナは-0.87%の1,377.30ドル。1週間では+4.58%、1ヶ月で+3.65%と戻しているが、年初来は-34.20%と大きく下げたまま。200日線（1,712）の下にあり、52週安値（1,220.60）から戻した状態。",
+      "us_impact_level": "なし",
+      "us_impact": "米国株への影響はほぼない。自動車の触媒向けなど産業需要の見方を映すが、指数への波及は小さい。",
+      "sources": [
+        {"title": "Yahoo Finance: Stock market today Dec 30", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"},
+        {"title": "Washington Times: US stocks slide 3rd straight day", "url": "https://www.washingtontimes.com/news/2026/dec/30/us-stocks-slide-3rd-straight-day-wall-street-rounds-final-days/"}
+      ]
+    },
+    "jgb10y": {
+      "headline": "日本の10年債利回りは2.780%へ-2.6bp低下",
+      "analysis": "日本の10年債利回りは2.780%で、前日から2.6bp低下した。ただ1ヶ月では上昇しており、年初来でも大きく上がっている。52週高値の3.135%からは下がった水準。",
+      "us_impact_level": "小",
+      "us_impact": "米国株への影響は限定的。日本の金利上昇は円高要因になりえ、急な動きがあれば世界のリスク資産にも波及するが、足元の動きは小さい。",
+      "sources": [
+        {"title": "Boston Globe: Fed minutes dominate holiday-shortened week", "url": "https://www.bostonglobe.com/2026/12/26/business/inflation-fight-federal-reserve-holiday-shortened-week/"},
+        {"title": "Yahoo Finance: Stock market today Dec 30", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"}
+      ]
+    },
+    "ust10y": {
+      "headline": "米10年債利回りは5.068%と高止まり",
+      "analysis": "米10年債利回りは5.068%（+0.4bp）とほぼ横ばい。FRB議事要旨の公表後も大きな変化はなく、すでに追加利上げが織り込まれていたことをうかがわせる。1ヶ月で上昇しており、52週高値の5.365%には届かないが、年初来では大幅に上昇している。",
+      "us_impact_level": "大",
+      "us_impact": "株式のバリュエーションに直結する最重要指標。5%台の長期金利は、成長株や不動産・公益など金利感応度の高いセクターの重しになる。今回も公益と不動産は1%超下げた。",
+      "sources": [
+        {"title": "Yahoo Finance: Stock market today Dec 30", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"},
+        {"title": "Boston Globe: Fed minutes dominate holiday-shortened week", "url": "https://www.bostonglobe.com/2026/12/26/business/inflation-fight-federal-reserve-holiday-shortened-week/"}
+      ]
+    }
+  },
+  "sectors": {
+    "headline": "全11業種が下落し、素材・公益・通信など金利に敏感な業種が大きく売られた",
+    "analysis": "12/30の米国のセクターETFは11業種すべてが下落した。下げが大きかったのは素材（-1.70%）、半導体SMH（-1.55%）、公益（-1.35%）、コミュニケーション（-1.31%）、不動産（-1.29%）、生活必需品（-1.28%）。比較的堅かったのはヘルスケア（-0.56%）、一般消費財（-0.62%）、情報技術（-0.63%）。FRB議事要旨で追加利上げの継続が意識され、金利に敏感な業種と、エヌビディアなどAI関連の大型株が売られた。一方、サイバーセキュリティ銘柄はAIを悪用したハッキングへの懸念から買われた。",
+    "rotation": "景気敏感とディフェンシブの両方が下落し、はっきりした資金の移動というより、全面的なリスク低下の動き。SPYに対しては、ヘルスケア（+0.33ポイント）、一般消費財（+0.26ポイント）、情報技術（+0.26ポイント）が相対的に強く、素材（-0.81ポイント）と半導体（-0.66ポイント）が弱かった。1ヶ月ではエネルギーとコミュニケーションが強く、素材（-5.88%）と生活必需品（-4.89%）が弱い流れが続いており、グロース優位とも割安株優位とも言い切れない。",
+    "outlook": "年末の薄商いで、短期的には利益確定の売りと買い戻しが交錯しやすい。年明けは利上げ観測の強さと金利の水準が最大の注目点で、金利に敏感な公益・不動産と、AI設備投資の見通しに左右される半導体が焦点になる。原油安が続けばエネルギーには逆風、インフレ観測の後退にはプラスに働く。",
+    "sources": [
+      {"title": "Yahoo Finance: Stock market today Dec 30", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"},
+      {"title": "Washington Times: US stocks slide 3rd straight day", "url": "https://www.washingtontimes.com/news/2026/dec/30/us-stocks-slide-3rd-straight-day-wall-street-rounds-final-days/"}
+    ]
+  },
+  "top_news": {
+    "headline": "利上げ継続の確認と、AI関連の大型株への売りが米株の重しに",
+    "items": [
+      {
+        "title": "FRB議事要旨、追加利上げの継続を確認",
+        "type": "政策・規制",
+        "tickers": ["SPY", "TLT"],
+        "what": "12/30（水）に公表されたFRBの12月会合の議事要旨で、ほぼ全員の参加者が追加利上げを適切と判断したことが分かった。2027年に複数回の利上げが見込まれるとの報道が出ている。",
+        "why": "利上げが長引くとの見方は、株式の割引率を押し上げ、成長株や不動産・公益など金利感応度の高い業種の重しになる。指数全体の下落の主因とみられる。",
+        "watch": "FRB高官の年明けの発言と、12月の米雇用統計など、利上げペースを左右する指標。米10年債利回りが5%台を維持できるか。",
+        "impact_level": "大",
+        "sources": [
+          {"title": "Yahoo Finance: Stock market today Dec 30", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"},
+          {"title": "Boston Globe: Fed minutes dominate holiday-shortened week", "url": "https://www.bostonglobe.com/2026/12/26/business/inflation-fight-federal-reserve-holiday-shortened-week/"}
+        ]
+      },
+      {
+        "title": "エヌビディアなどAI関連大型株が下落",
+        "type": "銘柄",
+        "tickers": ["NVDA", "META", "MU", "AVGO"],
+        "what": "12/30の米国市場で、エヌビディアやメタ、マイクロン、ブロードコムなどAI関連の大型株が下落した。アップルのメモリ価格上昇が、マイクロンやサムスンへの警戒材料として指摘された。",
+        "why": "AI関連はナスダックとS&P500への寄与が大きく、これらの下落が指数を押し下げた。利上げ観測でバリュエーション面の警戒が強まったことに加え、AI投資の採算への不安も背景にあるとみられる（推測）。",
+        "watch": "半導体ETF（SMH）が1ヶ月で下げているため、年明けに反発できるかどうか。AI投資計画に関する大手企業のコメント。",
+        "impact_level": "大",
+        "sources": [
+          {"title": "Yahoo Finance: Stock market today Dec 30", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"},
+          {"title": "Washington Times: US stocks slide 3rd straight day", "url": "https://www.washingtontimes.com/news/2026/dec/30/us-stocks-slide-3rd-straight-day-wall-street-rounds-final-days/"}
+        ]
+      },
+      {
+        "title": "サイバーセキュリティ株が逆行高",
+        "type": "業界",
+        "tickers": ["PANW", "CRWD", "OKTA", "ZS", "FTNT"],
+        "what": "パロアルトネットワークス、クラウドストライク、オクタ、ジースケーラー、フォーティネットなどが、AIを使ったハッキングへの懸念から上昇した。",
+        "why": "ソフトウェアの中でも防衛関連の支出は削りにくいとの見方から、市場全体が下げる中で資金が向かった。AIの普及が脅威にも需要にもなる構図で、ソフトウェア株の中での選別が進んでいる。",
+        "watch": "年明けの企業のIT支出計画や、各社のガイダンス。買いが続くのか、年末の一時的な動きかの見極め。",
+        "impact_level": "中",
+        "sources": [
+          {"title": "Yahoo Finance: Stock market today Dec 30", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"},
+          {"title": "24/7 Wall St: Stock Market Today Dec 30", "url": "https://247wallst.com/investing/2026/12/30/stock-market-today-dow-sp-500-and-nasdaq-in-focus-this-morning/"}
+        ]
+      }
+    ]
+  },
+  "external_facts": [],
+  "x_sentiment": ""
+}

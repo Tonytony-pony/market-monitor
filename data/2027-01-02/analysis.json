@@ -1,0 +1,413 @@
+{
+ "report_date": "2027-01-02",
+ "us_session_covered": "2026-12-31（木）※1/1（金）は祝日休場、1/2（土）は週末",
+ "summary": {
+  "headline": "米株は12/31の続落後に年明け休場、原油高と米金利5%超えが月曜の焦点",
+  "recent_moves": [
+   "米国株は12/31（木）にダウ-0.88%、S&P500-0.90%、ナスダック-0.96%と続落して2026年を終えた。1/1（金）は祝日休場、今日1/2は土曜で、指数の新しい終値は無い",
+   "WTIは+5.91%の80.87ドルと、イラン情勢を受けた急伸が続いている。米10年債利回りは5.200%で、インフレ懸念が株の重しになっている",
+   "休場中もビットコインは-2.85%の47,911.51ドルへ下落。金は+1.47%の3,577.31ドル、プラチナは+5.58%の1,450.10ドルと上昇した",
+   "日本株は12/30（大納会）に日経平均が+0.50%の61,060.46円で年を終えた。日経VIは+27.89%の24.44で警戒感が強い",
+   "セクターは12/31にエネルギーだけが上昇し、半導体や資本財が大きく下げた"
+  ],
+  "outlook": [
+   "次の米国取引日は1/4（月）。週末のイラン情勢のニュースが、月曜の原油と株の寄り付きを左右しうる",
+   "1/4（月）はISM製造業景況指数の発表が予定されている。強い数字が出れば、利上げ観測と長期金利の上昇につながる可能性がある",
+   "日本市場は1/5（火）に取引を再開する。米株安と円安（ドル円162.90円）の影響を織り込む形になりやすい",
+   "暗号資産は休場中も取引が続くため、週末の動きがリスク選好の手がかりとして意識されやすい"
+  ],
+  "watch_points": [
+   "米10年債利回り5%台が定着するか",
+   "WTIが直近の高値圏を維持できるか",
+   "ドル円の162円台後半〜165円付近での介入警戒"
+  ],
+  "events": [
+   {
+    "time_jst": "1/1（金）",
+    "event": "米国市場は新年の祝日で休場（済）",
+    "importance": "低"
+   },
+   {
+    "time_jst": "1/5（火） 0:00",
+    "event": "米ISM製造業景況指数（1/4分）",
+    "importance": "高"
+   },
+   {
+    "time_jst": "今週",
+    "event": "米求人件数（JOLTS）など年明けの経済指標",
+    "importance": "中"
+   },
+   {
+    "time_jst": "1/5（火）",
+    "event": "東京市場が取引を再開",
+    "importance": "中"
+   }
+  ],
+  "overview_message": "米株の新しい終値はなく、原油高と金利高の警戒を抱えたまま月曜を迎える。"
+ },
+ "instruments": {
+  "nikkei225": {
+   "headline": "大納会は反発して2026年を終えた",
+   "analysis": "日経平均は12/30（大納会）に+0.50%の61,060.46円で取引を終えた。年初来では+19.70%、チャートでは高値圏を維持している。12/31以降は東京市場が休場で、日本市場は1/5まで休場で、1/4の米国市場の動きは先物と米国市場で測ることになる。",
+   "us_impact_level": "小",
+   "us_impact": "日本株は年末年始の休場に入っており、米国株への直接の影響は限定的。休場明けの1/5（火）は、米株の下落と原油高を織り込む形で始まる可能性がある。",
+   "sources": [
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
+    {
+     "title": "U.S. Stocks Close Lower While Oil Surges and Treasury Yields Hit a 25-Year Milestone (TipRanks)",
+     "url": "https://www.tipranks.com/news/u-s-stocks-close-lower-as-oil-surges-and-treasury-yields-hit-a-25-year-milestone"
+    }
+   ]
+  },
+  "jpx400": {
+   "headline": "大納会は+0.71%の続伸",
+   "analysis": "JPX日経400は36,496.18円（+0.71%）で、年初来は+17.44%。12/30で今年の取引は終了し、1週間でも+1.71%と堅調だった。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。日本の大型株中心の指数で、米国のセクターや金利とは直接結びつきにくい。",
+   "sources": [
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
+    {
+     "title": "U.S. Stocks Close Lower While Oil Surges and Treasury Yields Hit a 25-Year Milestone (TipRanks)",
+     "url": "https://www.tipranks.com/news/u-s-stocks-close-lower-as-oil-surges-and-treasury-yields-hit-a-25-year-milestone"
+    }
+   ]
+  },
+  "growth250": {
+   "headline": "グロース250も小幅に反発",
+   "analysis": "東証グロース250は712.52（+0.43%）。年初来は+4.59%で、日経平均より上昇率は小さい。12/30で取引を終えた。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。新興株中心の国内指数で、米国市場への波及経路はほとんどない。",
+   "sources": [
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
+    {
+     "title": "U.S. Stocks Close Lower While Oil Surges and Treasury Yields Hit a 25-Year Milestone (TipRanks)",
+     "url": "https://www.tipranks.com/news/u-s-stocks-close-lower-as-oil-surges-and-treasury-yields-hit-a-25-year-milestone"
+    }
+   ]
+  },
+  "nk_futures": {
+   "headline": "米株安を受けて日経先物は60,700円へ下落",
+   "analysis": "日経225先物は60,700円（-0.83%）。米国市場の下落と原油高を映して現物の61,060.46円を下回っている。1年の中ではなお高値圏にある。",
+   "us_impact_level": "小",
+   "us_impact": "先物は米株の動きを後追いする側で、米国株への影響は限定的。休場明けの日本株の出足を占う目安として見られる。",
+   "sources": [
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
+    {
+     "title": "U.S. Stocks Close Lower While Oil Surges and Treasury Yields Hit a 25-Year Milestone (TipRanks)",
+     "url": "https://www.tipranks.com/news/u-s-stocks-close-lower-as-oil-surges-and-treasury-yields-hit-a-25-year-milestone"
+    }
+   ]
+  },
+  "nikkei_vi": {
+   "headline": "日経VIは+27.89%の24.44へ急上昇",
+   "analysis": "日経VIは24.44（+27.89%、12/30時点）に跳ね上がり、年末の警戒感が高まった。日経の公式値で、12/31分は日本が休場のため更新されていない。水準は平常時より高く、休場明けに値動きが大きくなる可能性を示す。",
+   "us_impact_level": "小",
+   "us_impact": "日本のボラティリティ指数であり、米国株への直接の影響は限定的。ただし米国側の不安材料が続けば、休場明けの日本株に波及することが意識される。",
+   "sources": [
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    }
+   ]
+  },
+  "usdjpy": {
+   "headline": "ドル円は162.90円まで上昇、介入警戒が続く",
+   "analysis": "ドル円は162.90円（+0.30%）。米長期金利の上昇を背景にドル高・円安が進み、年末年始の薄商いで162円台が続いている。160円台後半では当局の介入警戒が意識されやすい。",
+   "us_impact_level": "小",
+   "us_impact": "円安は日本株の支えになる一方、米国株への影響は限定的。介入が入れば円高とともにリスク回避の動きが出る可能性がある。",
+   "sources": [
+    {
+     "title": "Japan's yen continues slide, nearing low that triggered intervention (Al Jazeera)",
+     "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention"
+    },
+    {
+     "title": "Explainer: currency intervention and official warnings, USDJPY (BabyPips)",
+     "url": "https://www.babypips.com/news/explainer-currency-intervention-what-official-warnings-usdjpy-2026-12-29"
+    }
+   ]
+  },
+  "dow": {
+   "headline": "ダウは-0.88%で年末の最終日を終えた",
+   "analysis": "ダウは49,520.78ドル（-0.88%）と続落。原油高と米長期金利の上昇でリスク回避が広がった。1週間では-1.42%、1ヶ月では-2.46%と、下値を探る流れが続く。年初来は+2.94%で、年間では小幅なプラスにとどまった。",
+   "us_impact_level": "大",
+   "us_impact": "ダウは景気敏感株の比重が高く、原油高と金利上昇の両方が重しになった。資本財セクターの弱さが目立つ。",
+   "sources": [
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
+    {
+     "title": "Dow Jones closes 447 points lower as Wall Street ends volatile 2026 on a low note (Invezz)",
+     "url": "https://invezz.com/news/2026/12/31/dow-jones-closes-447-points-lower-as-wall-street-ends-volatile-2026-on-a-low-note/"
+    },
+    {
+     "title": "U.S. Stocks Close Lower While Oil Surges and Treasury Yields Hit a 25-Year Milestone (TipRanks)",
+     "url": "https://www.tipranks.com/news/u-s-stocks-close-lower-as-oil-surges-and-treasury-yields-hit-a-25-year-milestone"
+    }
+   ]
+  },
+  "nasdaq": {
+   "headline": "ナスダックは-0.96%、ハイテクが下落を主導",
+   "analysis": "ナスダックは24,493.17（-0.96%）。1週間で-2.46%と3指数で最も弱い。AI投資の採算への警戒と金利上昇が重しになった。年初来は+4.31%。",
+   "us_impact_level": "大",
+   "us_impact": "長期金利が5%台で推移する中、グロース株には割引率の面で逆風が続く。半導体と大型ハイテクの動きが指数を左右する。",
+   "sources": [
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
+    {
+     "title": "Dow Jones closes 447 points lower as Wall Street ends volatile 2026 on a low note (Invezz)",
+     "url": "https://invezz.com/news/2026/12/31/dow-jones-closes-447-points-lower-as-wall-street-ends-volatile-2026-on-a-low-note/"
+    },
+    {
+     "title": "U.S. Stocks Close Lower While Oil Surges and Treasury Yields Hit a 25-Year Milestone (TipRanks)",
+     "url": "https://www.tipranks.com/news/u-s-stocks-close-lower-as-oil-surges-and-treasury-yields-hit-a-25-year-milestone"
+    }
+   ]
+  },
+  "sp500": {
+   "headline": "S&P500は-0.90%の7,265.61で2026年を終えた",
+   "analysis": "S&P500は7,265.61（-0.90%）で、1週間では-1.77%、1ヶ月では-1.40%。RSIは48前後と中立圏で、チャート上は下向きのトレンドが続く。年初来は+5.63%。",
+   "us_impact_level": "大",
+   "us_impact": "11業種のうち10業種が下落した。原油高に伴う物価への警戒と、追加利上げ観測が全体の重しになっている。",
+   "sources": [
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
+    {
+     "title": "Dow Jones closes 447 points lower as Wall Street ends volatile 2026 on a low note (Invezz)",
+     "url": "https://invezz.com/news/2026/12/31/dow-jones-closes-447-points-lower-as-wall-street-ends-volatile-2026-on-a-low-note/"
+    },
+    {
+     "title": "U.S. Stocks Close Lower While Oil Surges and Treasury Yields Hit a 25-Year Milestone (TipRanks)",
+     "url": "https://www.tipranks.com/news/u-s-stocks-close-lower-as-oil-surges-and-treasury-yields-hit-a-25-year-milestone"
+    }
+   ]
+  },
+  "btc": {
+   "headline": "ビットコインは休場中も-2.85%、47,911.51ドルへ下落",
+   "analysis": "ビットコインは47,911.51ドル（-2.85%）。1ヶ月で-19.67%、年初来で-2.85%、1週間で-2.62%と下げている。50日移動平均の53,051.94ドルを下回り、年間の安値圏に近づいている。米株が休場でも取引が続くため、年初の売りが出た可能性がある。",
+   "us_impact_level": "小",
+   "us_impact": "暗号資産は米国株のリスク選好と連動しやすい。ただし、株式市場全体への影響は限定的で、むしろ株安の巻き込まれ側の動きに近い。",
+   "sources": [
+    {
+     "title": "Bitcoin Has Lost Nearly Half Its Value in 2026 (247WallSt)",
+     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/25/bitcoin-has-lost-nearly-half-its-value-in-2026-what-could-2027-look-like/"
+    },
+    {
+     "title": "Bitcoin lost nearly half its value in 2026 (Crypto Briefing)",
+     "url": "https://cryptobriefing.com/bitcoin-loses-nearly-half-value-2026/"
+    }
+   ]
+  },
+  "wti": {
+   "headline": "WTIは+5.91%の80.87ドル、イラン情勢を映して高止まり",
+   "analysis": "WTIは80.87ドル（+5.91%）。米政権によるイランへの追加攻撃の検討報道が重なり、停戦の維持への不安から買われた。年初来は+40.86%、1ヶ月では-6.35%。50日移動平均の86.48ドルの下にあり、水準は高いが直近の高値圏には届いていない。",
+   "us_impact_level": "大",
+   "us_impact": "原油高はインフレ再燃と追加利上げ観測につながり、米株の重しになる。エネルギー株だけが上昇した一方、他業種は軒並み下げた。",
+   "sources": [
+    {
+     "title": "Oil Surge Dents Stocks and Bonds Into Year-End: Markets Wrap",
+     "url": "https://swissinfo.ch/eng/oil-surge-dents-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+    },
+    {
+     "title": "U.S. Stocks Close Lower While Oil Surges and Treasury Yields Hit a 25-Year Milestone (TipRanks)",
+     "url": "https://www.tipranks.com/news/u-s-stocks-close-lower-as-oil-surges-and-treasury-yields-hit-a-25-year-milestone"
+    },
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    }
+   ]
+  },
+  "gold": {
+   "headline": "金は+1.47%の3,577.31ドルへ上昇",
+   "analysis": "金は3,577.31ドル（+1.47%）。地政学リスクの高まりで有事の買いが入った可能性がある。ただし年初来は-17.16%、1週間でも-1.33%と、長い目で見ると弱い。RSIは41前後で、200日移動平均の4,227.82ドルを大きく下回っている。",
+   "us_impact_level": "中",
+   "us_impact": "金の上昇はリスク回避の強まりを映す。米長期金利が高い間は上値が抑えられやすく、株式市場への影響は限定的。",
+   "sources": [
+    {
+     "title": "Oil Surge Dents Stocks and Bonds Into Year-End: Markets Wrap",
+     "url": "https://swissinfo.ch/eng/oil-surge-dents-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+    },
+    {
+     "title": "U.S. Stocks Close Lower While Oil Surges and Treasury Yields Hit a 25-Year Milestone (TipRanks)",
+     "url": "https://www.tipranks.com/news/u-s-stocks-close-lower-as-oil-surges-and-treasury-yields-hit-a-25-year-milestone"
+    }
+   ]
+  },
+  "platinum": {
+   "headline": "プラチナは+5.58%の1,450.10ドルへ急伸",
+   "analysis": "プラチナは1,450.10ドル（+5.58%）。1週間で+7.24%、1ヶ月で+10.78%と上昇基調が続き、薄商いで値動きが大きくなった。ただし年初来は-30.73%で、200日移動平均の1,708.95ドルは下回っている。",
+   "us_impact_level": "小",
+   "us_impact": "工業用の貴金属で、米国株への影響は限定的。自動車関連の需要期待が相場を支えている面がある。",
+   "sources": [
+    {
+     "title": "Platinum Holds Near Six-Week High (Trading Economics)",
+     "url": "https://tradingeconomics.com/commodity/platinum/news/612709"
+    },
+    {
+     "title": "Platinum Hits 5-week High (Trading Economics)",
+     "url": "https://tradingeconomics.com/commodity/platinum/news/612385"
+    }
+   ]
+  },
+  "jgb10y": {
+   "headline": "日本の10年債利回りは2.780%、緩やかに上昇",
+   "analysis": "日本の10年債利回りは2.780%（+1.2bp）。1週間では上昇しており、BOJの追加利上げ観測が底流にある。52週の高値は3.13%で、そこまでは距離がある。日本市場は1/5まで休場。",
+   "us_impact_level": "小",
+   "us_impact": "米国株への影響は限定的。ただし日本の金利上昇が続けば、円キャリー取引の巻き戻しを通じて海外にも波及しうる。",
+   "sources": [
+    {
+     "title": "USD/JPY Forecast: Yen Slides as Intervention Watch Continues (TMGM)",
+     "url": "https://www.tmgm.com/en-in/analysis/market-insight/usd-jpy-forecast-yen-falls-to-a-5-month-low"
+    },
+    {
+     "title": "Japan's yen continues slide (Al Jazeera)",
+     "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention"
+    }
+   ]
+  },
+  "ust10y": {
+   "headline": "米10年債利回りは5.200%、年明けも5%超えを維持",
+   "analysis": "米10年債利回りは5.200%（+12.4bp）に上昇。原油高によるインフレ懸念と、FRBの追加利上げ観測が重なった。1週間で+3.65%の上昇、年末時点で5%を超えるのは2001年以来とされる。",
+   "us_impact_level": "大",
+   "us_impact": "金利上昇はグロース株や不動産など金利に敏感なセクターの逆風になる。5%台が定着すれば、株式の評価にも下押しが続く。",
+   "sources": [
+    {
+     "title": "Oil Surge Dents Stocks and Bonds Into Year-End: Markets Wrap",
+     "url": "https://swissinfo.ch/eng/oil-surge-dents-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+    },
+    {
+     "title": "U.S. Stocks Close Lower While Oil Surges and Treasury Yields Hit a 25-Year Milestone (TipRanks)",
+     "url": "https://www.tipranks.com/news/u-s-stocks-close-lower-as-oil-surges-and-treasury-yields-hit-a-25-year-milestone"
+    },
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    }
+   ]
+  }
+ },
+ "sectors": {
+  "headline": "11業種のうちエネルギーだけが上昇、ハイテク・資本財が売られた",
+  "analysis": "セクターETFでは、エネルギー（XLE）が+0.11%と唯一プラスだった。原油の急伸が追い風になった。一方、資本財（XLI）は-1.49%、半導体（SMH）は-1.40%、情報技術（XLK）は-1.37%、不動産（XLRE）は-1.33%と下げが大きかった。AI投資の採算への警戒と、長期金利の5%台が重しになった。",
+  "rotation": "S&P500に対する相対では、エネルギー（+0.96ポイント）、生活必需品（+0.60ポイント）、素材（+0.42ポイント）が強く、守りと資源に資金が向かった。1週間・1ヶ月でも半導体は-4.22%、-6.08%と弱く、ハイテクからの資金流出が続いている。景気敏感よりもディフェンシブが相対的に優位な流れ。",
+  "outlook": "次の米国市場（1/4）では、原油の動きと長期金利が引き続き焦点になる。イラン情勢が悪化すればエネルギーが支えられ、ハイテクと資本財は金利次第で戻りが鈍い可能性がある。",
+  "sources": [
+   {
+    "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump (Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+   },
+   {
+    "title": "Dow Jones closes 447 points lower as Wall Street ends volatile 2026 on a low note (Invezz)",
+    "url": "https://invezz.com/news/2026/12/31/dow-jones-closes-447-points-lower-as-wall-street-ends-volatile-2026-on-a-low-note/"
+   },
+   {
+    "title": "U.S. Stocks Close Lower While Oil Surges and Treasury Yields Hit a 25-Year Milestone (TipRanks)",
+    "url": "https://www.tipranks.com/news/u-s-stocks-close-lower-as-oil-surges-and-treasury-yields-hit-a-25-year-milestone"
+   }
+  ]
+ },
+ "top_news": {
+  "headline": "原油高→インフレ→金利高の連鎖が年末の米株の重しに",
+  "items": [
+   {
+    "title": "米のイラン追加攻撃検討報道で原油が急騰",
+    "type": "政策・規制",
+    "tickers": [
+     "XLE",
+     "XOM",
+     "CVX"
+    ],
+    "what": "12/31（木）、米紙が米政権によるイランへの新たな攻撃の検討を報じ、停戦の維持への懸念から原油先物が急伸した。ブレント原油も大きく上昇した。",
+    "why": "原油高はインフレ再燃につながり、追加利上げ観測を強める。エネルギー株を除くほぼ全業種が下げ、指数の重しになった。",
+    "watch": "イラン側の反応と停戦の行方、1/4の原油の寄り付き。ブレントが年末の水準を維持できるかが一つの目安になる。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "Oil Surge Dents Stocks and Bonds Into Year-End: Markets Wrap",
+      "url": "https://swissinfo.ch/eng/oil-surge-dents-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+     },
+     {
+      "title": "U.S. Stocks Close Lower While Oil Surges and Treasury Yields Hit a 25-Year Milestone (TipRanks)",
+      "url": "https://www.tipranks.com/news/u-s-stocks-close-lower-as-oil-surges-and-treasury-yields-hit-a-25-year-milestone"
+     },
+     {
+      "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+     }
+    ]
+   },
+   {
+    "title": "FOMC議事要旨と米10年債の5%超え",
+    "type": "政策・規制",
+    "tickers": [
+     "SPY",
+     "TLT"
+    ],
+    "what": "12/30公表のFOMC議事要旨で、2027年のインフレの上振れリスクが意識された。12/31には10年債利回りが5%を超えて年を終えた。",
+    "why": "長期金利の上昇は株式の割引率を押し上げ、グロース株や不動産の逆風になる。年末の薄商いで値動きが増幅された可能性もある。",
+    "watch": "1/4以降の経済指標（ISM製造業など）と、FRB高官の発言。インフレ関連の数字が強ければ、利上げ観測が一段と強まりうる。",
+    "impact_level": "大",
+    "sources": [
+     {
+      "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+     },
+     {
+      "title": "U.S. Stocks Close Lower While Oil Surges and Treasury Yields Hit a 25-Year Milestone (TipRanks)",
+      "url": "https://www.tipranks.com/news/u-s-stocks-close-lower-as-oil-surges-and-treasury-yields-hit-a-25-year-milestone"
+     },
+     {
+      "title": "Wall Street ends 2026 on edge: Oil surge, rate fears (American Bazaar)",
+      "url": "https://americanbazaaronline.com/2026/12/31/wall-street-ends-2026-on-edge-495790/"
+     }
+    ]
+   },
+   {
+    "title": "AI投資の採算への警戒でハイテク・半導体が下落",
+    "type": "業界",
+    "tickers": [
+     "NVDA",
+     "SMH",
+     "QQQ"
+    ],
+    "what": "年末の最終日、ナスダック100が下げを主導し、半導体ETFのSMHも-1.40%となった。AI関連の巨額投資が見合うかどうかへの警戒が続いている。",
+    "why": "ハイテクと半導体は指数の比重が大きく、動きがそのまま米株全体に響く。金利の高止まりが評価の重しにもなる。",
+    "watch": "1月中旬以降の決算シーズンでのAI投資計画。半導体の1ヶ月での下落が続くかどうかも注目点。",
+    "impact_level": "中",
+    "sources": [
+     {
+      "title": "Dow Jones closes 447 points lower as Wall Street ends volatile 2026 on a low note (Invezz)",
+      "url": "https://invezz.com/news/2026/12/31/dow-jones-closes-447-points-lower-as-wall-street-ends-volatile-2026-on-a-low-note/"
+     },
+     {
+      "title": "Dow Jones and S&P500: Oil Rally Adds Pressure to Year-End Stock Selloff (FXEmpire)",
+      "url": "https://www.fxempire.com/forecasts/article/dow-jones-and-sp500-oil-rally-adds-pressure-to-year-end-stock-selloff-1657091"
+     },
+     {
+      "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+     }
+    ]
+   }
+  ]
+ },
+ "external_facts": [],
+ "x_sentiment": ""
+}
